@@ -1,0 +1,12 @@
+{
+  "name": "카드룸 · 당신의 말로 읽는 타로",
+  "short_name": "카드룸",
+  "description": "78장의 그림을 배우고, 직접 읽고 기록하는 작은 타로 서재",
+  "lang": "ko",
+  "start_url": "./#draw",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f4ec",
+  "theme_color": "#182b31",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}

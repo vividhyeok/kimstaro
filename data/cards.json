@@ -1,0 +1,1562 @@
+[
+  {
+    "id": "M00",
+    "nameKo": "바보",
+    "nameEn": "The Fool",
+    "arcana": "major",
+    "suit": null,
+    "rank": 0,
+    "symbols": "절벽 가장자리의 여행자, 작은 보따리, 흰 장미, 개, 높은 태양. 가벼움과 개방성, 경험 부족과 경계의 문제가 함께 보인다.",
+    "upright": "새 경험에 마음 열기, 자발성, 아직 정의되지 않은 가능성. 시작을 허용하되 준비와 위험 점검을 생략하지 않는다.",
+    "reversed": "무모한 도약 또는 실수를 두려워한 출발 지연. 어느 쪽인지는 실제 준비 상태와 자리로 고른다.",
+    "question": "“작게 시험할 첫걸음은 무엇이고, 넘기 전에 확인할 경계는 무엇인가?” 원전의 정방향은 현대의 낙관적인 ‘새 출발’보다 어리석음·과잉을 강하게 포함한다.",
+    "image": "assets/cards/M00.webp",
+    "originalImage": "assets/original/M00.png",
+    "illustrationNote": "RWS를 바탕으로 새로 만든 학습용 일러스트. 원전 그림과 세부 표현은 다를 수 있습니다.",
+    "sources": [
+      "waite_part_2",
+      "waite_part_3"
+    ],
+    "meaningVersion": "rws_learning_1.0.0"
+  },
+  {
+    "id": "M01",
+    "nameKo": "마법사",
+    "nameEn": "The Magician",
+    "arcana": "major",
+    "suit": null,
+    "rank": 1,
+    "symbols": "위를 향한 손과 아래를 가리키는 손, 탁자 위 네 슈트 도구, 무한대 표식, 장미와 백합. 자원과 의도를 실제 행위로 연결하는 모습이다.",
+    "upright": "기술 활용, 집중, 주도권, 계획의 실행. 이미 있는 도구를 조합해 작동하는 시제품을 만든다.",
+    "reversed": "능력을 쓰지 못함, 산만함, 과장된 약속, 조작적인 표현. ‘생각만 하면 실현된다’는 약속으로 해석하지 않는다.",
+    "question": "“지금 가진 기술·시간·도구로 실제 보여줄 수 있는 것은 무엇인가?”",
+    "image": "assets/cards/M01.webp",
+    "originalImage": "assets/original/M01.png",
+    "illustrationNote": "RWS를 바탕으로 새로 만든 학습용 일러스트. 원전 그림과 세부 표현은 다를 수 있습니다.",
+    "sources": [
+      "waite_part_2",
+      "waite_part_3"
+    ],
+    "meaningVersion": "rws_learning_1.0.0"
+  },
+  {
+    "id": "M02",
+    "nameKo": "여사제",
+    "nameEn": "The High Priestess",
+    "arcana": "major",
+    "suit": null,
+    "rank": 2,
+    "symbols": "B와 J의 두 기둥, 석류 무늬 장막, 일부 가려진 TORA 두루마리, 발치의 초승달. 드러난 지식과 아직 드러나지 않은 층을 대비한다.",
+    "upright": "관찰, 직관, 침묵, 충분히 알려지지 않은 정보. 느낌을 기록하되 사실 확인과 구분한다.",
+    "reversed": "자기 감각을 무시함, 비밀에 집착함, 피상적인 이해. ‘상대가 숨기는 비밀을 알아냈다’는 결론은 근거가 없다.",
+    "question": "“아직 모르는 것은 무엇이며, 지금은 무엇을 관찰해야 하는가?”",
+    "image": "assets/cards/M02.webp",
+    "originalImage": "assets/original/M02.png",
+    "illustrationNote": "RWS를 바탕으로 새로 만든 학습용 일러스트. 원전 그림과 세부 표현은 다를 수 있습니다.",
+    "sources": [
+      "waite_part_2",
+      "waite_part_3"
+    ],
+    "meaningVersion": "rws_learning_1.0.0"
+  },
+  {
+    "id": "M03",
+    "nameKo": "여제",
+    "nameEn": "The Empress",
+    "arcana": "major",
+    "suit": null,
+    "rank": 3,
+    "symbols": "별의 관, 금성 표식, 곡식밭과 흐르는 물, 풍요로운 자연. 생장과 감각적·물질적 돌봄을 보여준다.",
+    "upright": "창조, 양육, 풍요, 결과물이 자랄 환경 만들기. 아이디어에 필요한 시간·공간·돌봄을 제공한다.",
+    "reversed": "소진, 과잉 돌봄, 자기 필요의 방치, 창작 정체. 생산성을 위해 쉬지 못하는 상황도 검토한다.",
+    "question": "“이 일이 자라도록 어떤 환경을 돌봐야 하는가?” 임신·출산 여부는 판정하지 않는다. 역방향의 현대 해석은 원전의 빛·해명 등의 독법과 다르다.",
+    "image": "assets/cards/M03.webp",
+    "originalImage": "assets/original/M03.png",
+    "illustrationNote": "RWS를 바탕으로 새로 만든 학습용 일러스트. 원전 그림과 세부 표현은 다를 수 있습니다.",
+    "sources": [
+      "waite_part_2",
+      "waite_part_3"
+    ],
+    "meaningVersion": "rws_learning_1.0.0"
+  },
+  {
+    "id": "M04",
+    "nameKo": "황제",
+    "nameEn": "The Emperor",
+    "arcana": "major",
+    "suit": null,
+    "rank": 4,
+    "symbols": "양 머리 장식의 돌 왕좌, 갑옷, 산, 홀과 구체. 안정된 틀·책임·경계를 읽을 수 있다.",
+    "upright": "구조, 규칙, 보호, 책임 있는 권한 행사. 목표·담당·기한을 명확히 한다.",
+    "reversed": "지나친 통제·경직 또는 책임과 질서의 부재. 권한의 남용과 구조 부족 중 어떤 상황인지 확인한다.",
+    "question": "“누가 무엇을 책임지며, 누구를 보호하기 위한 규칙인가?” 카드의 성별을 실제 리더의 성별로 연결하지 않는다.",
+    "image": "assets/cards/M04.webp",
+    "originalImage": "assets/original/M04.png",
+    "illustrationNote": "RWS를 바탕으로 새로 만든 학습용 일러스트. 원전 그림과 세부 표현은 다를 수 있습니다.",
+    "sources": [
+      "waite_part_2",
+      "waite_part_3"
+    ],
+    "meaningVersion": "rws_learning_1.0.0"
+  },
+  {
+    "id": "M05",
+    "nameKo": "교황",
+    "nameEn": "The Hierophant",
+    "arcana": "major",
+    "suit": null,
+    "rank": 5,
+    "symbols": "종교적 권위자, 두 수행자, 교차한 열쇠, 축복의 손. 전승·제도·공동체의 배움이라는 층이 있다.",
+    "upright": "교육, 멘토, 전통, 공동의 기준, 제도 안의 소속. 검증된 절차를 배우고 이유를 묻는다.",
+    "reversed": "기존 규범을 재검토하기, 배움의 독립, 권위에 대한 과도한 순응 또는 반발.",
+    "question": "“배워야 할 기준은 무엇이고, 지금의 기준은 누구에게 도움이 되는가?” 결혼이나 종교적 권유로 자동 환원하지 않는다.",
+    "image": "assets/cards/M05.webp",
+    "originalImage": "assets/original/M05.png",
+    "illustrationNote": "RWS를 바탕으로 새로 만든 학습용 일러스트. 원전 그림과 세부 표현은 다를 수 있습니다.",
+    "sources": [
+      "waite_part_2",
+      "waite_part_3"
+    ],
+    "meaningVersion": "rws_learning_1.0.0"
+  },
+  {
+    "id": "M06",
+    "nameKo": "연인",
+    "nameEn": "The Lovers",
+    "arcana": "major",
+    "suit": null,
+    "rank": 6,
+    "symbols": "두 인물과 천사, 나무와 뱀, 불타는 나무, 산. 관계·끌림과 더불어 가치의 정렬을 읽는다.",
+    "upright": "상호 선택, 끌림, 가치에 맞는 결합, 중요한 약속. 관계와 선택에서 서로의 동의를 확인한다.",
+    "reversed": "가치 불일치, 소통 어긋남, 우유부단, 자기 선택과 행동의 불일치.",
+    "question": "“나는 어떤 가치에 따라 선택하며, 상대와 무엇을 합의했는가?” 운명의 배우자라는 인증은 아니다.",
+    "image": "assets/cards/M06.webp",
+    "originalImage": "assets/original/M06.png",
+    "illustrationNote": "RWS를 바탕으로 새로 만든 학습용 일러스트. 원전 그림과 세부 표현은 다를 수 있습니다.",
+    "sources": [
+      "waite_part_2",
+      "waite_part_3"
+    ],
+    "meaningVersion": "rws_learning_1.0.0"
+  },
+  {
+    "id": "M07",
+    "nameKo": "전차",
+    "nameEn": "The Chariot",
+    "arcana": "major",
+    "suit": null,
+    "rank": 7,
+    "symbols": "서로 다른 색의 스핑크스, 갑옷 입은 인물, 별의 덮개, 뒤의 도시. 서로 다른 힘을 한 방향으로 조율한다.",
+    "upright": "목표 지향, 결단, 추진, 방향과 자기 통제. 속도보다 무엇을 향하는지 명확히 한다.",
+    "reversed": "방향 상실, 과속, 통제 다툼, 상충하는 목표. 더 강하게 밀기 전에 정렬을 점검한다.",
+    "question": "“나를 서로 다른 쪽으로 끄는 요구를 어떻게 조율할 것인가?”",
+    "image": "assets/cards/M07.webp",
+    "originalImage": "assets/original/M07.png",
+    "illustrationNote": "RWS를 바탕으로 새로 만든 학습용 일러스트. 원전 그림과 세부 표현은 다를 수 있습니다.",
+    "sources": [
+      "waite_part_2",
+      "waite_part_3"
+    ],
+    "meaningVersion": "rws_learning_1.0.0"
+  },
+  {
+    "id": "M08",
+    "nameKo": "힘",
+    "nameEn": "Strength",
+    "arcana": "major",
+    "suit": null,
+    "rank": 8,
+    "symbols": "사람이 사자의 입을 부드럽게 다루며 머리 위에는 무한대 표식이 있다. 강압보다 인내와 자제의 힘을 읽는다.",
+    "upright": "용기, 온화한 영향력, 감정 조절, 끈기. 충동을 부정하기보다 다룰 방법을 찾는다.",
+    "reversed": "자기 의심, 지침, 억눌린 분노 또는 지배적인 태도. 도움을 받거나 강도를 낮추는 것도 힘의 사용이다.",
+    "question": "“세게 누르는 대신 어떻게 꾸준하고 부드럽게 대응할까?”",
+    "image": "assets/cards/M08.webp",
+    "originalImage": "assets/original/M08.png",
+    "illustrationNote": "RWS를 바탕으로 새로 만든 학습용 일러스트. 원전 그림과 세부 표현은 다를 수 있습니다.",
+    "sources": [
+      "waite_part_2",
+      "waite_part_3"
+    ],
+    "meaningVersion": "rws_learning_1.0.0"
+  },
+  {
+    "id": "M09",
+    "nameKo": "은둔자",
+    "nameEn": "The Hermit",
+    "arcana": "major",
+    "suit": null,
+    "rank": 9,
+    "symbols": "산 위의 인물, 지팡이, 별이 든 등불. 혼자 성찰하며 제한된 범위를 비추는 모습이다.",
+    "upright": "내적 탐구, 신중함, 집중 학습, 경험에서 얻는 안내. 잠시 거리를 두고 핵심 질문을 살핀다.",
+    "reversed": "고립, 과도한 분석, 도움 거절 또는 필요한 성찰의 회피.",
+    "question": "“혼자 정리할 부분과 다른 사람에게 확인할 부분을 어떻게 나눌까?” 원전에는 신중함뿐 아니라 위장·기만의 옛 점술 의미도 병기된다.",
+    "image": "assets/cards/M09.webp",
+    "originalImage": "assets/original/M09.png",
+    "illustrationNote": "RWS를 바탕으로 새로 만든 학습용 일러스트. 원전 그림과 세부 표현은 다를 수 있습니다.",
+    "sources": [
+      "waite_part_2",
+      "waite_part_3"
+    ],
+    "meaningVersion": "rws_learning_1.0.0"
+  },
+  {
+    "id": "M10",
+    "nameKo": "운명의 수레바퀴",
+    "nameEn": "Wheel of Fortune",
+    "arcana": "major",
+    "suit": null,
+    "rank": 10,
+    "symbols": "바퀴와 문자, 주위를 둘러싼 존재들, 책을 든 네 날개 달린 형상. 변화와 순환의 이미지를 이룬다.",
+    "upright": "국면 전환, 기회, 외부 조건의 움직임. 기회가 와도 준비와 행동이 필요하다.",
+    "reversed": "같은 패턴의 반복, 변화에 대한 저항, 불리하게 느껴지는 타이밍. 통제할 수 있는 범위를 구분한다.",
+    "question": "“반복되는 조건은 무엇이며 이번에는 어떻게 다르게 대응할까?” 원전 역방향에는 증가·풍요·과잉이 있어 단순한 불운과 다르다.",
+    "image": "assets/cards/M10.webp",
+    "originalImage": "assets/original/M10.png",
+    "illustrationNote": "RWS를 바탕으로 새로 만든 학습용 일러스트. 원전 그림과 세부 표현은 다를 수 있습니다.",
+    "sources": [
+      "waite_part_2",
+      "waite_part_3"
+    ],
+    "meaningVersion": "rws_learning_1.0.0"
+  },
+  {
+    "id": "M11",
+    "nameKo": "정의",
+    "nameEn": "Justice",
+    "arcana": "major",
+    "suit": null,
+    "rank": 11,
+    "symbols": "저울과 세운 칼, 두 기둥 사이의 인물. 비교·분별·책임의 주제다.",
+    "upright": "공정성, 증거, 합의, 선택의 결과에 대한 책임. 양쪽 기준을 명시하고 사실을 검토한다.",
+    "reversed": "편향, 불공정, 책임 회피, 적용 기준의 불일치. 절차나 문서의 누락을 점검한다.",
+    "question": "“확인한 사실과 내 해석은 무엇이며 같은 기준을 적용했는가?” 재판 승패나 법적 판단을 예언하지 않는다.",
+    "image": "assets/cards/M11.webp",
+    "originalImage": "assets/original/M11.png",
+    "illustrationNote": "RWS를 바탕으로 새로 만든 학습용 일러스트. 원전 그림과 세부 표현은 다를 수 있습니다.",
+    "sources": [
+      "waite_part_2",
+      "waite_part_3"
+    ],
+    "meaningVersion": "rws_learning_1.0.0"
+  },
+  {
+    "id": "M12",
+    "nameKo": "매달린 사람",
+    "nameEn": "The Hanged Man",
+    "arcana": "major",
+    "suit": null,
+    "rank": 12,
+    "symbols": "한 발이 묶인 채 거꾸로 매달린 인물, 후광, 비교적 평온한 표정. 중지와 관점 전환의 이미지를 갖는다.",
+    "upright": "유보, 다른 관점, 의도적인 멈춤, 무엇을 내려놓을지 보기. 즉각 결론 내리지 않는 선택도 가능하다.",
+    "reversed": "의미 없는 지연, 희생의 미화, 관점 전환에 대한 저항. 기다림에 재검토 시점을 정한다.",
+    "question": "“이 멈춤은 무엇을 보게 하며, 언제까지 기다릴 것인가?” 학대나 착취를 견디라는 조언으로 쓰지 않는다.",
+    "image": "assets/cards/M12.webp",
+    "originalImage": "assets/original/M12.png",
+    "illustrationNote": "RWS를 바탕으로 새로 만든 학습용 일러스트. 원전 그림과 세부 표현은 다를 수 있습니다.",
+    "sources": [
+      "waite_part_2",
+      "waite_part_3"
+    ],
+    "meaningVersion": "rws_learning_1.0.0"
+  },
+  {
+    "id": "M13",
+    "nameKo": "죽음",
+    "nameEn": "Death",
+    "arcana": "major",
+    "suit": null,
+    "rank": 13,
+    "symbols": "백마를 탄 해골 기사, 쓰러지거나 마주 선 여러 인물, 검은 깃발의 흰 장미, 멀리 두 탑 사이의 해. 끝남과 전환을 함께 본다.",
+    "upright": "한 단계의 종료, 되돌릴 수 없는 변화의 수용, 오래된 방식의 정리.",
+    "reversed": "끝내기를 미룸, 변화에 저항함, 이미 끝난 구조를 유지하려는 정체.",
+    "question": "“무엇을 마무리하고 무엇을 다음 단계로 가져갈까?” 원전에는 실제 죽음을 뜻하는 어휘도 있지만 이 문서와 앱은 사망·수명 예측을 하지 않는다.",
+    "image": "assets/cards/M13.webp",
+    "originalImage": "assets/original/M13.png",
+    "illustrationNote": "RWS를 바탕으로 새로 만든 학습용 일러스트. 원전 그림과 세부 표현은 다를 수 있습니다.",
+    "sources": [
+      "waite_part_2",
+      "waite_part_3"
+    ],
+    "meaningVersion": "rws_learning_1.0.0"
+  },
+  {
+    "id": "M14",
+    "nameKo": "절제",
+    "nameEn": "Temperance",
+    "arcana": "major",
+    "suit": null,
+    "rank": 14,
+    "symbols": "두 잔 사이로 물을 옮기는 천사, 물과 땅에 나누어 둔 발, 먼 길과 밝은 빛. 다른 요소의 조율과 통합을 읽는다.",
+    "upright": "적정 비율, 협력, 통합, 단계적 조정. 지속할 수 있는 속도를 찾는다.",
+    "reversed": "불균형, 과도함, 성급한 혼합, 서로 맞지 않는 요구. 모든 것을 반씩 섞는 것이 답은 아니다.",
+    "question": "“무엇을 어느 비율로 조정하면 지금보다 지속 가능할까?”",
+    "image": "assets/cards/M14.webp",
+    "originalImage": "assets/original/M14.png",
+    "illustrationNote": "RWS를 바탕으로 새로 만든 학습용 일러스트. 원전 그림과 세부 표현은 다를 수 있습니다.",
+    "sources": [
+      "waite_part_2",
+      "waite_part_3"
+    ],
+    "meaningVersion": "rws_learning_1.0.0"
+  },
+  {
+    "id": "M15",
+    "nameKo": "악마",
+    "nameEn": "The Devil",
+    "arcana": "major",
+    "suit": null,
+    "rank": 15,
+    "symbols": "뿔 달린 존재, 아래의 두 인물과 목의 사슬. 제한·충동·의존·선택권의 문제를 읽는다.",
+    "upright": "해로운 반복, 집착, 물질적·감정적 속박, 단기 보상에 얽매임. 실제 구조적 제약도 함께 본다.",
+    "reversed": "속박을 알아차리고 벗어날 준비, 수치심을 줄이며 도움 구하기. 상황에 따라 해방이 아직 막힌 상태일 수도 있다.",
+    "question": "“어떤 보상과 비용 때문에 반복하고 있으며 도움받을 수 있는 자원은 무엇인가?” 저주·악령·중독 진단이나 피해자의 책임으로 읽지 않는다.",
+    "image": "assets/original/M15.png",
+    "originalImage": "assets/original/M15.png",
+    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "sources": [
+      "waite_part_2",
+      "waite_part_3"
+    ],
+    "meaningVersion": "rws_learning_1.0.0"
+  },
+  {
+    "id": "M16",
+    "nameKo": "탑",
+    "nameEn": "The Tower",
+    "arcana": "major",
+    "suit": null,
+    "rank": 16,
+    "symbols": "번개 맞은 탑, 벗겨지는 왕관, 떨어지는 인물들. 견고해 보이던 구조가 무너지는 장면이다.",
+    "upright": "예상 밖의 변화, 취약한 전제의 노출, 기존 구조의 급격한 재검토. 확인된 문제를 작게 나누어 대응한다.",
+    "reversed": "붕괴를 피하려는 저항, 이미 진행 중인 내부 변화, 충격의 완화 또는 문제의 유예.",
+    "question": "“어떤 전제가 취약했고 지금 지킬 수 있는 최소 기반은 무엇인가?” 사고·재난·죽음을 특정해 예고하지 않는다.",
+    "image": "assets/cards/M16.webp",
+    "originalImage": "assets/original/M16.png",
+    "illustrationNote": "RWS를 바탕으로 새로 만든 학습용 일러스트. 원전 그림과 세부 표현은 다를 수 있습니다.",
+    "sources": [
+      "waite_part_2",
+      "waite_part_3"
+    ],
+    "meaningVersion": "rws_learning_1.0.0"
+  },
+  {
+    "id": "M17",
+    "nameKo": "별",
+    "nameEn": "The Star",
+    "arcana": "major",
+    "suit": null,
+    "rank": 17,
+    "symbols": "큰 별과 작은 별들, 물과 땅으로 물을 붓는 인물, 열린 풍경. 고갈 이후의 보충과 신뢰를 읽는다.",
+    "upright": "희망, 회복, 진솔함, 긴 호흡의 방향. 당장 완성된 결과보다 다시 시도할 여지를 뜻한다.",
+    "reversed": "낙담, 자기 신뢰 저하, 회복 자원과 단절. 작고 구체적인 지지를 연결한다.",
+    "question": "“내가 다시 믿고 돌볼 수 있는 작은 가능성은 무엇인가?” 원전에는 상실·결핍과 희망이 병존하므로 ‘원전도 오직 행운’이라고 설명하지 않는다.",
+    "image": "assets/cards/M17.webp",
+    "originalImage": "assets/original/M17.png",
+    "illustrationNote": "RWS를 바탕으로 새로 만든 학습용 일러스트. 원전 그림과 세부 표현은 다를 수 있습니다.",
+    "sources": [
+      "waite_part_2",
+      "waite_part_3"
+    ],
+    "meaningVersion": "rws_learning_1.0.0"
+  },
+  {
+    "id": "M18",
+    "nameKo": "달",
+    "nameEn": "The Moon",
+    "arcana": "major",
+    "suit": null,
+    "rank": 18,
+    "symbols": "달, 개와 늑대, 물에서 올라오는 가재, 두 탑 사이의 길. 낯선 감각과 불명확한 경로가 나타난다.",
+    "upright": "불확실성, 상상, 두려움, 정보 부족. 직관을 관찰하되 증거와 혼동하지 않는다.",
+    "reversed": "혼란의 일부 해소, 숨겨둔 걱정의 표면화 또는 계속되는 오해. 확인 가능한 정보를 먼저 구한다.",
+    "question": "“실제로 아는 것과 두려워서 추정하는 것은 무엇인가?” 거짓말·외도·음모가 실제 존재한다는 증거로 쓰지 않는다.",
+    "image": "assets/cards/M18.webp",
+    "originalImage": "assets/original/M18.png",
+    "illustrationNote": "RWS를 바탕으로 새로 만든 학습용 일러스트. 원전 그림과 세부 표현은 다를 수 있습니다.",
+    "sources": [
+      "waite_part_2",
+      "waite_part_3"
+    ],
+    "meaningVersion": "rws_learning_1.0.0"
+  },
+  {
+    "id": "M19",
+    "nameKo": "태양",
+    "nameEn": "The Sun",
+    "arcana": "major",
+    "suit": null,
+    "rank": 19,
+    "symbols": "큰 태양, 백마 위의 아이, 붉은 깃발, 담장과 해바라기. 개방·활력·명료함의 장면이다.",
+    "upright": "기쁨, 명료한 공유, 성취의 인정, 활력. 무엇이 잘 작동하는지 구체적으로 본다.",
+    "reversed": "기쁨의 지연, 자신감 저하, 과한 낙관, 좋은 결과를 충분히 누리지 못함. 밝은 면이 완전히 사라지는 것은 아니다.",
+    "question": "“이미 잘된 것은 무엇이며 현실적인 한계와 함께 어떻게 누릴까?” 성공률 100%의 표시가 아니다.",
+    "image": "assets/original/M19.png",
+    "originalImage": "assets/original/M19.png",
+    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "sources": [
+      "waite_part_2",
+      "waite_part_3"
+    ],
+    "meaningVersion": "rws_learning_1.0.0"
+  },
+  {
+    "id": "M20",
+    "nameKo": "심판",
+    "nameEn": "Judgement",
+    "arcana": "major",
+    "suit": null,
+    "rank": 20,
+    "symbols": "나팔 부는 천사, 관에서 일어나는 인물들, 산과 물. 부름·재평가·새 단계로의 응답이라는 층을 읽는다.",
+    "upright": "회고, 각성, 결정, 이전 경험을 종합한 재출발. 반복된 경험에서 배운 것을 반영한다.",
+    "reversed": "자기 비난, 결단 지연, 피드백 거부, 과거 평가에 갇힘.",
+    "question": "“어떤 경험을 돌아보고 지금 어떤 응답을 선택할까?” 신적 처벌이나 도덕적 유죄를 판정하지 않는다.",
+    "image": "assets/original/M20.png",
+    "originalImage": "assets/original/M20.png",
+    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "sources": [
+      "waite_part_2",
+      "waite_part_3"
+    ],
+    "meaningVersion": "rws_learning_1.0.0"
+  },
+  {
+    "id": "M21",
+    "nameKo": "세계",
+    "nameEn": "The World",
+    "arcana": "major",
+    "suit": null,
+    "rank": 21,
+    "symbols": "화환 안의 춤추는 인물, 양손의 봉, 네 모서리의 존재들. 한 단계의 통합과 완결을 읽는다.",
+    "upright": "마무리, 통합, 숙련, 더 넓은 맥락으로의 이동. 성취를 정리하고 인계한다.",
+    "reversed": "미완의 마무리, 끝나지 않는 수정, 성취를 인정하지 못함, 다음 단계의 지연.",
+    "question": "“완료의 기준은 무엇이며 남은 마지막 항목은 무엇인가?” 끝남은 이후 변화가 없다는 뜻이 아니다.",
+    "image": "assets/original/M21.png",
+    "originalImage": "assets/original/M21.png",
+    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "sources": [
+      "waite_part_2",
+      "waite_part_3"
+    ],
+    "meaningVersion": "rws_learning_1.0.0"
+  },
+  {
+    "id": "W01",
+    "nameKo": "완드 에이스",
+    "nameEn": "Ace of Wands",
+    "arcana": "minor",
+    "suit": "wands",
+    "rank": 1,
+    "symbols": "구름에서 나온 손이 새싹 난 막대를 내민다. 뒤에는 강과 성이 보인다. 시작할 생동감과 아직 자라야 할 가능성이다.",
+    "upright": "의욕, 창의적 충동, 새 시도, 시작할 계기. 관심을 작은 행동으로 바꾼다.",
+    "reversed": "동기 저하, 출발 지연, 금방 꺼지는 열정. 아이디어의 문제인지 여력 부족인지 구별한다.",
+    "question": "“오늘 짧게 시험할 수 있는 첫 행동은 무엇인가?”",
+    "image": "assets/cards/W01.webp",
+    "originalImage": "assets/original/W01.png",
+    "illustrationNote": "RWS를 바탕으로 새로 만든 학습용 일러스트. 원전 그림과 세부 표현은 다를 수 있습니다.",
+    "sources": [
+      "waite_part_2",
+      "waite_part_3"
+    ],
+    "meaningVersion": "rws_learning_1.0.0"
+  },
+  {
+    "id": "W02",
+    "nameKo": "완드 2",
+    "nameEn": "Two of Wands",
+    "arcana": "minor",
+    "suit": "wands",
+    "rank": 2,
+    "symbols": "성 위에서 지구본을 든 인물, 고정된 막대와 손에 든 막대, 넓은 바깥 풍경. 확보한 기반과 확장의 가능성을 비교한다.",
+    "upright": "계획, 전망, 선택지 비교, 익숙한 범위를 넘을 준비.",
+    "reversed": "미지에 대한 두려움, 준비 부족, 계획 속에만 머무름 또는 지나치게 좁은 시야.",
+    "question": "“현재 기반을 유지하면서 어떤 작은 확장 실험을 할까?” 원전의 자산·만족과 고뇌가 공존하는 의미를 단순한 ‘선택’ 하나로 축소하지 않는다.",
+    "image": "assets/original/W02.png",
+    "originalImage": "assets/original/W02.png",
+    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "sources": [
+      "waite_part_2",
+      "waite_part_3"
+    ],
+    "meaningVersion": "rws_learning_1.0.0"
+  },
+  {
+    "id": "W03",
+    "nameKo": "완드 3",
+    "nameEn": "Three of Wands",
+    "arcana": "minor",
+    "suit": "wands",
+    "rank": 3,
+    "symbols": "높은 곳에서 배들이 있는 바다를 보는 인물과 세 막대. 이미 시작한 일이 바깥과 연결되는 장면이다.",
+    "upright": "확장, 협력, 실행 이후의 전망, 투자한 노력의 진행 상황 살피기.",
+    "reversed": "확장 지연, 외부 조건의 어긋남, 후속 계획 부족. 기대와 실제 반응을 비교한다.",
+    "question": "“출발 이후 어떤 신호를 확인하고 다음 단계를 준비할까?”",
+    "image": "assets/cards/W03.webp",
+    "originalImage": "assets/original/W03.png",
+    "illustrationNote": "RWS를 바탕으로 새로 만든 학습용 일러스트. 원전 그림과 세부 표현은 다를 수 있습니다.",
+    "sources": [
+      "waite_part_2",
+      "waite_part_3"
+    ],
+    "meaningVersion": "rws_learning_1.0.0"
+  },
+  {
+    "id": "W04",
+    "nameKo": "완드 4",
+    "nameEn": "Four of Wands",
+    "arcana": "minor",
+    "suit": "wands",
+    "rank": 4,
+    "symbols": "화환으로 연결된 네 막대, 꽃을 든 인물들, 성과 모임. 축하할 기반과 공동체를 보여준다.",
+    "upright": "이정표, 환대, 정착, 함께 성취를 인정함. 완성 전의 작은 축하도 가능하다.",
+    "reversed": "소속감의 어긋남, 불안정한 생활 기반, 축하의 지연 또는 사적인 만족. 원전은 역방향에도 좋은 의미가 유지된다고 설명한다.",
+    "question": "“어떤 이정표를 누구와 인정하고 기반을 다질까?” 결혼 확정 카드로 쓰지 않는다.",
+    "image": "assets/cards/W04.webp",
+    "originalImage": "assets/original/W04.png",
+    "illustrationNote": "RWS를 바탕으로 새로 만든 학습용 일러스트. 원전 그림과 세부 표현은 다를 수 있습니다.",
+    "sources": [
+      "waite_part_2",
+      "waite_part_3"
+    ],
+    "meaningVersion": "rws_learning_1.0.0"
+  },
+  {
+    "id": "W05",
+    "nameKo": "완드 5",
+    "nameEn": "Five of Wands",
+    "arcana": "minor",
+    "suit": "wands",
+    "rank": 5,
+    "symbols": "다섯 인물이 서로 얽힌 막대를 들고 움직인다. 합의되지 않은 경쟁과 연습의 여지를 함께 본다.",
+    "upright": "의견 충돌, 경쟁, 조율 전의 소란, 역량 시험. 규칙이 있으면 건설적인 토론이 될 수 있다.",
+    "reversed": "갈등 회피, 표면 아래의 긴장 또는 경쟁의 정리. 관계가 조용하다는 이유만으로 해결됐다고 보지 않는다.",
+    "question": "“공통 목표와 토론 규칙을 어떻게 정할까?”",
+    "image": "assets/cards/W05.webp",
+    "originalImage": "assets/original/W05.png",
+    "illustrationNote": "RWS를 바탕으로 새로 만든 학습용 일러스트. 원전 그림과 세부 표현은 다를 수 있습니다.",
+    "sources": [
+      "waite_part_2",
+      "waite_part_3"
+    ],
+    "meaningVersion": "rws_learning_1.0.0"
+  },
+  {
+    "id": "W06",
+    "nameKo": "완드 6",
+    "nameEn": "Six of Wands",
+    "arcana": "minor",
+    "suit": "wands",
+    "rank": 6,
+    "symbols": "월계관을 쓴 기수와 이를 둘러싼 사람들, 월계 장식의 막대. 사회적인 인정이 중심이다.",
+    "upright": "성취, 인정, 신뢰 회복, 공개된 성과. 타인의 기여도 함께 인정한다.",
+    "reversed": "인정 지연, 외부 평가 의존, 과시, 자신감 흔들림.",
+    "question": "“어떤 성과를 어떤 근거로 공유하고 누구의 기여를 밝힐까?”",
+    "image": "assets/cards/W06.webp",
+    "originalImage": "assets/original/W06.png",
+    "illustrationNote": "RWS를 바탕으로 새로 만든 학습용 일러스트. 원전 그림과 세부 표현은 다를 수 있습니다.",
+    "sources": [
+      "waite_part_2",
+      "waite_part_3"
+    ],
+    "meaningVersion": "rws_learning_1.0.0"
+  },
+  {
+    "id": "W07",
+    "nameKo": "완드 7",
+    "nameEn": "Seven of Wands",
+    "arcana": "minor",
+    "suit": "wands",
+    "rank": 7,
+    "symbols": "높은 위치의 인물이 아래에서 올라오는 여섯 막대에 맞선다. 확보한 자리를 지키는 긴장이 있다.",
+    "upright": "입장 수호, 경계 설정, 도전에 대응, 유리한 기반의 활용.",
+    "reversed": "압도됨, 지속하기 어려운 방어, 불필요한 싸움에서 물러남. 모든 도전에 응할 필요는 없다.",
+    "question": "“지켜야 할 핵심 경계와 내려놓아도 될 논쟁은 무엇인가?”",
+    "image": "assets/cards/W07.webp",
+    "originalImage": "assets/original/W07.png",
+    "illustrationNote": "RWS를 바탕으로 새로 만든 학습용 일러스트. 원전 그림과 세부 표현은 다를 수 있습니다.",
+    "sources": [
+      "waite_part_2",
+      "waite_part_3"
+    ],
+    "meaningVersion": "rws_learning_1.0.0"
+  },
+  {
+    "id": "W08",
+    "nameKo": "완드 8",
+    "nameEn": "Eight of Wands",
+    "arcana": "minor",
+    "suit": "wands",
+    "rank": 8,
+    "symbols": "사람 없이 여덟 막대가 같은 방향으로 날아가며 열린 풍경을 가로지른다. 움직임과 빠른 전개가 강조된다.",
+    "upright": "진행의 가속, 소통, 신속한 후속 행동, 장애물 이후의 흐름.",
+    "reversed": "지연, 일정 어긋남, 서두른 메시지, 속도 과잉. 빠른 대응과 충분한 확인을 조율한다.",
+    "question": "“지금 확인·전달할 정보와 다음 응답 기한은 무엇인가?” 며칠 안에 연락이 온다는 고정 시간표는 없다.",
+    "image": "assets/original/W08.png",
+    "originalImage": "assets/original/W08.png",
+    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "sources": [
+      "waite_part_2",
+      "waite_part_3"
+    ],
+    "meaningVersion": "rws_learning_1.0.0"
+  },
+  {
+    "id": "W09",
+    "nameKo": "완드 9",
+    "nameEn": "Nine of Wands",
+    "arcana": "minor",
+    "suit": "wands",
+    "rank": 9,
+    "symbols": "머리에 붕대를 감은 인물이 막대를 잡고 뒤의 여덟 막대 앞에 서 있다. 경험에서 생긴 경계와 지침이 보인다.",
+    "upright": "끈기, 대비, 경계 유지, 마지막 구간의 체력 관리.",
+    "reversed": "소진, 지나친 방어, 도움 거절, 회복 필요. 버티는 것만을 정답으로 삼지 않는다.",
+    "question": "“계속할 범위와 쉬거나 도움받을 기준은 무엇인가?”",
+    "image": "assets/original/W09.png",
+    "originalImage": "assets/original/W09.png",
+    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "sources": [
+      "waite_part_2",
+      "waite_part_3"
+    ],
+    "meaningVersion": "rws_learning_1.0.0"
+  },
+  {
+    "id": "W10",
+    "nameKo": "완드 10",
+    "nameEn": "Ten of Wands",
+    "arcana": "minor",
+    "suit": "wands",
+    "rank": 10,
+    "symbols": "인물이 열 막대를 한꺼번에 들고 마을 쪽으로 걷는다. 목적지는 있지만 시야와 이동이 제한된다.",
+    "upright": "책임 과중, 성과의 부담, 혼자 짊어진 업무, 우선순위 필요.",
+    "reversed": "부담 내려놓기·위임 또는 과부하 악화. 실제 분담이 가능한지에 따라 선택한다.",
+    "question": "“없애거나 나누거나 미룰 수 있는 책임은 무엇인가?”",
+    "image": "assets/original/W10.png",
+    "originalImage": "assets/original/W10.png",
+    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "sources": [
+      "waite_part_2",
+      "waite_part_3"
+    ],
+    "meaningVersion": "rws_learning_1.0.0"
+  },
+  {
+    "id": "W11",
+    "nameKo": "완드 시종",
+    "nameEn": "Page of Wands",
+    "arcana": "minor",
+    "suit": "wands",
+    "rank": 11,
+    "symbols": "젊은 인물이 황량한 땅에서 싹 난 막대를 살핀다. 아직 경험하지 않은 가능성을 탐색한다.",
+    "upright": "호기심, 실험, 새로운 제안, 배움의 열정. 결과보다 경험을 얻는 첫 시도다.",
+    "reversed": "쉽게 싫증 냄, 방향 없는 열정, 서투른 전달, 시작에 대한 불안.",
+    "question": "“작고 재미있게 해볼 실험과 배울 점은 무엇인가?”",
+    "image": "assets/original/W11.png",
+    "originalImage": "assets/original/W11.png",
+    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "sources": [
+      "waite_part_2",
+      "waite_part_3"
+    ],
+    "meaningVersion": "rws_learning_1.0.0"
+  },
+  {
+    "id": "W12",
+    "nameKo": "완드 기사",
+    "nameEn": "Knight of Wands",
+    "arcana": "minor",
+    "suit": "wands",
+    "rank": 12,
+    "symbols": "들린 앞발의 말과 무장한 기수, 막대, 건조한 풍경. 적극적 이동과 성급함이 함께 보인다.",
+    "upright": "모험, 추진, 적극적 도전, 환경을 바꾸려는 행동.",
+    "reversed": "충동, 중단, 일관성 부족, 갈등을 만드는 과속. 시작과 지속의 차이를 본다.",
+    "question": "“추진력을 살리면서 완료까지 이어갈 장치는 무엇인가?”",
+    "image": "assets/original/W12.png",
+    "originalImage": "assets/original/W12.png",
+    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "sources": [
+      "waite_part_2",
+      "waite_part_3"
+    ],
+    "meaningVersion": "rws_learning_1.0.0"
+  },
+  {
+    "id": "W13",
+    "nameKo": "완드 여왕",
+    "nameEn": "Queen of Wands",
+    "arcana": "minor",
+    "suit": "wands",
+    "rank": 13,
+    "symbols": "해바라기와 막대, 사자 장식 왕좌, 발치의 검은 고양이. 자신감과 생동감, 독립성을 읽는다.",
+    "upright": "따뜻한 자신감, 창의적 표현, 주도적인 참여, 주변의 가능성을 북돋움.",
+    "reversed": "비교·질투, 위축, 과도한 주목 욕구 또는 지친 자신감.",
+    "question": "“남의 승인과 무관하게 내 열정을 어떻게 표현할까?” 고양이를 악의나 특정 영적 능력의 증거로 보지 않는다.",
+    "image": "assets/cards/W13.webp",
+    "originalImage": "assets/original/W13.png",
+    "illustrationNote": "RWS를 바탕으로 새로 만든 학습용 일러스트. 원전 그림과 세부 표현은 다를 수 있습니다.",
+    "sources": [
+      "waite_part_2",
+      "waite_part_3"
+    ],
+    "meaningVersion": "rws_learning_1.0.0"
+  },
+  {
+    "id": "W14",
+    "nameKo": "완드 왕",
+    "nameEn": "King of Wands",
+    "arcana": "minor",
+    "suit": "wands",
+    "rank": 14,
+    "symbols": "막대를 든 왕, 사자와 도롱뇽 무늬, 곧 행동할 듯한 자세. 비전과 영향력의 운영을 읽는다.",
+    "upright": "비전 제시, 과감한 기획, 책임 있는 리더십, 사람을 모아 실행함.",
+    "reversed": "독단, 성급한 명령, 비현실적 기대, 실무와 분리된 큰소리.",
+    "question": "“내 비전을 다른 사람이 실행할 수 있는 목표와 권한으로 바꿨는가?”",
+    "image": "assets/original/W14.png",
+    "originalImage": "assets/original/W14.png",
+    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "sources": [
+      "waite_part_2",
+      "waite_part_3"
+    ],
+    "meaningVersion": "rws_learning_1.0.0"
+  },
+  {
+    "id": "C01",
+    "nameKo": "컵 에이스",
+    "nameEn": "Ace of Cups",
+    "arcana": "minor",
+    "suit": "cups",
+    "rank": 1,
+    "symbols": "구름의 손이 잔을 받치고, 물줄기가 수면으로 흐르며 비둘기가 내려온다. 받아들이고 나누는 정서적 가능성을 읽는다.",
+    "upright": "마음 열기, 새 감정, 공감, 창조적 영감, 돌봄의 시작.",
+    "reversed": "감정 억제, 정서적 고갈, 표현 지연 또는 자기 돌봄의 필요.",
+    "question": "“내 감정을 어떻게 알아차리고 부담 없는 방식으로 표현할까?” 새 연애가 반드시 생긴다는 예고는 아니다.",
+    "image": "assets/original/C01.png",
+    "originalImage": "assets/original/C01.png",
+    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "sources": [
+      "waite_part_2",
+      "waite_part_3"
+    ],
+    "meaningVersion": "rws_learning_1.0.0"
+  },
+  {
+    "id": "C02",
+    "nameKo": "컵 2",
+    "nameEn": "Two of Cups",
+    "arcana": "minor",
+    "suit": "cups",
+    "rank": 2,
+    "symbols": "두 사람이 잔을 마주 들고, 위에는 날개 달린 사자 머리와 카두케우스가 있다. 서로를 향하는 교류가 중심이다.",
+    "upright": "상호성, 화해, 협력, 동의에 기반한 관계. 서로 주고받는 것이 있는지 본다.",
+    "reversed": "감정의 불균형, 불일치, 어긋난 소통, 자기 자신과의 관계 문제.",
+    "question": "“상대와 확인한 공통점과 아직 합의하지 않은 기대는 무엇인가?” 상대가 사랑한다는 사실 증명으로 쓰지 않는다.",
+    "image": "assets/original/C02.png",
+    "originalImage": "assets/original/C02.png",
+    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "sources": [
+      "waite_part_2",
+      "waite_part_3"
+    ],
+    "meaningVersion": "rws_learning_1.0.0"
+  },
+  {
+    "id": "C03",
+    "nameKo": "컵 3",
+    "nameEn": "Three of Cups",
+    "arcana": "minor",
+    "suit": "cups",
+    "rank": 3,
+    "symbols": "세 인물이 잔을 높이 들고, 주변에 열매와 작물이 있다. 공동의 기쁨과 지지망을 보여준다.",
+    "upright": "우정, 축하, 협업, 정서적 지지, 모임을 통한 회복.",
+    "reversed": "소외, 뒷말, 과한 사교, 무리의 기대에 맞추느라 생기는 피로 또는 혼자 쉴 필요.",
+    "question": "“누구와 기쁨을 나누고 어떤 모임에서는 경계를 세울까?” 세 인물이 있다는 이유로 삼각관계·외도를 단정하지 않는다.",
+    "image": "assets/original/C03.png",
+    "originalImage": "assets/original/C03.png",
+    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "sources": [
+      "waite_part_2",
+      "waite_part_3"
+    ],
+    "meaningVersion": "rws_learning_1.0.0"
+  },
+  {
+    "id": "C04",
+    "nameKo": "컵 4",
+    "nameEn": "Four of Cups",
+    "arcana": "minor",
+    "suit": "cups",
+    "rank": 4,
+    "symbols": "나무 아래 팔짱 낀 인물, 앞의 세 잔, 구름에서 내미는 또 다른 잔. 관심과 수용이 멈춘 순간이다.",
+    "upright": "권태, 성찰, 제안 재평가, 잠시 반응을 늦추기. 필요가 달라졌는지 살핀다.",
+    "reversed": "다시 관심 갖기, 새 제안을 보기 또는 회피에서 쉽게 벗어나지 못함.",
+    "question": "“정말 원하지 않는 것인가, 지쳐서 받아들이기 어려운 것인가?”",
+    "image": "assets/original/C04.png",
+    "originalImage": "assets/original/C04.png",
+    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "sources": [
+      "waite_part_2",
+      "waite_part_3"
+    ],
+    "meaningVersion": "rws_learning_1.0.0"
+  },
+  {
+    "id": "C05",
+    "nameKo": "컵 5",
+    "nameEn": "Five of Cups",
+    "arcana": "minor",
+    "suit": "cups",
+    "rank": 5,
+    "symbols": "망토 입은 인물이 엎어진 세 잔을 보고, 뒤에는 선 두 잔과 다리·건물이 있다. 상실과 남은 자원이 함께 있다.",
+    "upright": "실망, 애도, 후회, 잃은 것에 집중함. 슬픔을 서둘러 없애려 하지 않는다.",
+    "reversed": "남은 연결 알아보기, 수용, 다시 도움받기 또는 죄책감에 머묾.",
+    "question": "“충분히 슬퍼할 것은 무엇이며 아직 남아 있는 지지는 무엇인가?”",
+    "image": "assets/original/C05.png",
+    "originalImage": "assets/original/C05.png",
+    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "sources": [
+      "waite_part_2",
+      "waite_part_3"
+    ],
+    "meaningVersion": "rws_learning_1.0.0"
+  },
+  {
+    "id": "C06",
+    "nameKo": "컵 6",
+    "nameEn": "Six of Cups",
+    "arcana": "minor",
+    "suit": "cups",
+    "rank": 6,
+    "symbols": "오래된 마을에서 꽃이 든 잔을 건네는 어린 인물들. 기억·친절·익숙한 관계를 읽는다.",
+    "upright": "향수, 과거의 자원, 순수한 호의, 익숙함에서 얻는 위안.",
+    "reversed": "과거의 이상화, 오래된 역할에 갇힘 또는 성숙과 독립. 과거가 실제로 어땠는지 구분한다.",
+    "question": "“지금 가져올 좋은 기억과 놓아둘 오래된 기대는 무엇인가?” 옛 연인의 재회를 확정하지 않는다.",
+    "image": "assets/original/C06.png",
+    "originalImage": "assets/original/C06.png",
+    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "sources": [
+      "waite_part_2",
+      "waite_part_3"
+    ],
+    "meaningVersion": "rws_learning_1.0.0"
+  },
+  {
+    "id": "C07",
+    "nameKo": "컵 7",
+    "nameEn": "Seven of Cups",
+    "arcana": "minor",
+    "suit": "cups",
+    "rank": 7,
+    "symbols": "구름 속 일곱 잔에 보석·성·뱀·형상 등이 나타나고 아래 인물이 바라본다. 매력적인 상상과 불확실한 선택지다.",
+    "upright": "다양한 가능성, 환상, 우선순위 혼란, 바람과 사실의 혼재.",
+    "reversed": "선택의 구체화, 현실 점검 또는 선택 과부하의 지속. 정보가 모였는지 확인한다.",
+    "question": "“확인할 수 있는 조건으로 선택지 두세 개를 비교하면 무엇이 남는가?”",
+    "image": "assets/original/C07.png",
+    "originalImage": "assets/original/C07.png",
+    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "sources": [
+      "waite_part_2",
+      "waite_part_3"
+    ],
+    "meaningVersion": "rws_learning_1.0.0"
+  },
+  {
+    "id": "C08",
+    "nameKo": "컵 8",
+    "nameEn": "Eight of Cups",
+    "arcana": "minor",
+    "suit": "cups",
+    "rank": 8,
+    "symbols": "여덟 잔을 뒤에 두고 지팡이 든 인물이 산 쪽으로 떠난다. 이미 가진 것과 더 찾는 가치의 긴장이다.",
+    "upright": "정서적으로 충족되지 않는 상황에서 거리 두기, 의미 탐색, 떠남의 검토.",
+    "reversed": "떠나기를 망설임, 익숙한 곳에 머묾, 돌아가 재평가함 또는 정리의 지연.",
+    "question": "“떠나거나 머물 때 지킬 기준과 현실적 준비는 무엇인가?” 원전 역방향은 기쁨·행복·축제 계열이므로 현대 독법과 분리한다.",
+    "image": "assets/original/C08.png",
+    "originalImage": "assets/original/C08.png",
+    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "sources": [
+      "waite_part_2",
+      "waite_part_3"
+    ],
+    "meaningVersion": "rws_learning_1.0.0"
+  },
+  {
+    "id": "C09",
+    "nameKo": "컵 9",
+    "nameEn": "Nine of Cups",
+    "arcana": "minor",
+    "suit": "cups",
+    "rank": 9,
+    "symbols": "앉아 있는 인물 뒤에 아홉 잔이 전시되어 있다. 개인적 만족과 이를 보여주는 태도를 읽는다.",
+    "upright": "만족, 즐거움, 소망과 가까운 성과, 충분함의 인식.",
+    "reversed": "겉보기 만족과 실제 욕구의 차이, 과도한 소비·쾌락, 감사하기 어려움.",
+    "question": "“내가 충분하다고 느끼는 기준은 무엇이며 외형적 성과와 어떻게 다른가?” 모든 소원이 이루어지는 보증은 아니다.",
+    "image": "assets/original/C09.png",
+    "originalImage": "assets/original/C09.png",
+    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "sources": [
+      "waite_part_2",
+      "waite_part_3"
+    ],
+    "meaningVersion": "rws_learning_1.0.0"
+  },
+  {
+    "id": "C10",
+    "nameKo": "컵 10",
+    "nameEn": "Ten of Cups",
+    "arcana": "minor",
+    "suit": "cups",
+    "rank": 10,
+    "symbols": "무지개에 열 잔, 팔을 든 두 어른과 노는 아이들, 집과 풍경. 관계 안의 정서적 안정과 공동의 기쁨이다.",
+    "upright": "화합, 신뢰, 소속감, 함께 그리는 생활과 가치.",
+    "reversed": "관계의 불협화음, 가족·공동체의 기대 압박, 행복한 외양과 실제 경험의 차이.",
+    "question": "“우리에게 좋은 관계란 무엇이며 각자의 필요가 반영되어 있는가?” 특정 가족 형태만 정상이라고 정하지 않는다.",
+    "image": "assets/original/C10.png",
+    "originalImage": "assets/original/C10.png",
+    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "sources": [
+      "waite_part_2",
+      "waite_part_3"
+    ],
+    "meaningVersion": "rws_learning_1.0.0"
+  },
+  {
+    "id": "C11",
+    "nameKo": "컵 시종",
+    "nameEn": "Page of Cups",
+    "arcana": "minor",
+    "suit": "cups",
+    "rank": 11,
+    "symbols": "젊은 인물이 잔에서 나온 물고기를 바라보고 뒤에는 바다가 있다. 예상 밖의 감정·상상과 호기심이다.",
+    "upright": "섬세한 소식, 감정의 첫 표현, 창의적 착상, 다정한 호기심.",
+    "reversed": "표현의 서투름, 지나친 공상, 감정 회피 또는 쉽게 상처받는 반응.",
+    "question": "“아직 서툴지만 진솔하게 말할 수 있는 감정은 무엇인가?”",
+    "image": "assets/original/C11.png",
+    "originalImage": "assets/original/C11.png",
+    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "sources": [
+      "waite_part_2",
+      "waite_part_3"
+    ],
+    "meaningVersion": "rws_learning_1.0.0"
+  },
+  {
+    "id": "C12",
+    "nameKo": "컵 기사",
+    "nameEn": "Knight of Cups",
+    "arcana": "minor",
+    "suit": "cups",
+    "rank": 12,
+    "symbols": "천천히 가는 말 위의 기수가 잔을 들고, 물과 산이 뒤에 보인다. 이상을 품고 제안하러 가는 모습이다.",
+    "upright": "초대, 감성적 제안, 낭만, 예술적 추구, 공감하며 다가감.",
+    "reversed": "실천 없는 약속, 과한 이상화, 변덕, 감정으로 설득하려는 태도.",
+    "question": "“좋은 말과 실제 행동이 얼마나 일치하는가?”",
+    "image": "assets/original/C12.png",
+    "originalImage": "assets/original/C12.png",
+    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "sources": [
+      "waite_part_2",
+      "waite_part_3"
+    ],
+    "meaningVersion": "rws_learning_1.0.0"
+  },
+  {
+    "id": "C13",
+    "nameKo": "컵 여왕",
+    "nameEn": "Queen of Cups",
+    "arcana": "minor",
+    "suit": "cups",
+    "rank": 13,
+    "symbols": "물가의 왕좌에 앉아 정교하고 뚜껑 있는 잔을 바라보는 인물. 깊은 정서적 주의와 수용을 읽는다.",
+    "upright": "공감, 경청, 감정 이해, 돌봄과 직관. 자기 감정도 함께 돌본다.",
+    "reversed": "정서적 과부하, 경계 약화, 타인의 감정을 떠맡음, 자기 필요와 단절.",
+    "question": "“공감하면서도 내 책임과 타인의 책임을 어떻게 구별할까?” 초능력·치유 능력을 인증하지 않는다.",
+    "image": "assets/original/C13.png",
+    "originalImage": "assets/original/C13.png",
+    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "sources": [
+      "waite_part_2",
+      "waite_part_3"
+    ],
+    "meaningVersion": "rws_learning_1.0.0"
+  },
+  {
+    "id": "C14",
+    "nameKo": "컵 왕",
+    "nameEn": "King of Cups",
+    "arcana": "minor",
+    "suit": "cups",
+    "rank": 14,
+    "symbols": "흔들리는 바다 가운데 왕좌, 잔과 홀, 뒤의 배와 물고기. 움직이는 감정 속에서 안정적으로 대응하는 역할이다.",
+    "upright": "정서적 균형, 성숙한 중재, 배려와 판단의 조화, 차분한 리더십.",
+    "reversed": "감정 억압, 불안정한 대응, 교묘한 감정적 압박, 돌봄과 통제의 혼동.",
+    "question": "“감정을 인정하면서도 책임 있는 대응을 어떻게 선택할까?”",
+    "image": "assets/original/C14.png",
+    "originalImage": "assets/original/C14.png",
+    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "sources": [
+      "waite_part_2",
+      "waite_part_3"
+    ],
+    "meaningVersion": "rws_learning_1.0.0"
+  },
+  {
+    "id": "S01",
+    "nameKo": "소드 에이스",
+    "nameEn": "Ace of Swords",
+    "arcana": "minor",
+    "suit": "swords",
+    "rank": 1,
+    "symbols": "구름의 손이 세운 칼, 칼끝의 왕관과 가지, 산. 분별과 돌파의 힘이 강조된다.",
+    "upright": "명료한 생각, 핵심 구분, 진실을 향한 질문, 결단과 정확한 표현.",
+    "reversed": "혼란, 논리의 누락, 부정확한 소통, 명확해 보이지만 검증되지 않은 판단.",
+    "question": "“이 결론을 지지하는 근거와 빠진 정보는 무엇인가?” 원전은 힘·정복·과잉의 양면도 강하게 포함한다.",
+    "image": "assets/original/S01.png",
+    "originalImage": "assets/original/S01.png",
+    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "sources": [
+      "waite_part_2",
+      "waite_part_3"
+    ],
+    "meaningVersion": "rws_learning_1.0.0"
+  },
+  {
+    "id": "S02",
+    "nameKo": "소드 2",
+    "nameEn": "Two of Swords",
+    "arcana": "minor",
+    "suit": "swords",
+    "rank": 2,
+    "symbols": "눈을 가린 인물이 두 칼을 교차해 들고, 뒤에 바다와 초승달이 있다. 방어적 균형과 정보의 제한이다.",
+    "upright": "결정을 보류함, 교착, 균형 유지, 불편한 정보에 대한 방어.",
+    "reversed": "외면하던 문제의 등장, 압박 속 결정, 정보 과부하 또는 균형의 붕괴.",
+    "question": "“결정에 필요한 사실과 아직 듣지 않은 관점은 무엇인가?” 원전에는 무장된 조화·친밀감의 의미도 있다.",
+    "image": "assets/original/S02.png",
+    "originalImage": "assets/original/S02.png",
+    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "sources": [
+      "waite_part_2",
+      "waite_part_3"
+    ],
+    "meaningVersion": "rws_learning_1.0.0"
+  },
+  {
+    "id": "S03",
+    "nameKo": "소드 3",
+    "nameEn": "Three of Swords",
+    "arcana": "minor",
+    "suit": "swords",
+    "rank": 3,
+    "symbols": "세 칼이 심장을 관통하고 비구름이 배경을 이룬다. 아픔과 분리의 이미지를 직접 보여준다.",
+    "upright": "상처, 슬픔, 불편한 깨달음, 관계나 기대의 균열. 아픔의 존재를 인정한다.",
+    "reversed": "아픔의 표현과 회복, 억눌린 슬픔, 상처를 반복해서 되새김. 회복을 서두르지 않는다.",
+    "question": "“무엇이 아프며 지금 필요한 지지와 표현은 무엇인가?” 배신·외도·이별이 발생했다는 단정은 하지 않는다.",
+    "image": "assets/original/S03.png",
+    "originalImage": "assets/original/S03.png",
+    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "sources": [
+      "waite_part_2",
+      "waite_part_3"
+    ],
+    "meaningVersion": "rws_learning_1.0.0"
+  },
+  {
+    "id": "S04",
+    "nameKo": "소드 4",
+    "nameEn": "Four of Swords",
+    "arcana": "minor",
+    "suit": "swords",
+    "rank": 4,
+    "symbols": "누운 기사의 조각상, 벽의 세 칼과 아래 한 칼, 스테인드글라스. 활동 중지와 보호된 휴식의 장면이다.",
+    "upright": "휴식, 거리 두기, 회복을 위한 시간, 행동 전 생각 정리.",
+    "reversed": "다시 움직일 준비 또는 쉬지 못하는 소진. 충분한 휴식 여부로 구별한다.",
+    "question": "“언제 쉬고 어떤 신호가 오면 다시 시작할까?” 죽음이나 입원을 예고하는 그림으로 취급하지 않는다.",
+    "image": "assets/original/S04.png",
+    "originalImage": "assets/original/S04.png",
+    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "sources": [
+      "waite_part_2",
+      "waite_part_3"
+    ],
+    "meaningVersion": "rws_learning_1.0.0"
+  },
+  {
+    "id": "S05",
+    "nameKo": "소드 5",
+    "nameEn": "Five of Swords",
+    "arcana": "minor",
+    "suit": "swords",
+    "rank": 5,
+    "symbols": "칼을 모아 든 인물과 뒤돌아서는 사람들, 거친 하늘. 승패 이후 남은 관계의 비용을 본다.",
+    "upright": "대립, 대가가 큰 승리, 굴욕, 공동 목표를 잃은 경쟁.",
+    "reversed": "화해 시도, 싸움에서 물러남 또는 풀리지 않은 원한. 사과와 책임을 실제로 확인한다.",
+    "question": "“이 논쟁에서 이기는 비용은 무엇이며 어떤 경계를 남겨야 할까?”",
+    "image": "assets/original/S05.png",
+    "originalImage": "assets/original/S05.png",
+    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "sources": [
+      "waite_part_2",
+      "waite_part_3"
+    ],
+    "meaningVersion": "rws_learning_1.0.0"
+  },
+  {
+    "id": "S06",
+    "nameKo": "소드 6",
+    "nameEn": "Six of Swords",
+    "arcana": "minor",
+    "suit": "swords",
+    "rank": 6,
+    "symbols": "뱃사공, 몸을 가린 승객과 어린 인물, 배에 꽂힌 여섯 칼. 짐을 가진 채 다른 곳으로 이동한다.",
+    "upright": "점진적 이동, 어려움과 거리 두기, 도움받는 전환, 더 차분한 조건으로 옮김.",
+    "reversed": "전환 지연, 해결되지 않은 짐, 돌아가는 패턴 또는 이동 조건의 부족.",
+    "question": "“다음 단계로 갈 때 필요한 도움과 함께 정리할 짐은 무엇인가?” 이동만으로 모든 문제가 사라진다고 하지 않는다.",
+    "image": "assets/original/S06.png",
+    "originalImage": "assets/original/S06.png",
+    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "sources": [
+      "waite_part_2",
+      "waite_part_3"
+    ],
+    "meaningVersion": "rws_learning_1.0.0"
+  },
+  {
+    "id": "S07",
+    "nameKo": "소드 7",
+    "nameEn": "Seven of Swords",
+    "arcana": "minor",
+    "suit": "swords",
+    "rank": 7,
+    "symbols": "인물이 다섯 칼을 들고 뒤를 돌아보며 두 칼은 남아 있고 배경에 진영이 있다. 은밀한 전략과 미완의 실행을 읽는다.",
+    "upright": "전략, 독립적 행동, 회피, 정보의 불균형, 솔직하지 못한 접근의 가능성.",
+    "reversed": "전략 수정, 책임 인정, 정보 공개 또는 숨김을 지속하기 어려움.",
+    "question": "“공유하지 않은 정보가 무엇이며 이 방식은 신뢰를 해치지 않는가?” 상대를 도둑·사기꾼·외도자로 지목하지 않는다.",
+    "image": "assets/original/S07.png",
+    "originalImage": "assets/original/S07.png",
+    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "sources": [
+      "waite_part_2",
+      "waite_part_3"
+    ],
+    "meaningVersion": "rws_learning_1.0.0"
+  },
+  {
+    "id": "S08",
+    "nameKo": "소드 8",
+    "nameEn": "Eight of Swords",
+    "arcana": "minor",
+    "suit": "swords",
+    "rank": 8,
+    "symbols": "눈가리개와 묶인 팔, 주변의 칼, 젖은 땅과 먼 성. 제약과 제한된 시야가 보인다.",
+    "upright": "갇힌 느낌, 선택지 축소, 두려움과 실제 제약의 결합. 자원·권력·환경의 제약도 인정한다.",
+    "reversed": "다른 선택을 보기, 도움 요청, 제약을 줄임 또는 무력감의 지속.",
+    "question": "“내가 바꿀 수 있는 조건과 외부 지원이 필요한 조건은 무엇인가?” ‘모두 네 생각 탓’이라는 피해자 비난을 피한다.",
+    "image": "assets/original/S08.png",
+    "originalImage": "assets/original/S08.png",
+    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "sources": [
+      "waite_part_2",
+      "waite_part_3"
+    ],
+    "meaningVersion": "rws_learning_1.0.0"
+  },
+  {
+    "id": "S09",
+    "nameKo": "소드 9",
+    "nameEn": "Nine of Swords",
+    "arcana": "minor",
+    "suit": "swords",
+    "rank": 9,
+    "symbols": "침대 위에서 얼굴을 감싼 인물과 벽의 아홉 칼. 걱정과 고통의 경험을 묘사한다.",
+    "upright": "반복되는 걱정, 후회, 수치심, 최악의 장면을 떠올림. 느낌의 강도와 사건의 확률은 다르다.",
+    "reversed": "걱정을 말로 꺼내고 지지받기 또는 감추어진 고통의 지속.",
+    "question": "“걱정 중 실제로 확인된 것과 도움을 청할 부분은 무엇인가?” 정신질환이나 수면장애를 진단하지 않는다.",
+    "image": "assets/original/S09.png",
+    "originalImage": "assets/original/S09.png",
+    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "sources": [
+      "waite_part_2",
+      "waite_part_3"
+    ],
+    "meaningVersion": "rws_learning_1.0.0"
+  },
+  {
+    "id": "S10",
+    "nameKo": "소드 10",
+    "nameEn": "Ten of Swords",
+    "arcana": "minor",
+    "suit": "swords",
+    "rank": 10,
+    "symbols": "열 칼이 꽂힌 채 누운 인물, 어두운 하늘 너머 밝아오는 지평선. 한 패턴의 극한과 끝을 읽는다.",
+    "upright": "한계 도달, 아픈 마무리, 더 지속하기 어려운 방식의 종료. 추가 부담을 줄인다.",
+    "reversed": "끝난 상황에서 회복하기 또는 끝을 인정하기 어려움. 회복의 구체적 조건을 확인한다.",
+    "question": "“무엇을 더 악화시키지 않고 마무리하며 어떤 지지를 연결할까?” 실제 사망·폭력 사건을 예언하지 않는다.",
+    "image": "assets/original/S10.png",
+    "originalImage": "assets/original/S10.png",
+    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "sources": [
+      "waite_part_2",
+      "waite_part_3"
+    ],
+    "meaningVersion": "rws_learning_1.0.0"
+  },
+  {
+    "id": "S11",
+    "nameKo": "소드 시종",
+    "nameEn": "Page of Swords",
+    "arcana": "minor",
+    "suit": "swords",
+    "rank": 11,
+    "symbols": "바람 부는 언덕에서 칼을 들고 주변을 살피는 인물, 움직이는 구름과 나무. 민감한 관찰과 준비 자세다.",
+    "upright": "호기심, 정보 수집, 질문, 비판적 검토, 말하기를 배우는 태도.",
+    "reversed": "소문, 검증 없는 발언, 과도한 경계, 정보만 모으고 실행하지 않음.",
+    "question": "“출처를 확인했으며 질문을 공정하게 표현했는가?” 감시·스토킹의 권유로 연결하지 않는다.",
+    "image": "assets/original/S11.png",
+    "originalImage": "assets/original/S11.png",
+    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "sources": [
+      "waite_part_2",
+      "waite_part_3"
+    ],
+    "meaningVersion": "rws_learning_1.0.0"
+  },
+  {
+    "id": "S12",
+    "nameKo": "소드 기사",
+    "nameEn": "Knight of Swords",
+    "arcana": "minor",
+    "suit": "swords",
+    "rank": 12,
+    "symbols": "칼을 든 채 질주하는 기수와 거센 바람. 지적 확신과 빠른 행동이 두드러진다.",
+    "upright": "결단, 논점 돌파, 빠른 대응, 뚜렷한 목표를 향한 추진.",
+    "reversed": "성급한 판단, 공격적 소통, 무리한 돌진, 방향을 잃은 속도.",
+    "question": "“지금의 급함이 정확성과 다른 사람의 목소리를 밀어내고 있지 않은가?”",
+    "image": "assets/original/S12.png",
+    "originalImage": "assets/original/S12.png",
+    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "sources": [
+      "waite_part_2",
+      "waite_part_3"
+    ],
+    "meaningVersion": "rws_learning_1.0.0"
+  },
+  {
+    "id": "S13",
+    "nameKo": "소드 여왕",
+    "nameEn": "Queen of Swords",
+    "arcana": "minor",
+    "suit": "swords",
+    "rank": 13,
+    "symbols": "세운 칼과 뻗은 손, 구름·나비 장식의 왕좌. 명확한 경계와 열린 판단을 함께 읽는다.",
+    "upright": "분별, 정직한 소통, 경험에서 얻은 지혜, 독립성과 경계.",
+    "reversed": "냉소, 가혹한 평가, 방어적 단절 또는 명확한 거절을 하지 못함.",
+    "question": "“사실을 분명히 말하면서도 상대의 존엄을 어떻게 지킬까?” 원전의 과부·불임 등의 표현을 현대 인물 판단에 쓰지 않는다.",
+    "image": "assets/original/S13.png",
+    "originalImage": "assets/original/S13.png",
+    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "sources": [
+      "waite_part_2",
+      "waite_part_3"
+    ],
+    "meaningVersion": "rws_learning_1.0.0"
+  },
+  {
+    "id": "S14",
+    "nameKo": "소드 왕",
+    "nameEn": "King of Swords",
+    "arcana": "minor",
+    "suit": "swords",
+    "rank": 14,
+    "symbols": "정면을 향한 왕과 칼, 나비 무늬 왕좌, 하늘과 나무. 사고와 기준을 운영하는 권한이다.",
+    "upright": "분석, 전문적 판단, 일관된 기준, 공정한 의사결정과 책임.",
+    "reversed": "지적 오만, 기준의 악용, 강압적 언어, 편향된 판단.",
+    "question": "“내가 정한 기준은 검증 가능하며 누구에게나 일관되게 적용되는가?” 전문 자격이나 법적 정당성을 카드로 인증하지 않는다.",
+    "image": "assets/original/S14.png",
+    "originalImage": "assets/original/S14.png",
+    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "sources": [
+      "waite_part_2",
+      "waite_part_3"
+    ],
+    "meaningVersion": "rws_learning_1.0.0"
+  },
+  {
+    "id": "P01",
+    "nameKo": "펜타클 에이스",
+    "nameEn": "Ace of Pentacles",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "rank": 1,
+    "symbols": "구름의 손이 동전을 내밀고, 정원의 길이 아치 너머 산으로 이어진다. 현실에서 자랄 수 있는 자원과 통로다.",
+    "upright": "구체적 기회, 시작 자원, 기술·생활의 기반 마련, 실천 가능한 제안.",
+    "reversed": "준비 부족, 놓친 기회, 지속하기 어려운 조건, 자원의 불안정.",
+    "question": "“이 기회를 실제로 유지하려면 어떤 시간·비용·조건이 필요한가?” 원전 역방향은 부의 어두운 면과 큰 재산도 병기해 단순한 기회 상실과 다르다.",
+    "image": "assets/original/P01.png",
+    "originalImage": "assets/original/P01.png",
+    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "sources": [
+      "waite_part_2",
+      "waite_part_3"
+    ],
+    "meaningVersion": "rws_learning_1.0.0"
+  },
+  {
+    "id": "P02",
+    "nameKo": "펜타클 2",
+    "nameEn": "Two of Pentacles",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "rank": 2,
+    "symbols": "두 동전이 무한대 모양 끈으로 연결되고 인물 뒤의 배들이 파도 위에 있다. 움직이는 조건 속에서 자원을 조율한다.",
+    "upright": "일정·예산의 균형, 우선순위, 유연한 대응, 여러 책임 다루기.",
+    "reversed": "과부하, 불규칙, 자원 배분 실패, 감당할 수 없는 병행.",
+    "question": "“이번 주 반드시 할 일과 줄일 일을 어떻게 나눌까?”",
+    "image": "assets/original/P02.png",
+    "originalImage": "assets/original/P02.png",
+    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "sources": [
+      "waite_part_2",
+      "waite_part_3"
+    ],
+    "meaningVersion": "rws_learning_1.0.0"
+  },
+  {
+    "id": "P03",
+    "nameKo": "펜타클 3",
+    "nameEn": "Three of Pentacles",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "rank": 3,
+    "symbols": "건물 안의 장인과 도면을 든 인물들, 세 펜타클 장식. 기술·설계·협업의 만남이다.",
+    "upright": "전문성, 협업, 피드백, 역할 분담, 기준에 따른 숙련.",
+    "reversed": "협업 불일치, 기준 미공유, 미숙함, 기여를 인정하지 않음.",
+    "question": "“완성 기준과 역할을 누구와 확인하고 어떤 피드백을 받을까?”",
+    "image": "assets/original/P03.png",
+    "originalImage": "assets/original/P03.png",
+    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "sources": [
+      "waite_part_2",
+      "waite_part_3"
+    ],
+    "meaningVersion": "rws_learning_1.0.0"
+  },
+  {
+    "id": "P04",
+    "nameKo": "펜타클 4",
+    "nameEn": "Four of Pentacles",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "rank": 4,
+    "symbols": "동전을 가슴에 붙들고 머리 위와 두 발 아래에도 둔 인물, 뒤의 도시. 지키려는 태도가 움직임도 제한한다.",
+    "upright": "안정 확보, 절약, 소유 지키기, 통제. 안전을 위한 경계가 필요한지 본다.",
+    "reversed": "집착을 풀기 또는 손실 두려움의 심화, 무분별한 지출. 실제 행동으로 구별한다.",
+    "question": "“지켜야 할 최소 기반과 유연하게 써도 될 자원은 무엇인가?” 원전 역방향에는 지연·반대가 중심으로 등장한다.",
+    "image": "assets/original/P04.png",
+    "originalImage": "assets/original/P04.png",
+    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "sources": [
+      "waite_part_2",
+      "waite_part_3"
+    ],
+    "meaningVersion": "rws_learning_1.0.0"
+  },
+  {
+    "id": "P05",
+    "nameKo": "펜타클 5",
+    "nameEn": "Five of Pentacles",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "rank": 5,
+    "symbols": "눈 속을 걷는 두 인물, 신체적 어려움을 암시하는 묘사, 불빛이 있는 창. 결핍과 배제의 경험이 중심이다.",
+    "upright": "자원 부족, 소외, 지원 접근의 어려움, 불안정한 생활 기반.",
+    "reversed": "도움에 연결되기, 회복의 실마리 또는 결핍이 지속되는 상황. 창의 불빛을 ‘지원이 반드시 제공된다’는 증거로 보지 않는다.",
+    "question": "“실제로 접근 가능한 사람·서비스·자원은 무엇인가?” 원전 역방향은 무질서·불화 계열로 현대의 회복 독법과 다르다.",
+    "image": "assets/original/P05.png",
+    "originalImage": "assets/original/P05.png",
+    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "sources": [
+      "waite_part_2",
+      "waite_part_3"
+    ],
+    "meaningVersion": "rws_learning_1.0.0"
+  },
+  {
+    "id": "P06",
+    "nameKo": "펜타클 6",
+    "nameEn": "Six of Pentacles",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "rank": 6,
+    "symbols": "저울을 들고 동전을 나누는 인물과 받는 사람들. 자원 교환과 그 안의 권력 차이를 함께 본다.",
+    "upright": "지원, 나눔, 적절한 보상, 주고받기의 균형. 도움의 조건도 확인한다.",
+    "reversed": "조건부 지원, 불공정한 교환, 과도한 베풂, 받는 데 따르는 압박.",
+    "question": "“이 교환은 서로 동의한 조건이며 거절할 자유가 있는가?”",
+    "image": "assets/original/P06.png",
+    "originalImage": "assets/original/P06.png",
+    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "sources": [
+      "waite_part_2",
+      "waite_part_3"
+    ],
+    "meaningVersion": "rws_learning_1.0.0"
+  },
+  {
+    "id": "P07",
+    "nameKo": "펜타클 7",
+    "nameEn": "Seven of Pentacles",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "rank": 7,
+    "symbols": "도구에 기대어 작물에 달린 펜타클을 살피는 인물. 노동 중간의 평가와 기다림이다.",
+    "upright": "노력 점검, 장기 관점, 인내, 결과를 보고 방식 조정.",
+    "reversed": "성과 없는 반복, 조급함, 투입 대비 결과의 불균형, 수정 기준의 부재.",
+    "question": "“언제 무엇을 보고 계속·수정·중단을 결정할까?” 원전은 돈·거래를 비롯한 상반된 의미를 병기하며 현대의 인내 키워드만으로 구성되지 않는다.",
+    "image": "assets/original/P07.png",
+    "originalImage": "assets/original/P07.png",
+    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "sources": [
+      "waite_part_2",
+      "waite_part_3"
+    ],
+    "meaningVersion": "rws_learning_1.0.0"
+  },
+  {
+    "id": "P08",
+    "nameKo": "펜타클 8",
+    "nameEn": "Eight of Pentacles",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "rank": 8,
+    "symbols": "장인이 동전에 문양을 새기며 완성된 작업들이 옆에 놓여 있다. 반복과 기술의 세련화다.",
+    "upright": "연습, 숙련, 세부 개선, 꾸준한 작업, 배움의 실제 적용.",
+    "reversed": "완벽주의, 기계적인 반복, 집중력 저하, 실력과 결과의 불일치 또는 편법.",
+    "question": "“무엇을 반복하고 어떤 피드백으로 개선을 확인할까?” 같은 오류를 반복하는 시간을 숙련으로 착각하지 않는다.",
+    "image": "assets/original/P08.png",
+    "originalImage": "assets/original/P08.png",
+    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "sources": [
+      "waite_part_2",
+      "waite_part_3"
+    ],
+    "meaningVersion": "rws_learning_1.0.0"
+  },
+  {
+    "id": "P09",
+    "nameKo": "펜타클 9",
+    "nameEn": "Nine of Pentacles",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "rank": 9,
+    "symbols": "풍요로운 정원의 인물, 포도와 펜타클, 손목의 새. 가꾼 기반과 이를 누리는 태도를 읽는다.",
+    "upright": "자립, 숙련의 보상, 생활의 여유, 신중한 자원 관리, 개인적 만족.",
+    "reversed": "외형적 풍요에 대한 압박, 자립의 불안, 과한 소비, 성취를 누리지 못함.",
+    "question": "“타인과의 연결을 유지하며 어떤 자립과 여유를 만들까?” 독신이나 부유함을 실제 신상으로 단정하지 않는다.",
+    "image": "assets/original/P09.png",
+    "originalImage": "assets/original/P09.png",
+    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "sources": [
+      "waite_part_2",
+      "waite_part_3"
+    ],
+    "meaningVersion": "rws_learning_1.0.0"
+  },
+  {
+    "id": "P10",
+    "nameKo": "펜타클 10",
+    "nameEn": "Ten of Pentacles",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "rank": 10,
+    "symbols": "노인·어른·아이와 개들, 집으로 이어지는 아치, 열 펜타클. 세대와 공동체에 걸친 기반이다.",
+    "upright": "장기적 안정, 축적, 전승, 가족·조직의 자원, 오래 유지할 구조.",
+    "reversed": "기반의 불안, 자산·가치관 갈등, 전통의 압박, 오래된 구조의 비용.",
+    "question": "“이 기반은 누구를 포함하며 다음 사람에게 무엇을 남기는가?” 상속 액수나 수령 여부를 예측하지 않는다.",
+    "image": "assets/original/P10.png",
+    "originalImage": "assets/original/P10.png",
+    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "sources": [
+      "waite_part_2",
+      "waite_part_3"
+    ],
+    "meaningVersion": "rws_learning_1.0.0"
+  },
+  {
+    "id": "P11",
+    "nameKo": "펜타클 시종",
+    "nameEn": "Page of Pentacles",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "rank": 11,
+    "symbols": "들판의 젊은 인물이 동전을 주의 깊게 바라본다. 현실적 배움과 집중의 시작이다.",
+    "upright": "기초 학습, 계획, 작은 실천, 현실적 목표, 기술·자원에 관한 제안.",
+    "reversed": "미루기, 실행 없는 계획, 산만한 학습, 기초 점검의 필요.",
+    "question": "“이번 주 무엇을 배우고 어떤 결과물로 확인할까?”",
+    "image": "assets/original/P11.png",
+    "originalImage": "assets/original/P11.png",
+    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "sources": [
+      "waite_part_2",
+      "waite_part_3"
+    ],
+    "meaningVersion": "rws_learning_1.0.0"
+  },
+  {
+    "id": "P12",
+    "nameKo": "펜타클 기사",
+    "nameEn": "Knight of Pentacles",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "rank": 12,
+    "symbols": "움직임이 적은 말과 기수, 손의 동전, 경작된 땅. 느리지만 지속하는 수행이다.",
+    "upright": "신뢰성, 책임, 꾸준한 이행, 실무, 반복 가능한 루틴.",
+    "reversed": "정체, 경직된 습관, 지루함, 과로 또는 책임 회피.",
+    "question": "“지속할 루틴과 바꿔야 할 비효율은 각각 무엇인가?” 느리다는 이유만으로 실패라고 보지 않는다.",
+    "image": "assets/original/P12.png",
+    "originalImage": "assets/original/P12.png",
+    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "sources": [
+      "waite_part_2",
+      "waite_part_3"
+    ],
+    "meaningVersion": "rws_learning_1.0.0"
+  },
+  {
+    "id": "P13",
+    "nameKo": "펜타클 여왕",
+    "nameEn": "Queen of Pentacles",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "rank": 13,
+    "symbols": "식물과 꽃이 있는 왕좌, 품 안의 동전, 주변의 풍요로운 자연과 토끼. 실질적인 돌봄과 생활 운영이다.",
+    "upright": "안정된 생활, 현실적 지원, 자원 관리, 자신과 주변 환경을 돌봄.",
+    "reversed": "돌봄 부담, 자기 방치, 생활과 일의 불균형, 불안 때문에 자원을 통제함.",
+    "question": "“남을 돌보는 일과 내 생활의 지속 가능성을 어떻게 함께 챙길까?” 특정 성별의 가사 역할로 제한하지 않는다.",
+    "image": "assets/original/P13.png",
+    "originalImage": "assets/original/P13.png",
+    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "sources": [
+      "waite_part_2",
+      "waite_part_3"
+    ],
+    "meaningVersion": "rws_learning_1.0.0"
+  },
+  {
+    "id": "P14",
+    "nameKo": "펜타클 왕",
+    "nameEn": "King of Pentacles",
+    "arcana": "minor",
+    "suit": "pentacles",
+    "rank": 14,
+    "symbols": "황소 장식 왕좌, 포도와 식물, 홀과 동전, 뒤의 성. 축적된 기반을 운영하는 책임이다.",
+    "upright": "안정적 운영, 실무 능력, 장기 계획, 신뢰할 수 있는 자원 관리와 관대함.",
+    "reversed": "탐욕, 지위 집착, 소유를 통한 통제, 경직된 운영 또는 기반 관리 실패.",
+    "question": "“쌓은 자원을 지속 가능하고 공정하게 운영하는 기준은 무엇인가?” 투자 수익이나 개인의 순자산을 판정하지 않는다.",
+    "image": "assets/original/P14.png",
+    "originalImage": "assets/original/P14.png",
+    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "sources": [
+      "waite_part_2",
+      "waite_part_3"
+    ],
+    "meaningVersion": "rws_learning_1.0.0"
+  }
+]
