@@ -12,7 +12,8 @@
     "question": "“작게 시험할 첫걸음은 무엇이고, 넘기 전에 확인할 경계는 무엇인가?” 원전의 정방향은 현대의 낙관적인 ‘새 출발’보다 어리석음·과잉을 강하게 포함한다.",
     "image": "assets/cards/M00.webp",
     "originalImage": "assets/original/M00.png",
-    "illustrationNote": "RWS를 바탕으로 새로 만든 학습용 일러스트. 원전 그림과 세부 표현은 다를 수 있습니다.",
+    "artworkOrigin": "ai_generated",
+    "illustrationNote": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요.",
     "sources": [
       "waite_part_2",
       "waite_part_3"
@@ -32,7 +33,8 @@
     "question": "“지금 가진 기술·시간·도구로 실제 보여줄 수 있는 것은 무엇인가?”",
     "image": "assets/cards/M01.webp",
     "originalImage": "assets/original/M01.png",
-    "illustrationNote": "RWS를 바탕으로 새로 만든 학습용 일러스트. 원전 그림과 세부 표현은 다를 수 있습니다.",
+    "artworkOrigin": "ai_generated",
+    "illustrationNote": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요.",
     "sources": [
       "waite_part_2",
       "waite_part_3"
@@ -52,7 +54,8 @@
     "question": "“아직 모르는 것은 무엇이며, 지금은 무엇을 관찰해야 하는가?”",
     "image": "assets/cards/M02.webp",
     "originalImage": "assets/original/M02.png",
-    "illustrationNote": "RWS를 바탕으로 새로 만든 학습용 일러스트. 원전 그림과 세부 표현은 다를 수 있습니다.",
+    "artworkOrigin": "ai_generated",
+    "illustrationNote": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요.",
     "sources": [
       "waite_part_2",
       "waite_part_3"
@@ -72,7 +75,8 @@
     "question": "“이 일이 자라도록 어떤 환경을 돌봐야 하는가?” 임신·출산 여부는 판정하지 않는다. 역방향의 현대 해석은 원전의 빛·해명 등의 독법과 다르다.",
     "image": "assets/cards/M03.webp",
     "originalImage": "assets/original/M03.png",
-    "illustrationNote": "RWS를 바탕으로 새로 만든 학습용 일러스트. 원전 그림과 세부 표현은 다를 수 있습니다.",
+    "artworkOrigin": "ai_generated",
+    "illustrationNote": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요.",
     "sources": [
       "waite_part_2",
       "waite_part_3"
@@ -92,7 +96,8 @@
     "question": "“누가 무엇을 책임지며, 누구를 보호하기 위한 규칙인가?” 카드의 성별을 실제 리더의 성별로 연결하지 않는다.",
     "image": "assets/cards/M04.webp",
     "originalImage": "assets/original/M04.png",
-    "illustrationNote": "RWS를 바탕으로 새로 만든 학습용 일러스트. 원전 그림과 세부 표현은 다를 수 있습니다.",
+    "artworkOrigin": "ai_generated",
+    "illustrationNote": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요.",
     "sources": [
       "waite_part_2",
       "waite_part_3"
@@ -112,7 +117,8 @@
     "question": "“배워야 할 기준은 무엇이고, 지금의 기준은 누구에게 도움이 되는가?” 결혼이나 종교적 권유로 자동 환원하지 않는다.",
     "image": "assets/cards/M05.webp",
     "originalImage": "assets/original/M05.png",
-    "illustrationNote": "RWS를 바탕으로 새로 만든 학습용 일러스트. 원전 그림과 세부 표현은 다를 수 있습니다.",
+    "artworkOrigin": "ai_generated",
+    "illustrationNote": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요.",
     "sources": [
       "waite_part_2",
       "waite_part_3"
@@ -132,7 +138,8 @@
     "question": "“나는 어떤 가치에 따라 선택하며, 상대와 무엇을 합의했는가?” 운명의 배우자라는 인증은 아니다.",
     "image": "assets/cards/M06.webp",
     "originalImage": "assets/original/M06.png",
-    "illustrationNote": "RWS를 바탕으로 새로 만든 학습용 일러스트. 원전 그림과 세부 표현은 다를 수 있습니다.",
+    "artworkOrigin": "ai_generated",
+    "illustrationNote": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요.",
     "sources": [
       "waite_part_2",
       "waite_part_3"
@@ -152,7 +159,8 @@
     "question": "“나를 서로 다른 쪽으로 끄는 요구를 어떻게 조율할 것인가?”",
     "image": "assets/cards/M07.webp",
     "originalImage": "assets/original/M07.png",
-    "illustrationNote": "RWS를 바탕으로 새로 만든 학습용 일러스트. 원전 그림과 세부 표현은 다를 수 있습니다.",
+    "artworkOrigin": "ai_generated",
+    "illustrationNote": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요.",
     "sources": [
       "waite_part_2",
       "waite_part_3"
@@ -172,7 +180,8 @@
     "question": "“세게 누르는 대신 어떻게 꾸준하고 부드럽게 대응할까?”",
     "image": "assets/cards/M08.webp",
     "originalImage": "assets/original/M08.png",
-    "illustrationNote": "RWS를 바탕으로 새로 만든 학습용 일러스트. 원전 그림과 세부 표현은 다를 수 있습니다.",
+    "artworkOrigin": "ai_generated",
+    "illustrationNote": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요.",
     "sources": [
       "waite_part_2",
       "waite_part_3"
@@ -192,7 +201,8 @@
     "question": "“혼자 정리할 부분과 다른 사람에게 확인할 부분을 어떻게 나눌까?” 원전에는 신중함뿐 아니라 위장·기만의 옛 점술 의미도 병기된다.",
     "image": "assets/cards/M09.webp",
     "originalImage": "assets/original/M09.png",
-    "illustrationNote": "RWS를 바탕으로 새로 만든 학습용 일러스트. 원전 그림과 세부 표현은 다를 수 있습니다.",
+    "artworkOrigin": "ai_generated",
+    "illustrationNote": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요.",
     "sources": [
       "waite_part_2",
       "waite_part_3"
@@ -212,7 +222,8 @@
     "question": "“반복되는 조건은 무엇이며 이번에는 어떻게 다르게 대응할까?” 원전 역방향에는 증가·풍요·과잉이 있어 단순한 불운과 다르다.",
     "image": "assets/cards/M10.webp",
     "originalImage": "assets/original/M10.png",
-    "illustrationNote": "RWS를 바탕으로 새로 만든 학습용 일러스트. 원전 그림과 세부 표현은 다를 수 있습니다.",
+    "artworkOrigin": "ai_generated",
+    "illustrationNote": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요.",
     "sources": [
       "waite_part_2",
       "waite_part_3"
@@ -232,7 +243,8 @@
     "question": "“확인한 사실과 내 해석은 무엇이며 같은 기준을 적용했는가?” 재판 승패나 법적 판단을 예언하지 않는다.",
     "image": "assets/cards/M11.webp",
     "originalImage": "assets/original/M11.png",
-    "illustrationNote": "RWS를 바탕으로 새로 만든 학습용 일러스트. 원전 그림과 세부 표현은 다를 수 있습니다.",
+    "artworkOrigin": "ai_generated",
+    "illustrationNote": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요.",
     "sources": [
       "waite_part_2",
       "waite_part_3"
@@ -252,7 +264,8 @@
     "question": "“이 멈춤은 무엇을 보게 하며, 언제까지 기다릴 것인가?” 학대나 착취를 견디라는 조언으로 쓰지 않는다.",
     "image": "assets/cards/M12.webp",
     "originalImage": "assets/original/M12.png",
-    "illustrationNote": "RWS를 바탕으로 새로 만든 학습용 일러스트. 원전 그림과 세부 표현은 다를 수 있습니다.",
+    "artworkOrigin": "ai_generated",
+    "illustrationNote": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요.",
     "sources": [
       "waite_part_2",
       "waite_part_3"
@@ -272,7 +285,8 @@
     "question": "“무엇을 마무리하고 무엇을 다음 단계로 가져갈까?” 원전에는 실제 죽음을 뜻하는 어휘도 있지만 이 문서와 앱은 사망·수명 예측을 하지 않는다.",
     "image": "assets/cards/M13.webp",
     "originalImage": "assets/original/M13.png",
-    "illustrationNote": "RWS를 바탕으로 새로 만든 학습용 일러스트. 원전 그림과 세부 표현은 다를 수 있습니다.",
+    "artworkOrigin": "ai_generated",
+    "illustrationNote": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요.",
     "sources": [
       "waite_part_2",
       "waite_part_3"
@@ -292,7 +306,8 @@
     "question": "“무엇을 어느 비율로 조정하면 지금보다 지속 가능할까?”",
     "image": "assets/cards/M14.webp",
     "originalImage": "assets/original/M14.png",
-    "illustrationNote": "RWS를 바탕으로 새로 만든 학습용 일러스트. 원전 그림과 세부 표현은 다를 수 있습니다.",
+    "artworkOrigin": "ai_generated",
+    "illustrationNote": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요.",
     "sources": [
       "waite_part_2",
       "waite_part_3"
@@ -310,9 +325,10 @@
     "upright": "해로운 반복, 집착, 물질적·감정적 속박, 단기 보상에 얽매임. 실제 구조적 제약도 함께 본다.",
     "reversed": "속박을 알아차리고 벗어날 준비, 수치심을 줄이며 도움 구하기. 상황에 따라 해방이 아직 막힌 상태일 수도 있다.",
     "question": "“어떤 보상과 비용 때문에 반복하고 있으며 도움받을 수 있는 자원은 무엇인가?” 저주·악령·중독 진단이나 피해자의 책임으로 읽지 않는다.",
-    "image": "assets/original/M15.png",
+    "image": "assets/cards/M15.webp",
     "originalImage": "assets/original/M15.png",
-    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "artworkOrigin": "ai_generated",
+    "illustrationNote": "새 그림은 두 인물을 긴 망토 차림으로 재해석했습니다. 원전과 의상 표현이 다릅니다.",
     "sources": [
       "waite_part_2",
       "waite_part_3"
@@ -332,7 +348,8 @@
     "question": "“어떤 전제가 취약했고 지금 지킬 수 있는 최소 기반은 무엇인가?” 사고·재난·죽음을 특정해 예고하지 않는다.",
     "image": "assets/cards/M16.webp",
     "originalImage": "assets/original/M16.png",
-    "illustrationNote": "RWS를 바탕으로 새로 만든 학습용 일러스트. 원전 그림과 세부 표현은 다를 수 있습니다.",
+    "artworkOrigin": "ai_generated",
+    "illustrationNote": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요.",
     "sources": [
       "waite_part_2",
       "waite_part_3"
@@ -352,7 +369,8 @@
     "question": "“내가 다시 믿고 돌볼 수 있는 작은 가능성은 무엇인가?” 원전에는 상실·결핍과 희망이 병존하므로 ‘원전도 오직 행운’이라고 설명하지 않는다.",
     "image": "assets/cards/M17.webp",
     "originalImage": "assets/original/M17.png",
-    "illustrationNote": "RWS를 바탕으로 새로 만든 학습용 일러스트. 원전 그림과 세부 표현은 다를 수 있습니다.",
+    "artworkOrigin": "ai_generated",
+    "illustrationNote": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요.",
     "sources": [
       "waite_part_2",
       "waite_part_3"
@@ -372,7 +390,8 @@
     "question": "“실제로 아는 것과 두려워서 추정하는 것은 무엇인가?” 거짓말·외도·음모가 실제 존재한다는 증거로 쓰지 않는다.",
     "image": "assets/cards/M18.webp",
     "originalImage": "assets/original/M18.png",
-    "illustrationNote": "RWS를 바탕으로 새로 만든 학습용 일러스트. 원전 그림과 세부 표현은 다를 수 있습니다.",
+    "artworkOrigin": "ai_generated",
+    "illustrationNote": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요.",
     "sources": [
       "waite_part_2",
       "waite_part_3"
@@ -390,9 +409,10 @@
     "upright": "기쁨, 명료한 공유, 성취의 인정, 활력. 무엇이 잘 작동하는지 구체적으로 본다.",
     "reversed": "기쁨의 지연, 자신감 저하, 과한 낙관, 좋은 결과를 충분히 누리지 못함. 밝은 면이 완전히 사라지는 것은 아니다.",
     "question": "“이미 잘된 것은 무엇이며 현실적인 한계와 함께 어떻게 누릴까?” 성공률 100%의 표시가 아니다.",
-    "image": "assets/original/M19.png",
+    "image": "assets/cards/M19.webp",
     "originalImage": "assets/original/M19.png",
-    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "artworkOrigin": "ai_generated",
+    "illustrationNote": "새 그림은 원전의 아이를 옷을 입은 젊은 인물로 재해석했습니다.",
     "sources": [
       "waite_part_2",
       "waite_part_3"
@@ -410,9 +430,10 @@
     "upright": "회고, 각성, 결정, 이전 경험을 종합한 재출발. 반복된 경험에서 배운 것을 반영한다.",
     "reversed": "자기 비난, 결단 지연, 피드백 거부, 과거 평가에 갇힘.",
     "question": "“어떤 경험을 돌아보고 지금 어떤 응답을 선택할까?” 신적 처벌이나 도덕적 유죄를 판정하지 않는다.",
-    "image": "assets/original/M20.png",
+    "image": "assets/cards/M20.webp",
     "originalImage": "assets/original/M20.png",
-    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "artworkOrigin": "ai_generated",
+    "illustrationNote": "새 그림의 인물은 긴 옷을 입었습니다. 원전과 의상 표현이 다릅니다.",
     "sources": [
       "waite_part_2",
       "waite_part_3"
@@ -430,9 +451,10 @@
     "upright": "마무리, 통합, 숙련, 더 넓은 맥락으로의 이동. 성취를 정리하고 인계한다.",
     "reversed": "미완의 마무리, 끝나지 않는 수정, 성취를 인정하지 못함, 다음 단계의 지연.",
     "question": "“완료의 기준은 무엇이며 남은 마지막 항목은 무엇인가?” 끝남은 이후 변화가 없다는 뜻이 아니다.",
-    "image": "assets/original/M21.png",
+    "image": "assets/cards/M21.webp",
     "originalImage": "assets/original/M21.png",
-    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "artworkOrigin": "ai_generated",
+    "illustrationNote": "새 그림의 춤추는 인물은 긴 옷을 입었습니다. 원전과 의상 표현이 다릅니다.",
     "sources": [
       "waite_part_2",
       "waite_part_3"
@@ -452,7 +474,8 @@
     "question": "“오늘 짧게 시험할 수 있는 첫 행동은 무엇인가?”",
     "image": "assets/cards/W01.webp",
     "originalImage": "assets/original/W01.png",
-    "illustrationNote": "RWS를 바탕으로 새로 만든 학습용 일러스트. 원전 그림과 세부 표현은 다를 수 있습니다.",
+    "artworkOrigin": "ai_generated",
+    "illustrationNote": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요.",
     "sources": [
       "waite_part_2",
       "waite_part_3"
@@ -470,9 +493,10 @@
     "upright": "계획, 전망, 선택지 비교, 익숙한 범위를 넘을 준비.",
     "reversed": "미지에 대한 두려움, 준비 부족, 계획 속에만 머무름 또는 지나치게 좁은 시야.",
     "question": "“현재 기반을 유지하면서 어떤 작은 확장 실험을 할까?” 원전의 자산·만족과 고뇌가 공존하는 의미를 단순한 ‘선택’ 하나로 축소하지 않는다.",
-    "image": "assets/original/W02.png",
+    "image": "assets/cards/W02.webp",
     "originalImage": "assets/original/W02.png",
-    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "artworkOrigin": "ai_generated",
+    "illustrationNote": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요.",
     "sources": [
       "waite_part_2",
       "waite_part_3"
@@ -492,7 +516,8 @@
     "question": "“출발 이후 어떤 신호를 확인하고 다음 단계를 준비할까?”",
     "image": "assets/cards/W03.webp",
     "originalImage": "assets/original/W03.png",
-    "illustrationNote": "RWS를 바탕으로 새로 만든 학습용 일러스트. 원전 그림과 세부 표현은 다를 수 있습니다.",
+    "artworkOrigin": "ai_generated",
+    "illustrationNote": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요.",
     "sources": [
       "waite_part_2",
       "waite_part_3"
@@ -512,7 +537,8 @@
     "question": "“어떤 이정표를 누구와 인정하고 기반을 다질까?” 결혼 확정 카드로 쓰지 않는다.",
     "image": "assets/cards/W04.webp",
     "originalImage": "assets/original/W04.png",
-    "illustrationNote": "RWS를 바탕으로 새로 만든 학습용 일러스트. 원전 그림과 세부 표현은 다를 수 있습니다.",
+    "artworkOrigin": "ai_generated",
+    "illustrationNote": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요.",
     "sources": [
       "waite_part_2",
       "waite_part_3"
@@ -532,7 +558,8 @@
     "question": "“공통 목표와 토론 규칙을 어떻게 정할까?”",
     "image": "assets/cards/W05.webp",
     "originalImage": "assets/original/W05.png",
-    "illustrationNote": "RWS를 바탕으로 새로 만든 학습용 일러스트. 원전 그림과 세부 표현은 다를 수 있습니다.",
+    "artworkOrigin": "ai_generated",
+    "illustrationNote": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요.",
     "sources": [
       "waite_part_2",
       "waite_part_3"
@@ -552,7 +579,8 @@
     "question": "“어떤 성과를 어떤 근거로 공유하고 누구의 기여를 밝힐까?”",
     "image": "assets/cards/W06.webp",
     "originalImage": "assets/original/W06.png",
-    "illustrationNote": "RWS를 바탕으로 새로 만든 학습용 일러스트. 원전 그림과 세부 표현은 다를 수 있습니다.",
+    "artworkOrigin": "ai_generated",
+    "illustrationNote": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요.",
     "sources": [
       "waite_part_2",
       "waite_part_3"
@@ -572,7 +600,8 @@
     "question": "“지켜야 할 핵심 경계와 내려놓아도 될 논쟁은 무엇인가?”",
     "image": "assets/cards/W07.webp",
     "originalImage": "assets/original/W07.png",
-    "illustrationNote": "RWS를 바탕으로 새로 만든 학습용 일러스트. 원전 그림과 세부 표현은 다를 수 있습니다.",
+    "artworkOrigin": "ai_generated",
+    "illustrationNote": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요.",
     "sources": [
       "waite_part_2",
       "waite_part_3"
@@ -590,9 +619,10 @@
     "upright": "진행의 가속, 소통, 신속한 후속 행동, 장애물 이후의 흐름.",
     "reversed": "지연, 일정 어긋남, 서두른 메시지, 속도 과잉. 빠른 대응과 충분한 확인을 조율한다.",
     "question": "“지금 확인·전달할 정보와 다음 응답 기한은 무엇인가?” 며칠 안에 연락이 온다는 고정 시간표는 없다.",
-    "image": "assets/original/W08.png",
+    "image": "assets/cards/W08.webp",
     "originalImage": "assets/original/W08.png",
-    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "artworkOrigin": "ai_generated",
+    "illustrationNote": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요.",
     "sources": [
       "waite_part_2",
       "waite_part_3"
@@ -610,9 +640,10 @@
     "upright": "끈기, 대비, 경계 유지, 마지막 구간의 체력 관리.",
     "reversed": "소진, 지나친 방어, 도움 거절, 회복 필요. 버티는 것만을 정답으로 삼지 않는다.",
     "question": "“계속할 범위와 쉬거나 도움받을 기준은 무엇인가?”",
-    "image": "assets/original/W09.png",
+    "image": "assets/cards/W09.webp",
     "originalImage": "assets/original/W09.png",
-    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "artworkOrigin": "ai_generated",
+    "illustrationNote": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요.",
     "sources": [
       "waite_part_2",
       "waite_part_3"
@@ -630,9 +661,10 @@
     "upright": "책임 과중, 성과의 부담, 혼자 짊어진 업무, 우선순위 필요.",
     "reversed": "부담 내려놓기·위임 또는 과부하 악화. 실제 분담이 가능한지에 따라 선택한다.",
     "question": "“없애거나 나누거나 미룰 수 있는 책임은 무엇인가?”",
-    "image": "assets/original/W10.png",
+    "image": "assets/cards/W10.webp",
     "originalImage": "assets/original/W10.png",
-    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "artworkOrigin": "ai_generated",
+    "illustrationNote": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요.",
     "sources": [
       "waite_part_2",
       "waite_part_3"
@@ -650,9 +682,10 @@
     "upright": "호기심, 실험, 새로운 제안, 배움의 열정. 결과보다 경험을 얻는 첫 시도다.",
     "reversed": "쉽게 싫증 냄, 방향 없는 열정, 서투른 전달, 시작에 대한 불안.",
     "question": "“작고 재미있게 해볼 실험과 배울 점은 무엇인가?”",
-    "image": "assets/original/W11.png",
+    "image": "assets/cards/W11.webp",
     "originalImage": "assets/original/W11.png",
-    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "artworkOrigin": "ai_generated",
+    "illustrationNote": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요.",
     "sources": [
       "waite_part_2",
       "waite_part_3"
@@ -670,9 +703,10 @@
     "upright": "모험, 추진, 적극적 도전, 환경을 바꾸려는 행동.",
     "reversed": "충동, 중단, 일관성 부족, 갈등을 만드는 과속. 시작과 지속의 차이를 본다.",
     "question": "“추진력을 살리면서 완료까지 이어갈 장치는 무엇인가?”",
-    "image": "assets/original/W12.png",
+    "image": "assets/cards/W12.webp",
     "originalImage": "assets/original/W12.png",
-    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "artworkOrigin": "ai_generated",
+    "illustrationNote": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요.",
     "sources": [
       "waite_part_2",
       "waite_part_3"
@@ -692,7 +726,8 @@
     "question": "“남의 승인과 무관하게 내 열정을 어떻게 표현할까?” 고양이를 악의나 특정 영적 능력의 증거로 보지 않는다.",
     "image": "assets/cards/W13.webp",
     "originalImage": "assets/original/W13.png",
-    "illustrationNote": "RWS를 바탕으로 새로 만든 학습용 일러스트. 원전 그림과 세부 표현은 다를 수 있습니다.",
+    "artworkOrigin": "ai_generated",
+    "illustrationNote": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요.",
     "sources": [
       "waite_part_2",
       "waite_part_3"
@@ -710,9 +745,10 @@
     "upright": "비전 제시, 과감한 기획, 책임 있는 리더십, 사람을 모아 실행함.",
     "reversed": "독단, 성급한 명령, 비현실적 기대, 실무와 분리된 큰소리.",
     "question": "“내 비전을 다른 사람이 실행할 수 있는 목표와 권한으로 바꿨는가?”",
-    "image": "assets/original/W14.png",
+    "image": "assets/cards/W14.webp",
     "originalImage": "assets/original/W14.png",
-    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "artworkOrigin": "ai_generated",
+    "illustrationNote": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요.",
     "sources": [
       "waite_part_2",
       "waite_part_3"
@@ -730,9 +766,10 @@
     "upright": "마음 열기, 새 감정, 공감, 창조적 영감, 돌봄의 시작.",
     "reversed": "감정 억제, 정서적 고갈, 표현 지연 또는 자기 돌봄의 필요.",
     "question": "“내 감정을 어떻게 알아차리고 부담 없는 방식으로 표현할까?” 새 연애가 반드시 생긴다는 예고는 아니다.",
-    "image": "assets/original/C01.png",
+    "image": "assets/cards/C01.webp",
     "originalImage": "assets/original/C01.png",
-    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "artworkOrigin": "ai_generated",
+    "illustrationNote": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요.",
     "sources": [
       "waite_part_2",
       "waite_part_3"
@@ -750,9 +787,10 @@
     "upright": "상호성, 화해, 협력, 동의에 기반한 관계. 서로 주고받는 것이 있는지 본다.",
     "reversed": "감정의 불균형, 불일치, 어긋난 소통, 자기 자신과의 관계 문제.",
     "question": "“상대와 확인한 공통점과 아직 합의하지 않은 기대는 무엇인가?” 상대가 사랑한다는 사실 증명으로 쓰지 않는다.",
-    "image": "assets/original/C02.png",
+    "image": "assets/cards/C02.webp",
     "originalImage": "assets/original/C02.png",
-    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "artworkOrigin": "ai_generated",
+    "illustrationNote": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요.",
     "sources": [
       "waite_part_2",
       "waite_part_3"
@@ -770,9 +808,10 @@
     "upright": "우정, 축하, 협업, 정서적 지지, 모임을 통한 회복.",
     "reversed": "소외, 뒷말, 과한 사교, 무리의 기대에 맞추느라 생기는 피로 또는 혼자 쉴 필요.",
     "question": "“누구와 기쁨을 나누고 어떤 모임에서는 경계를 세울까?” 세 인물이 있다는 이유로 삼각관계·외도를 단정하지 않는다.",
-    "image": "assets/original/C03.png",
+    "image": "assets/cards/C03.webp",
     "originalImage": "assets/original/C03.png",
-    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "artworkOrigin": "ai_generated",
+    "illustrationNote": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요.",
     "sources": [
       "waite_part_2",
       "waite_part_3"
@@ -790,9 +829,10 @@
     "upright": "권태, 성찰, 제안 재평가, 잠시 반응을 늦추기. 필요가 달라졌는지 살핀다.",
     "reversed": "다시 관심 갖기, 새 제안을 보기 또는 회피에서 쉽게 벗어나지 못함.",
     "question": "“정말 원하지 않는 것인가, 지쳐서 받아들이기 어려운 것인가?”",
-    "image": "assets/original/C04.png",
+    "image": "assets/cards/C04.webp",
     "originalImage": "assets/original/C04.png",
-    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "artworkOrigin": "ai_generated",
+    "illustrationNote": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요.",
     "sources": [
       "waite_part_2",
       "waite_part_3"
@@ -810,9 +850,10 @@
     "upright": "실망, 애도, 후회, 잃은 것에 집중함. 슬픔을 서둘러 없애려 하지 않는다.",
     "reversed": "남은 연결 알아보기, 수용, 다시 도움받기 또는 죄책감에 머묾.",
     "question": "“충분히 슬퍼할 것은 무엇이며 아직 남아 있는 지지는 무엇인가?”",
-    "image": "assets/original/C05.png",
+    "image": "assets/cards/C05.webp",
     "originalImage": "assets/original/C05.png",
-    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "artworkOrigin": "ai_generated",
+    "illustrationNote": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요.",
     "sources": [
       "waite_part_2",
       "waite_part_3"
@@ -830,9 +871,10 @@
     "upright": "향수, 과거의 자원, 순수한 호의, 익숙함에서 얻는 위안.",
     "reversed": "과거의 이상화, 오래된 역할에 갇힘 또는 성숙과 독립. 과거가 실제로 어땠는지 구분한다.",
     "question": "“지금 가져올 좋은 기억과 놓아둘 오래된 기대는 무엇인가?” 옛 연인의 재회를 확정하지 않는다.",
-    "image": "assets/original/C06.png",
+    "image": "assets/cards/C06.webp",
     "originalImage": "assets/original/C06.png",
-    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "artworkOrigin": "ai_generated",
+    "illustrationNote": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요.",
     "sources": [
       "waite_part_2",
       "waite_part_3"
@@ -850,9 +892,10 @@
     "upright": "다양한 가능성, 환상, 우선순위 혼란, 바람과 사실의 혼재.",
     "reversed": "선택의 구체화, 현실 점검 또는 선택 과부하의 지속. 정보가 모였는지 확인한다.",
     "question": "“확인할 수 있는 조건으로 선택지 두세 개를 비교하면 무엇이 남는가?”",
-    "image": "assets/original/C07.png",
+    "image": "assets/cards/C07.webp",
     "originalImage": "assets/original/C07.png",
-    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "artworkOrigin": "ai_generated",
+    "illustrationNote": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요.",
     "sources": [
       "waite_part_2",
       "waite_part_3"
@@ -870,9 +913,10 @@
     "upright": "정서적으로 충족되지 않는 상황에서 거리 두기, 의미 탐색, 떠남의 검토.",
     "reversed": "떠나기를 망설임, 익숙한 곳에 머묾, 돌아가 재평가함 또는 정리의 지연.",
     "question": "“떠나거나 머물 때 지킬 기준과 현실적 준비는 무엇인가?” 원전 역방향은 기쁨·행복·축제 계열이므로 현대 독법과 분리한다.",
-    "image": "assets/original/C08.png",
+    "image": "assets/cards/C08.webp",
     "originalImage": "assets/original/C08.png",
-    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "artworkOrigin": "ai_generated",
+    "illustrationNote": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요.",
     "sources": [
       "waite_part_2",
       "waite_part_3"
@@ -890,9 +934,10 @@
     "upright": "만족, 즐거움, 소망과 가까운 성과, 충분함의 인식.",
     "reversed": "겉보기 만족과 실제 욕구의 차이, 과도한 소비·쾌락, 감사하기 어려움.",
     "question": "“내가 충분하다고 느끼는 기준은 무엇이며 외형적 성과와 어떻게 다른가?” 모든 소원이 이루어지는 보증은 아니다.",
-    "image": "assets/original/C09.png",
+    "image": "assets/cards/C09.webp",
     "originalImage": "assets/original/C09.png",
-    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "artworkOrigin": "ai_generated",
+    "illustrationNote": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요.",
     "sources": [
       "waite_part_2",
       "waite_part_3"
@@ -910,9 +955,10 @@
     "upright": "화합, 신뢰, 소속감, 함께 그리는 생활과 가치.",
     "reversed": "관계의 불협화음, 가족·공동체의 기대 압박, 행복한 외양과 실제 경험의 차이.",
     "question": "“우리에게 좋은 관계란 무엇이며 각자의 필요가 반영되어 있는가?” 특정 가족 형태만 정상이라고 정하지 않는다.",
-    "image": "assets/original/C10.png",
+    "image": "assets/cards/C10.webp",
     "originalImage": "assets/original/C10.png",
-    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "artworkOrigin": "ai_generated",
+    "illustrationNote": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요.",
     "sources": [
       "waite_part_2",
       "waite_part_3"
@@ -930,9 +976,10 @@
     "upright": "섬세한 소식, 감정의 첫 표현, 창의적 착상, 다정한 호기심.",
     "reversed": "표현의 서투름, 지나친 공상, 감정 회피 또는 쉽게 상처받는 반응.",
     "question": "“아직 서툴지만 진솔하게 말할 수 있는 감정은 무엇인가?”",
-    "image": "assets/original/C11.png",
+    "image": "assets/cards/C11.webp",
     "originalImage": "assets/original/C11.png",
-    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "artworkOrigin": "ai_generated",
+    "illustrationNote": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요.",
     "sources": [
       "waite_part_2",
       "waite_part_3"
@@ -950,9 +997,10 @@
     "upright": "초대, 감성적 제안, 낭만, 예술적 추구, 공감하며 다가감.",
     "reversed": "실천 없는 약속, 과한 이상화, 변덕, 감정으로 설득하려는 태도.",
     "question": "“좋은 말과 실제 행동이 얼마나 일치하는가?”",
-    "image": "assets/original/C12.png",
+    "image": "assets/cards/C12.webp",
     "originalImage": "assets/original/C12.png",
-    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "artworkOrigin": "ai_generated",
+    "illustrationNote": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요.",
     "sources": [
       "waite_part_2",
       "waite_part_3"
@@ -970,9 +1018,10 @@
     "upright": "공감, 경청, 감정 이해, 돌봄과 직관. 자기 감정도 함께 돌본다.",
     "reversed": "정서적 과부하, 경계 약화, 타인의 감정을 떠맡음, 자기 필요와 단절.",
     "question": "“공감하면서도 내 책임과 타인의 책임을 어떻게 구별할까?” 초능력·치유 능력을 인증하지 않는다.",
-    "image": "assets/original/C13.png",
+    "image": "assets/cards/C13.webp",
     "originalImage": "assets/original/C13.png",
-    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "artworkOrigin": "ai_generated",
+    "illustrationNote": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요.",
     "sources": [
       "waite_part_2",
       "waite_part_3"
@@ -990,9 +1039,10 @@
     "upright": "정서적 균형, 성숙한 중재, 배려와 판단의 조화, 차분한 리더십.",
     "reversed": "감정 억압, 불안정한 대응, 교묘한 감정적 압박, 돌봄과 통제의 혼동.",
     "question": "“감정을 인정하면서도 책임 있는 대응을 어떻게 선택할까?”",
-    "image": "assets/original/C14.png",
+    "image": "assets/cards/C14.webp",
     "originalImage": "assets/original/C14.png",
-    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "artworkOrigin": "ai_generated",
+    "illustrationNote": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요.",
     "sources": [
       "waite_part_2",
       "waite_part_3"
@@ -1010,9 +1060,10 @@
     "upright": "명료한 생각, 핵심 구분, 진실을 향한 질문, 결단과 정확한 표현.",
     "reversed": "혼란, 논리의 누락, 부정확한 소통, 명확해 보이지만 검증되지 않은 판단.",
     "question": "“이 결론을 지지하는 근거와 빠진 정보는 무엇인가?” 원전은 힘·정복·과잉의 양면도 강하게 포함한다.",
-    "image": "assets/original/S01.png",
+    "image": "assets/cards/S01.webp",
     "originalImage": "assets/original/S01.png",
-    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "artworkOrigin": "ai_generated",
+    "illustrationNote": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요.",
     "sources": [
       "waite_part_2",
       "waite_part_3"
@@ -1030,9 +1081,10 @@
     "upright": "결정을 보류함, 교착, 균형 유지, 불편한 정보에 대한 방어.",
     "reversed": "외면하던 문제의 등장, 압박 속 결정, 정보 과부하 또는 균형의 붕괴.",
     "question": "“결정에 필요한 사실과 아직 듣지 않은 관점은 무엇인가?” 원전에는 무장된 조화·친밀감의 의미도 있다.",
-    "image": "assets/original/S02.png",
+    "image": "assets/cards/S02.webp",
     "originalImage": "assets/original/S02.png",
-    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "artworkOrigin": "ai_generated",
+    "illustrationNote": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요.",
     "sources": [
       "waite_part_2",
       "waite_part_3"
@@ -1050,9 +1102,10 @@
     "upright": "상처, 슬픔, 불편한 깨달음, 관계나 기대의 균열. 아픔의 존재를 인정한다.",
     "reversed": "아픔의 표현과 회복, 억눌린 슬픔, 상처를 반복해서 되새김. 회복을 서두르지 않는다.",
     "question": "“무엇이 아프며 지금 필요한 지지와 표현은 무엇인가?” 배신·외도·이별이 발생했다는 단정은 하지 않는다.",
-    "image": "assets/original/S03.png",
+    "image": "assets/cards/S03.webp",
     "originalImage": "assets/original/S03.png",
-    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "artworkOrigin": "ai_generated",
+    "illustrationNote": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요.",
     "sources": [
       "waite_part_2",
       "waite_part_3"
@@ -1070,9 +1123,10 @@
     "upright": "휴식, 거리 두기, 회복을 위한 시간, 행동 전 생각 정리.",
     "reversed": "다시 움직일 준비 또는 쉬지 못하는 소진. 충분한 휴식 여부로 구별한다.",
     "question": "“언제 쉬고 어떤 신호가 오면 다시 시작할까?” 죽음이나 입원을 예고하는 그림으로 취급하지 않는다.",
-    "image": "assets/original/S04.png",
+    "image": "assets/cards/S04.webp",
     "originalImage": "assets/original/S04.png",
-    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "artworkOrigin": "ai_generated",
+    "illustrationNote": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요.",
     "sources": [
       "waite_part_2",
       "waite_part_3"
@@ -1090,9 +1144,10 @@
     "upright": "대립, 대가가 큰 승리, 굴욕, 공동 목표를 잃은 경쟁.",
     "reversed": "화해 시도, 싸움에서 물러남 또는 풀리지 않은 원한. 사과와 책임을 실제로 확인한다.",
     "question": "“이 논쟁에서 이기는 비용은 무엇이며 어떤 경계를 남겨야 할까?”",
-    "image": "assets/original/S05.png",
+    "image": "assets/cards/S05.webp",
     "originalImage": "assets/original/S05.png",
-    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "artworkOrigin": "ai_generated",
+    "illustrationNote": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요.",
     "sources": [
       "waite_part_2",
       "waite_part_3"
@@ -1110,9 +1165,10 @@
     "upright": "점진적 이동, 어려움과 거리 두기, 도움받는 전환, 더 차분한 조건으로 옮김.",
     "reversed": "전환 지연, 해결되지 않은 짐, 돌아가는 패턴 또는 이동 조건의 부족.",
     "question": "“다음 단계로 갈 때 필요한 도움과 함께 정리할 짐은 무엇인가?” 이동만으로 모든 문제가 사라진다고 하지 않는다.",
-    "image": "assets/original/S06.png",
+    "image": "assets/cards/S06.webp",
     "originalImage": "assets/original/S06.png",
-    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "artworkOrigin": "ai_generated",
+    "illustrationNote": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요.",
     "sources": [
       "waite_part_2",
       "waite_part_3"
@@ -1130,9 +1186,10 @@
     "upright": "전략, 독립적 행동, 회피, 정보의 불균형, 솔직하지 못한 접근의 가능성.",
     "reversed": "전략 수정, 책임 인정, 정보 공개 또는 숨김을 지속하기 어려움.",
     "question": "“공유하지 않은 정보가 무엇이며 이 방식은 신뢰를 해치지 않는가?” 상대를 도둑·사기꾼·외도자로 지목하지 않는다.",
-    "image": "assets/original/S07.png",
+    "image": "assets/cards/S07.webp",
     "originalImage": "assets/original/S07.png",
-    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "artworkOrigin": "ai_generated",
+    "illustrationNote": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요.",
     "sources": [
       "waite_part_2",
       "waite_part_3"
@@ -1150,9 +1207,10 @@
     "upright": "갇힌 느낌, 선택지 축소, 두려움과 실제 제약의 결합. 자원·권력·환경의 제약도 인정한다.",
     "reversed": "다른 선택을 보기, 도움 요청, 제약을 줄임 또는 무력감의 지속.",
     "question": "“내가 바꿀 수 있는 조건과 외부 지원이 필요한 조건은 무엇인가?” ‘모두 네 생각 탓’이라는 피해자 비난을 피한다.",
-    "image": "assets/original/S08.png",
+    "image": "assets/cards/S08.webp",
     "originalImage": "assets/original/S08.png",
-    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "artworkOrigin": "ai_generated",
+    "illustrationNote": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요.",
     "sources": [
       "waite_part_2",
       "waite_part_3"
@@ -1170,9 +1228,10 @@
     "upright": "반복되는 걱정, 후회, 수치심, 최악의 장면을 떠올림. 느낌의 강도와 사건의 확률은 다르다.",
     "reversed": "걱정을 말로 꺼내고 지지받기 또는 감추어진 고통의 지속.",
     "question": "“걱정 중 실제로 확인된 것과 도움을 청할 부분은 무엇인가?” 정신질환이나 수면장애를 진단하지 않는다.",
-    "image": "assets/original/S09.png",
+    "image": "assets/cards/S09.webp",
     "originalImage": "assets/original/S09.png",
-    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "artworkOrigin": "ai_generated",
+    "illustrationNote": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요.",
     "sources": [
       "waite_part_2",
       "waite_part_3"
@@ -1190,9 +1249,10 @@
     "upright": "한계 도달, 아픈 마무리, 더 지속하기 어려운 방식의 종료. 추가 부담을 줄인다.",
     "reversed": "끝난 상황에서 회복하기 또는 끝을 인정하기 어려움. 회복의 구체적 조건을 확인한다.",
     "question": "“무엇을 더 악화시키지 않고 마무리하며 어떤 지지를 연결할까?” 실제 사망·폭력 사건을 예언하지 않는다.",
-    "image": "assets/original/S10.png",
+    "image": "assets/cards/S10.webp",
     "originalImage": "assets/original/S10.png",
-    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "artworkOrigin": "ai_generated",
+    "illustrationNote": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요.",
     "sources": [
       "waite_part_2",
       "waite_part_3"
@@ -1210,9 +1270,10 @@
     "upright": "호기심, 정보 수집, 질문, 비판적 검토, 말하기를 배우는 태도.",
     "reversed": "소문, 검증 없는 발언, 과도한 경계, 정보만 모으고 실행하지 않음.",
     "question": "“출처를 확인했으며 질문을 공정하게 표현했는가?” 감시·스토킹의 권유로 연결하지 않는다.",
-    "image": "assets/original/S11.png",
+    "image": "assets/cards/S11.webp",
     "originalImage": "assets/original/S11.png",
-    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "artworkOrigin": "ai_generated",
+    "illustrationNote": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요.",
     "sources": [
       "waite_part_2",
       "waite_part_3"
@@ -1230,9 +1291,10 @@
     "upright": "결단, 논점 돌파, 빠른 대응, 뚜렷한 목표를 향한 추진.",
     "reversed": "성급한 판단, 공격적 소통, 무리한 돌진, 방향을 잃은 속도.",
     "question": "“지금의 급함이 정확성과 다른 사람의 목소리를 밀어내고 있지 않은가?”",
-    "image": "assets/original/S12.png",
+    "image": "assets/cards/S12.webp",
     "originalImage": "assets/original/S12.png",
-    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "artworkOrigin": "ai_generated",
+    "illustrationNote": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요.",
     "sources": [
       "waite_part_2",
       "waite_part_3"
@@ -1250,9 +1312,10 @@
     "upright": "분별, 정직한 소통, 경험에서 얻은 지혜, 독립성과 경계.",
     "reversed": "냉소, 가혹한 평가, 방어적 단절 또는 명확한 거절을 하지 못함.",
     "question": "“사실을 분명히 말하면서도 상대의 존엄을 어떻게 지킬까?” 원전의 과부·불임 등의 표현을 현대 인물 판단에 쓰지 않는다.",
-    "image": "assets/original/S13.png",
+    "image": "assets/cards/S13.webp",
     "originalImage": "assets/original/S13.png",
-    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "artworkOrigin": "ai_generated",
+    "illustrationNote": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요.",
     "sources": [
       "waite_part_2",
       "waite_part_3"
@@ -1270,9 +1333,10 @@
     "upright": "분석, 전문적 판단, 일관된 기준, 공정한 의사결정과 책임.",
     "reversed": "지적 오만, 기준의 악용, 강압적 언어, 편향된 판단.",
     "question": "“내가 정한 기준은 검증 가능하며 누구에게나 일관되게 적용되는가?” 전문 자격이나 법적 정당성을 카드로 인증하지 않는다.",
-    "image": "assets/original/S14.png",
+    "image": "assets/cards/S14.webp",
     "originalImage": "assets/original/S14.png",
-    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "artworkOrigin": "ai_generated",
+    "illustrationNote": "새 그림의 왕은 칼끝을 아래로 향합니다. 원전의 세워 든 칼과 자세가 다릅니다.",
     "sources": [
       "waite_part_2",
       "waite_part_3"
@@ -1290,9 +1354,10 @@
     "upright": "구체적 기회, 시작 자원, 기술·생활의 기반 마련, 실천 가능한 제안.",
     "reversed": "준비 부족, 놓친 기회, 지속하기 어려운 조건, 자원의 불안정.",
     "question": "“이 기회를 실제로 유지하려면 어떤 시간·비용·조건이 필요한가?” 원전 역방향은 부의 어두운 면과 큰 재산도 병기해 단순한 기회 상실과 다르다.",
-    "image": "assets/original/P01.png",
+    "image": "assets/cards/P01.webp",
     "originalImage": "assets/original/P01.png",
-    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "artworkOrigin": "ai_generated",
+    "illustrationNote": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요.",
     "sources": [
       "waite_part_2",
       "waite_part_3"
@@ -1310,9 +1375,10 @@
     "upright": "일정·예산의 균형, 우선순위, 유연한 대응, 여러 책임 다루기.",
     "reversed": "과부하, 불규칙, 자원 배분 실패, 감당할 수 없는 병행.",
     "question": "“이번 주 반드시 할 일과 줄일 일을 어떻게 나눌까?”",
-    "image": "assets/original/P02.png",
+    "image": "assets/cards/P02.webp",
     "originalImage": "assets/original/P02.png",
-    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "artworkOrigin": "ai_generated",
+    "illustrationNote": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요.",
     "sources": [
       "waite_part_2",
       "waite_part_3"
@@ -1330,9 +1396,10 @@
     "upright": "전문성, 협업, 피드백, 역할 분담, 기준에 따른 숙련.",
     "reversed": "협업 불일치, 기준 미공유, 미숙함, 기여를 인정하지 않음.",
     "question": "“완성 기준과 역할을 누구와 확인하고 어떤 피드백을 받을까?”",
-    "image": "assets/original/P03.png",
+    "image": "assets/cards/P03.webp",
     "originalImage": "assets/original/P03.png",
-    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "artworkOrigin": "ai_generated",
+    "illustrationNote": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요.",
     "sources": [
       "waite_part_2",
       "waite_part_3"
@@ -1350,9 +1417,10 @@
     "upright": "안정 확보, 절약, 소유 지키기, 통제. 안전을 위한 경계가 필요한지 본다.",
     "reversed": "집착을 풀기 또는 손실 두려움의 심화, 무분별한 지출. 실제 행동으로 구별한다.",
     "question": "“지켜야 할 최소 기반과 유연하게 써도 될 자원은 무엇인가?” 원전 역방향에는 지연·반대가 중심으로 등장한다.",
-    "image": "assets/original/P04.png",
+    "image": "assets/cards/P04.webp",
     "originalImage": "assets/original/P04.png",
-    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "artworkOrigin": "ai_generated",
+    "illustrationNote": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요.",
     "sources": [
       "waite_part_2",
       "waite_part_3"
@@ -1370,9 +1438,10 @@
     "upright": "자원 부족, 소외, 지원 접근의 어려움, 불안정한 생활 기반.",
     "reversed": "도움에 연결되기, 회복의 실마리 또는 결핍이 지속되는 상황. 창의 불빛을 ‘지원이 반드시 제공된다’는 증거로 보지 않는다.",
     "question": "“실제로 접근 가능한 사람·서비스·자원은 무엇인가?” 원전 역방향은 무질서·불화 계열로 현대의 회복 독법과 다르다.",
-    "image": "assets/original/P05.png",
+    "image": "assets/cards/P05.webp",
     "originalImage": "assets/original/P05.png",
-    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "artworkOrigin": "ai_generated",
+    "illustrationNote": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요.",
     "sources": [
       "waite_part_2",
       "waite_part_3"
@@ -1390,9 +1459,10 @@
     "upright": "지원, 나눔, 적절한 보상, 주고받기의 균형. 도움의 조건도 확인한다.",
     "reversed": "조건부 지원, 불공정한 교환, 과도한 베풂, 받는 데 따르는 압박.",
     "question": "“이 교환은 서로 동의한 조건이며 거절할 자유가 있는가?”",
-    "image": "assets/original/P06.png",
+    "image": "assets/cards/P06.webp",
     "originalImage": "assets/original/P06.png",
-    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "artworkOrigin": "ai_generated",
+    "illustrationNote": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요.",
     "sources": [
       "waite_part_2",
       "waite_part_3"
@@ -1410,9 +1480,10 @@
     "upright": "노력 점검, 장기 관점, 인내, 결과를 보고 방식 조정.",
     "reversed": "성과 없는 반복, 조급함, 투입 대비 결과의 불균형, 수정 기준의 부재.",
     "question": "“언제 무엇을 보고 계속·수정·중단을 결정할까?” 원전은 돈·거래를 비롯한 상반된 의미를 병기하며 현대의 인내 키워드만으로 구성되지 않는다.",
-    "image": "assets/original/P07.png",
+    "image": "assets/cards/P07.webp",
     "originalImage": "assets/original/P07.png",
-    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "artworkOrigin": "ai_generated",
+    "illustrationNote": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요.",
     "sources": [
       "waite_part_2",
       "waite_part_3"
@@ -1430,9 +1501,10 @@
     "upright": "연습, 숙련, 세부 개선, 꾸준한 작업, 배움의 실제 적용.",
     "reversed": "완벽주의, 기계적인 반복, 집중력 저하, 실력과 결과의 불일치 또는 편법.",
     "question": "“무엇을 반복하고 어떤 피드백으로 개선을 확인할까?” 같은 오류를 반복하는 시간을 숙련으로 착각하지 않는다.",
-    "image": "assets/original/P08.png",
+    "image": "assets/cards/P08.webp",
     "originalImage": "assets/original/P08.png",
-    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "artworkOrigin": "ai_generated",
+    "illustrationNote": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요.",
     "sources": [
       "waite_part_2",
       "waite_part_3"
@@ -1450,9 +1522,10 @@
     "upright": "자립, 숙련의 보상, 생활의 여유, 신중한 자원 관리, 개인적 만족.",
     "reversed": "외형적 풍요에 대한 압박, 자립의 불안, 과한 소비, 성취를 누리지 못함.",
     "question": "“타인과의 연결을 유지하며 어떤 자립과 여유를 만들까?” 독신이나 부유함을 실제 신상으로 단정하지 않는다.",
-    "image": "assets/original/P09.png",
+    "image": "assets/cards/P09.webp",
     "originalImage": "assets/original/P09.png",
-    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "artworkOrigin": "ai_generated",
+    "illustrationNote": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요.",
     "sources": [
       "waite_part_2",
       "waite_part_3"
@@ -1470,9 +1543,10 @@
     "upright": "장기적 안정, 축적, 전승, 가족·조직의 자원, 오래 유지할 구조.",
     "reversed": "기반의 불안, 자산·가치관 갈등, 전통의 압박, 오래된 구조의 비용.",
     "question": "“이 기반은 누구를 포함하며 다음 사람에게 무엇을 남기는가?” 상속 액수나 수령 여부를 예측하지 않는다.",
-    "image": "assets/original/P10.png",
+    "image": "assets/cards/P10.webp",
     "originalImage": "assets/original/P10.png",
-    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "artworkOrigin": "ai_generated",
+    "illustrationNote": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요.",
     "sources": [
       "waite_part_2",
       "waite_part_3"
@@ -1490,9 +1564,10 @@
     "upright": "기초 학습, 계획, 작은 실천, 현실적 목표, 기술·자원에 관한 제안.",
     "reversed": "미루기, 실행 없는 계획, 산만한 학습, 기초 점검의 필요.",
     "question": "“이번 주 무엇을 배우고 어떤 결과물로 확인할까?”",
-    "image": "assets/original/P11.png",
+    "image": "assets/cards/P11.webp",
     "originalImage": "assets/original/P11.png",
-    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "artworkOrigin": "ai_generated",
+    "illustrationNote": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요.",
     "sources": [
       "waite_part_2",
       "waite_part_3"
@@ -1510,9 +1585,10 @@
     "upright": "신뢰성, 책임, 꾸준한 이행, 실무, 반복 가능한 루틴.",
     "reversed": "정체, 경직된 습관, 지루함, 과로 또는 책임 회피.",
     "question": "“지속할 루틴과 바꿔야 할 비효율은 각각 무엇인가?” 느리다는 이유만으로 실패라고 보지 않는다.",
-    "image": "assets/original/P12.png",
+    "image": "assets/cards/P12.webp",
     "originalImage": "assets/original/P12.png",
-    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "artworkOrigin": "ai_generated",
+    "illustrationNote": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요.",
     "sources": [
       "waite_part_2",
       "waite_part_3"
@@ -1530,9 +1606,10 @@
     "upright": "안정된 생활, 현실적 지원, 자원 관리, 자신과 주변 환경을 돌봄.",
     "reversed": "돌봄 부담, 자기 방치, 생활과 일의 불균형, 불안 때문에 자원을 통제함.",
     "question": "“남을 돌보는 일과 내 생활의 지속 가능성을 어떻게 함께 챙길까?” 특정 성별의 가사 역할로 제한하지 않는다.",
-    "image": "assets/original/P13.png",
+    "image": "assets/cards/P13.webp",
     "originalImage": "assets/original/P13.png",
-    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "artworkOrigin": "ai_generated",
+    "illustrationNote": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요.",
     "sources": [
       "waite_part_2",
       "waite_part_3"
@@ -1550,9 +1627,10 @@
     "upright": "안정적 운영, 실무 능력, 장기 계획, 신뢰할 수 있는 자원 관리와 관대함.",
     "reversed": "탐욕, 지위 집착, 소유를 통한 통제, 경직된 운영 또는 기반 관리 실패.",
     "question": "“쌓은 자원을 지속 가능하고 공정하게 운영하는 기준은 무엇인가?” 투자 수익이나 개인의 순자산을 판정하지 않는다.",
-    "image": "assets/original/P14.png",
+    "image": "assets/cards/P14.webp",
     "originalImage": "assets/original/P14.png",
-    "illustrationNote": "원전 비교 도판입니다. 새 일러스트는 아직 제작 중입니다.",
+    "artworkOrigin": "ai_generated",
+    "illustrationNote": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요.",
     "sources": [
       "waite_part_2",
       "waite_part_3"

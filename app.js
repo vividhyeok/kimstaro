@@ -294,7 +294,8 @@ async function init() {
     cards = rawCards.map(normalizeCard);
     cardMap = new Map(cards.map(card => [card.id, card]));
     if (cards.length !== 78 || cardMap.size !== 78) throw new Error('78장의 카드 자료가 모두 준비되지 않았어요. 잠시 후 다시 열어 주세요.');
-    $('#load-status').textContent = '';
+    const illustratedCount = cards.filter(card => card.artworkOrigin === 'ai_generated' || card.image.startsWith('assets/cards/')).length;
+    $('#load-status').textContent = illustratedCount < 78 ? `새 일러스트 ${illustratedCount}장 · 나머지 ${78 - illustratedCount}장은 RWS 원전 그림으로 볼 수 있어요.` : '';
     $('#draw-button').disabled = false;
     installHeroImages();
     renderLibrary();

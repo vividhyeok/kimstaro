@@ -1,475 +1,787 @@
 {
-  "method": "built-in image generation, one image per card",
+  "method": "Built-in image generation; one distinct card per invocation; targeted counting corrections where needed",
   "style_reference": "M00",
-  "note": "M00 original style card was generated first. This manifest records the common final prompt specification; early cards used the same style with less explicit clothing instructions.",
+  "note": "Early source-card prompts are reconstructed common specifications; later invocation prompts were recorded verbatim. All78 final assets are AI-generated, not recolored RWS reproduction files.",
   "cards": [
     {
       "id": "M00",
-      "name": "The Fool",
+      "nameKo": "바보",
+      "nameEn": "The Fool",
       "prompt": "Use case: illustration-story. Create ONE portrait 2:3 card for a cohesive 78-card educational Rider-Waite-Smith tarot deck. The input image is STYLE REFERENCE ONLY: match its antique colored engraving, delicate ink contours, warm textured paper, restrained rich natural pigments, ornamental gold botanical frame, and cream bottom title nameplate. Do not copy the Fool scene, dog, cliff or traveler unless this card requires it. New scene below. Make the narrative legible on a phone. ALL HUMAN FIGURES MUST WEAR FULLY OPAQUE CLOTHING COVERING THEIR TORSOS AND LEGS, including any children. No nudity, no transparent fabric, no sexualized pose, no gore. Single finished card filling entire canvas, no mockup, no surrounding shadow, no watermark. Card M00: The Fool. Required RWS scene and symbols: 절벽 가장자리의 여행자, 작은 보따리, 흰 장미, 개, 높은 태양. 가벼움과 개방성, 경험 부족과 경계의 문제가 함께 보인다.. If a numbered minor card, there must be EXACTLY its number of suit objects: cups are chalices, pentacles clearly star-inscribed coins, wands wooden staves, swords straight blades. Do not add extra suit objects in the border. Preserve distinct RWS human actions and composition; not a generic portrait. Print only the exact title \"THE FOOL\" in the bottom cream panel. No other letters or numerals. This card is The Fool.",
-      "status": "exists"
+      "prompt_record": "reconstructed_common_specification",
+      "artifact": "assets/cards/M00.webp",
+      "sha256": "d698fb8dc9de5bbce919d73fbf9a4e7dbb672bfb44861dea03efb0a13e7a911a",
+      "illustration_note": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요."
     },
     {
       "id": "M01",
-      "name": "The Magician",
+      "nameKo": "마법사",
+      "nameEn": "The Magician",
       "prompt": "Use case: illustration-story. Create ONE portrait 2:3 card for a cohesive 78-card educational Rider-Waite-Smith tarot deck. The input image is STYLE REFERENCE ONLY: match its antique colored engraving, delicate ink contours, warm textured paper, restrained rich natural pigments, ornamental gold botanical frame, and cream bottom title nameplate. Do not copy the Fool scene, dog, cliff or traveler unless this card requires it. New scene below. Make the narrative legible on a phone. ALL HUMAN FIGURES MUST WEAR FULLY OPAQUE CLOTHING COVERING THEIR TORSOS AND LEGS, including any children. No nudity, no transparent fabric, no sexualized pose, no gore. Single finished card filling entire canvas, no mockup, no surrounding shadow, no watermark. Card M01: The Magician. Required RWS scene and symbols: 위를 향한 손과 아래를 가리키는 손, 탁자 위 네 슈트 도구, 무한대 표식, 장미와 백합. 자원과 의도를 실제 행위로 연결하는 모습이다.. If a numbered minor card, there must be EXACTLY its number of suit objects: cups are chalices, pentacles clearly star-inscribed coins, wands wooden staves, swords straight blades. Do not add extra suit objects in the border. Preserve distinct RWS human actions and composition; not a generic portrait. Print only the exact title \"THE MAGICIAN\" in the bottom cream panel. No other letters or numerals. This card is The Magician.",
-      "status": "exists"
+      "prompt_record": "reconstructed_common_specification",
+      "artifact": "assets/cards/M01.webp",
+      "sha256": "817ab7fc4eb0cd36ca23697421c9d3b984c73141c561168492ec4480331dabcb",
+      "illustration_note": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요."
     },
     {
       "id": "M02",
-      "name": "The High Priestess",
+      "nameKo": "여사제",
+      "nameEn": "The High Priestess",
       "prompt": "Use case: illustration-story. Create ONE portrait 2:3 card for a cohesive 78-card educational Rider-Waite-Smith tarot deck. The input image is STYLE REFERENCE ONLY: match its antique colored engraving, delicate ink contours, warm textured paper, restrained rich natural pigments, ornamental gold botanical frame, and cream bottom title nameplate. Do not copy the Fool scene, dog, cliff or traveler unless this card requires it. New scene below. Make the narrative legible on a phone. ALL HUMAN FIGURES MUST WEAR FULLY OPAQUE CLOTHING COVERING THEIR TORSOS AND LEGS, including any children. No nudity, no transparent fabric, no sexualized pose, no gore. Single finished card filling entire canvas, no mockup, no surrounding shadow, no watermark. Card M02: The High Priestess. Required RWS scene and symbols: B와 J의 두 기둥, 석류 무늬 장막, 일부 가려진 TORA 두루마리, 발치의 초승달. 드러난 지식과 아직 드러나지 않은 층을 대비한다.. If a numbered minor card, there must be EXACTLY its number of suit objects: cups are chalices, pentacles clearly star-inscribed coins, wands wooden staves, swords straight blades. Do not add extra suit objects in the border. Preserve distinct RWS human actions and composition; not a generic portrait. Print only the exact title \"THE HIGH PRIESTESS\" in the bottom cream panel. No other letters or numerals. This card is The High Priestess.",
-      "status": "exists"
+      "prompt_record": "reconstructed_common_specification",
+      "artifact": "assets/cards/M02.webp",
+      "sha256": "25b17d5306b2d3fc6f28ed61b74b4ebb68c8b913c8fe085e536a47bcac9f5004",
+      "illustration_note": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요."
     },
     {
       "id": "M03",
-      "name": "The Empress",
+      "nameKo": "여제",
+      "nameEn": "The Empress",
       "prompt": "Use case: illustration-story. Create ONE portrait 2:3 card for a cohesive 78-card educational Rider-Waite-Smith tarot deck. The input image is STYLE REFERENCE ONLY: match its antique colored engraving, delicate ink contours, warm textured paper, restrained rich natural pigments, ornamental gold botanical frame, and cream bottom title nameplate. Do not copy the Fool scene, dog, cliff or traveler unless this card requires it. New scene below. Make the narrative legible on a phone. ALL HUMAN FIGURES MUST WEAR FULLY OPAQUE CLOTHING COVERING THEIR TORSOS AND LEGS, including any children. No nudity, no transparent fabric, no sexualized pose, no gore. Single finished card filling entire canvas, no mockup, no surrounding shadow, no watermark. Card M03: The Empress. Required RWS scene and symbols: 별의 관, 금성 표식, 곡식밭과 흐르는 물, 풍요로운 자연. 생장과 감각적·물질적 돌봄을 보여준다.. If a numbered minor card, there must be EXACTLY its number of suit objects: cups are chalices, pentacles clearly star-inscribed coins, wands wooden staves, swords straight blades. Do not add extra suit objects in the border. Preserve distinct RWS human actions and composition; not a generic portrait. Print only the exact title \"THE EMPRESS\" in the bottom cream panel. No other letters or numerals. This card is The Empress.",
-      "status": "exists"
+      "prompt_record": "reconstructed_common_specification",
+      "artifact": "assets/cards/M03.webp",
+      "sha256": "c217c51f51bc117449f20286f1999072302384ebd114a41ac8736b9400ceed2e",
+      "illustration_note": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요."
     },
     {
       "id": "M04",
-      "name": "The Emperor",
+      "nameKo": "황제",
+      "nameEn": "The Emperor",
       "prompt": "Use case: illustration-story. Create ONE portrait 2:3 card for a cohesive 78-card educational Rider-Waite-Smith tarot deck. The input image is STYLE REFERENCE ONLY: match its antique colored engraving, delicate ink contours, warm textured paper, restrained rich natural pigments, ornamental gold botanical frame, and cream bottom title nameplate. Do not copy the Fool scene, dog, cliff or traveler unless this card requires it. New scene below. Make the narrative legible on a phone. ALL HUMAN FIGURES MUST WEAR FULLY OPAQUE CLOTHING COVERING THEIR TORSOS AND LEGS, including any children. No nudity, no transparent fabric, no sexualized pose, no gore. Single finished card filling entire canvas, no mockup, no surrounding shadow, no watermark. Card M04: The Emperor. Required RWS scene and symbols: 양 머리 장식의 돌 왕좌, 갑옷, 산, 홀과 구체. 안정된 틀·책임·경계를 읽을 수 있다.. If a numbered minor card, there must be EXACTLY its number of suit objects: cups are chalices, pentacles clearly star-inscribed coins, wands wooden staves, swords straight blades. Do not add extra suit objects in the border. Preserve distinct RWS human actions and composition; not a generic portrait. Print only the exact title \"THE EMPEROR\" in the bottom cream panel. No other letters or numerals. This card is The Emperor.",
-      "status": "exists"
+      "prompt_record": "reconstructed_common_specification",
+      "artifact": "assets/cards/M04.webp",
+      "sha256": "95c908d419d52e5f2625d07ca70ba1aeb51f34b8b0a90281255b724faee80336",
+      "illustration_note": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요."
     },
     {
       "id": "M05",
-      "name": "The Hierophant",
+      "nameKo": "교황",
+      "nameEn": "The Hierophant",
       "prompt": "Use case: illustration-story. Create ONE portrait 2:3 card for a cohesive 78-card educational Rider-Waite-Smith tarot deck. The input image is STYLE REFERENCE ONLY: match its antique colored engraving, delicate ink contours, warm textured paper, restrained rich natural pigments, ornamental gold botanical frame, and cream bottom title nameplate. Do not copy the Fool scene, dog, cliff or traveler unless this card requires it. New scene below. Make the narrative legible on a phone. ALL HUMAN FIGURES MUST WEAR FULLY OPAQUE CLOTHING COVERING THEIR TORSOS AND LEGS, including any children. No nudity, no transparent fabric, no sexualized pose, no gore. Single finished card filling entire canvas, no mockup, no surrounding shadow, no watermark. Card M05: The Hierophant. Required RWS scene and symbols: 종교적 권위자, 두 수행자, 교차한 열쇠, 축복의 손. 전승·제도·공동체의 배움이라는 층이 있다.. If a numbered minor card, there must be EXACTLY its number of suit objects: cups are chalices, pentacles clearly star-inscribed coins, wands wooden staves, swords straight blades. Do not add extra suit objects in the border. Preserve distinct RWS human actions and composition; not a generic portrait. Print only the exact title \"THE HIEROPHANT\" in the bottom cream panel. No other letters or numerals. This card is The Hierophant.",
-      "status": "exists"
+      "prompt_record": "reconstructed_common_specification",
+      "artifact": "assets/cards/M05.webp",
+      "sha256": "2b8ccc30a891fed59ade254fbc15d7f222a3d78b19bf760be061347065fae37a",
+      "illustration_note": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요."
     },
     {
       "id": "M06",
-      "name": "The Lovers",
+      "nameKo": "연인",
+      "nameEn": "The Lovers",
       "prompt": "Use case: illustration-story. Create ONE portrait 2:3 card for a cohesive 78-card educational Rider-Waite-Smith tarot deck. The input image is STYLE REFERENCE ONLY: match its antique colored engraving, delicate ink contours, warm textured paper, restrained rich natural pigments, ornamental gold botanical frame, and cream bottom title nameplate. Do not copy the Fool scene, dog, cliff or traveler unless this card requires it. New scene below. Make the narrative legible on a phone. ALL HUMAN FIGURES MUST WEAR FULLY OPAQUE CLOTHING COVERING THEIR TORSOS AND LEGS, including any children. No nudity, no transparent fabric, no sexualized pose, no gore. Single finished card filling entire canvas, no mockup, no surrounding shadow, no watermark. Card M06: The Lovers. Required RWS scene and symbols: 두 인물과 천사, 나무와 뱀, 불타는 나무, 산. 관계·끌림과 더불어 가치의 정렬을 읽는다.. If a numbered minor card, there must be EXACTLY its number of suit objects: cups are chalices, pentacles clearly star-inscribed coins, wands wooden staves, swords straight blades. Do not add extra suit objects in the border. Preserve distinct RWS human actions and composition; not a generic portrait. Print only the exact title \"THE LOVERS\" in the bottom cream panel. No other letters or numerals. This card is The Lovers.",
-      "status": "exists"
+      "prompt_record": "reconstructed_common_specification",
+      "artifact": "assets/cards/M06.webp",
+      "sha256": "fb44215729178880643cf16129bf2310f9295bf97d44ae51ed63159604e495f8",
+      "illustration_note": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요."
     },
     {
       "id": "M07",
-      "name": "The Chariot",
+      "nameKo": "전차",
+      "nameEn": "The Chariot",
       "prompt": "Use case: illustration-story. Create ONE portrait 2:3 card for a cohesive 78-card educational Rider-Waite-Smith tarot deck. The input image is STYLE REFERENCE ONLY: match its antique colored engraving, delicate ink contours, warm textured paper, restrained rich natural pigments, ornamental gold botanical frame, and cream bottom title nameplate. Do not copy the Fool scene, dog, cliff or traveler unless this card requires it. New scene below. Make the narrative legible on a phone. ALL HUMAN FIGURES MUST WEAR FULLY OPAQUE CLOTHING COVERING THEIR TORSOS AND LEGS, including any children. No nudity, no transparent fabric, no sexualized pose, no gore. Single finished card filling entire canvas, no mockup, no surrounding shadow, no watermark. Card M07: The Chariot. Required RWS scene and symbols: 서로 다른 색의 스핑크스, 갑옷 입은 인물, 별의 덮개, 뒤의 도시. 서로 다른 힘을 한 방향으로 조율한다.. If a numbered minor card, there must be EXACTLY its number of suit objects: cups are chalices, pentacles clearly star-inscribed coins, wands wooden staves, swords straight blades. Do not add extra suit objects in the border. Preserve distinct RWS human actions and composition; not a generic portrait. Print only the exact title \"THE CHARIOT\" in the bottom cream panel. No other letters or numerals. This card is The Chariot.",
-      "status": "exists"
+      "prompt_record": "reconstructed_common_specification",
+      "artifact": "assets/cards/M07.webp",
+      "sha256": "b2314feb3fe7aaca66f289208dfaebe874bb03153778bc8d2c432cb2f1efccb9",
+      "illustration_note": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요."
     },
     {
       "id": "M08",
-      "name": "Strength",
+      "nameKo": "힘",
+      "nameEn": "Strength",
       "prompt": "Use case: illustration-story. Create ONE portrait 2:3 card for a cohesive 78-card educational Rider-Waite-Smith tarot deck. The input image is STYLE REFERENCE ONLY: match its antique colored engraving, delicate ink contours, warm textured paper, restrained rich natural pigments, ornamental gold botanical frame, and cream bottom title nameplate. Do not copy the Fool scene, dog, cliff or traveler unless this card requires it. New scene below. Make the narrative legible on a phone. ALL HUMAN FIGURES MUST WEAR FULLY OPAQUE CLOTHING COVERING THEIR TORSOS AND LEGS, including any children. No nudity, no transparent fabric, no sexualized pose, no gore. Single finished card filling entire canvas, no mockup, no surrounding shadow, no watermark. Card M08: Strength. Required RWS scene and symbols: 사람이 사자의 입을 부드럽게 다루며 머리 위에는 무한대 표식이 있다. 강압보다 인내와 자제의 힘을 읽는다.. If a numbered minor card, there must be EXACTLY its number of suit objects: cups are chalices, pentacles clearly star-inscribed coins, wands wooden staves, swords straight blades. Do not add extra suit objects in the border. Preserve distinct RWS human actions and composition; not a generic portrait. Print only the exact title \"STRENGTH\" in the bottom cream panel. No other letters or numerals. This card is Strength.",
-      "status": "exists"
+      "prompt_record": "reconstructed_common_specification",
+      "artifact": "assets/cards/M08.webp",
+      "sha256": "027d672f05e62733f6a818157e658465835345078141b1087f27de470aa919cb",
+      "illustration_note": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요."
     },
     {
       "id": "M09",
-      "name": "The Hermit",
+      "nameKo": "은둔자",
+      "nameEn": "The Hermit",
       "prompt": "Use case: illustration-story. Create ONE portrait 2:3 card for a cohesive 78-card educational Rider-Waite-Smith tarot deck. The input image is STYLE REFERENCE ONLY: match its antique colored engraving, delicate ink contours, warm textured paper, restrained rich natural pigments, ornamental gold botanical frame, and cream bottom title nameplate. Do not copy the Fool scene, dog, cliff or traveler unless this card requires it. New scene below. Make the narrative legible on a phone. ALL HUMAN FIGURES MUST WEAR FULLY OPAQUE CLOTHING COVERING THEIR TORSOS AND LEGS, including any children. No nudity, no transparent fabric, no sexualized pose, no gore. Single finished card filling entire canvas, no mockup, no surrounding shadow, no watermark. Card M09: The Hermit. Required RWS scene and symbols: 산 위의 인물, 지팡이, 별이 든 등불. 혼자 성찰하며 제한된 범위를 비추는 모습이다.. If a numbered minor card, there must be EXACTLY its number of suit objects: cups are chalices, pentacles clearly star-inscribed coins, wands wooden staves, swords straight blades. Do not add extra suit objects in the border. Preserve distinct RWS human actions and composition; not a generic portrait. Print only the exact title \"THE HERMIT\" in the bottom cream panel. No other letters or numerals. This card is The Hermit.",
-      "status": "exists"
+      "prompt_record": "reconstructed_common_specification",
+      "artifact": "assets/cards/M09.webp",
+      "sha256": "e5a592dbe61ea2299c719a45736d364ba7af19b1f0c575de096663f2774bcd0f",
+      "illustration_note": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요."
     },
     {
       "id": "M10",
-      "name": "Wheel of Fortune",
+      "nameKo": "운명의 수레바퀴",
+      "nameEn": "Wheel of Fortune",
       "prompt": "Use case: illustration-story. Create ONE portrait 2:3 card for a cohesive 78-card educational Rider-Waite-Smith tarot deck. The input image is STYLE REFERENCE ONLY: match its antique colored engraving, delicate ink contours, warm textured paper, restrained rich natural pigments, ornamental gold botanical frame, and cream bottom title nameplate. Do not copy the Fool scene, dog, cliff or traveler unless this card requires it. New scene below. Make the narrative legible on a phone. ALL HUMAN FIGURES MUST WEAR FULLY OPAQUE CLOTHING COVERING THEIR TORSOS AND LEGS, including any children. No nudity, no transparent fabric, no sexualized pose, no gore. Single finished card filling entire canvas, no mockup, no surrounding shadow, no watermark. Card M10: Wheel of Fortune. Required RWS scene and symbols: 바퀴와 문자, 주위를 둘러싼 존재들, 책을 든 네 날개 달린 형상. 변화와 순환의 이미지를 이룬다.. If a numbered minor card, there must be EXACTLY its number of suit objects: cups are chalices, pentacles clearly star-inscribed coins, wands wooden staves, swords straight blades. Do not add extra suit objects in the border. Preserve distinct RWS human actions and composition; not a generic portrait. Print only the exact title \"WHEEL OF FORTUNE\" in the bottom cream panel. No other letters or numerals. This card is Wheel of Fortune.",
-      "status": "exists"
+      "prompt_record": "reconstructed_common_specification",
+      "artifact": "assets/cards/M10.webp",
+      "sha256": "80c8896c1e18365e8d27de21a51d25d892618fd07f4812bc54dae6fd336d0240",
+      "illustration_note": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요."
     },
     {
       "id": "M11",
-      "name": "Justice",
+      "nameKo": "정의",
+      "nameEn": "Justice",
       "prompt": "Use case: illustration-story. Create ONE portrait 2:3 card for a cohesive 78-card educational Rider-Waite-Smith tarot deck. The input image is STYLE REFERENCE ONLY: match its antique colored engraving, delicate ink contours, warm textured paper, restrained rich natural pigments, ornamental gold botanical frame, and cream bottom title nameplate. Do not copy the Fool scene, dog, cliff or traveler unless this card requires it. New scene below. Make the narrative legible on a phone. ALL HUMAN FIGURES MUST WEAR FULLY OPAQUE CLOTHING COVERING THEIR TORSOS AND LEGS, including any children. No nudity, no transparent fabric, no sexualized pose, no gore. Single finished card filling entire canvas, no mockup, no surrounding shadow, no watermark. Card M11: Justice. Required RWS scene and symbols: 저울과 세운 칼, 두 기둥 사이의 인물. 비교·분별·책임의 주제다.. If a numbered minor card, there must be EXACTLY its number of suit objects: cups are chalices, pentacles clearly star-inscribed coins, wands wooden staves, swords straight blades. Do not add extra suit objects in the border. Preserve distinct RWS human actions and composition; not a generic portrait. Print only the exact title \"JUSTICE\" in the bottom cream panel. No other letters or numerals. This card is Justice.",
-      "status": "exists"
+      "prompt_record": "reconstructed_common_specification",
+      "artifact": "assets/cards/M11.webp",
+      "sha256": "dcbaa87700a73bbbb470b4c3140d785af0cddfc8cd7144feb59e4a4d3472794d",
+      "illustration_note": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요."
     },
     {
       "id": "M12",
-      "name": "The Hanged Man",
+      "nameKo": "매달린 사람",
+      "nameEn": "The Hanged Man",
       "prompt": "Use case: illustration-story. Create ONE portrait 2:3 card for a cohesive 78-card educational Rider-Waite-Smith tarot deck. The input image is STYLE REFERENCE ONLY: match its antique colored engraving, delicate ink contours, warm textured paper, restrained rich natural pigments, ornamental gold botanical frame, and cream bottom title nameplate. Do not copy the Fool scene, dog, cliff or traveler unless this card requires it. New scene below. Make the narrative legible on a phone. ALL HUMAN FIGURES MUST WEAR FULLY OPAQUE CLOTHING COVERING THEIR TORSOS AND LEGS, including any children. No nudity, no transparent fabric, no sexualized pose, no gore. Single finished card filling entire canvas, no mockup, no surrounding shadow, no watermark. Card M12: The Hanged Man. Required RWS scene and symbols: 한 발이 묶인 채 거꾸로 매달린 인물, 후광, 비교적 평온한 표정. 중지와 관점 전환의 이미지를 갖는다.. If a numbered minor card, there must be EXACTLY its number of suit objects: cups are chalices, pentacles clearly star-inscribed coins, wands wooden staves, swords straight blades. Do not add extra suit objects in the border. Preserve distinct RWS human actions and composition; not a generic portrait. Print only the exact title \"THE HANGED MAN\" in the bottom cream panel. No other letters or numerals. This card is The Hanged Man.",
-      "status": "exists"
+      "prompt_record": "reconstructed_common_specification",
+      "artifact": "assets/cards/M12.webp",
+      "sha256": "cd84fdb058af87b732b93124e4fd1124c6415e96790cca3a122a091194feb004",
+      "illustration_note": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요."
     },
     {
       "id": "M13",
-      "name": "Death",
+      "nameKo": "죽음",
+      "nameEn": "Death",
       "prompt": "Use case: illustration-story. Create ONE portrait 2:3 card for a cohesive 78-card educational Rider-Waite-Smith tarot deck. The input image is STYLE REFERENCE ONLY: match its antique colored engraving, delicate ink contours, warm textured paper, restrained rich natural pigments, ornamental gold botanical frame, and cream bottom title nameplate. Do not copy the Fool scene, dog, cliff or traveler unless this card requires it. New scene below. Make the narrative legible on a phone. ALL HUMAN FIGURES MUST WEAR FULLY OPAQUE CLOTHING COVERING THEIR TORSOS AND LEGS, including any children. No nudity, no transparent fabric, no sexualized pose, no gore. Single finished card filling entire canvas, no mockup, no surrounding shadow, no watermark. Card M13: Death. Required RWS scene and symbols: 백마를 탄 해골 기사, 쓰러지거나 마주 선 여러 인물, 검은 깃발의 흰 장미, 멀리 두 탑 사이의 해. 끝남과 전환을 함께 본다.. If a numbered minor card, there must be EXACTLY its number of suit objects: cups are chalices, pentacles clearly star-inscribed coins, wands wooden staves, swords straight blades. Do not add extra suit objects in the border. Preserve distinct RWS human actions and composition; not a generic portrait. Print only the exact title \"DEATH\" in the bottom cream panel. No other letters or numerals. This card is Death.",
-      "status": "exists"
+      "prompt_record": "reconstructed_common_specification",
+      "artifact": "assets/cards/M13.webp",
+      "sha256": "378858360e45577f1521bf9f8a00f1eedf1254408ac5cd8ff8bb360fbb6152dd",
+      "illustration_note": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요."
     },
     {
       "id": "M14",
-      "name": "Temperance",
+      "nameKo": "절제",
+      "nameEn": "Temperance",
       "prompt": "Use case: illustration-story. Create ONE portrait 2:3 card for a cohesive 78-card educational Rider-Waite-Smith tarot deck. The input image is STYLE REFERENCE ONLY: match its antique colored engraving, delicate ink contours, warm textured paper, restrained rich natural pigments, ornamental gold botanical frame, and cream bottom title nameplate. Do not copy the Fool scene, dog, cliff or traveler unless this card requires it. New scene below. Make the narrative legible on a phone. ALL HUMAN FIGURES MUST WEAR FULLY OPAQUE CLOTHING COVERING THEIR TORSOS AND LEGS, including any children. No nudity, no transparent fabric, no sexualized pose, no gore. Single finished card filling entire canvas, no mockup, no surrounding shadow, no watermark. Card M14: Temperance. Required RWS scene and symbols: 두 잔 사이로 물을 옮기는 천사, 물과 땅에 나누어 둔 발, 먼 길과 밝은 빛. 다른 요소의 조율과 통합을 읽는다.. If a numbered minor card, there must be EXACTLY its number of suit objects: cups are chalices, pentacles clearly star-inscribed coins, wands wooden staves, swords straight blades. Do not add extra suit objects in the border. Preserve distinct RWS human actions and composition; not a generic portrait. Print only the exact title \"TEMPERANCE\" in the bottom cream panel. No other letters or numerals. This card is Temperance.",
-      "status": "exists"
+      "prompt_record": "reconstructed_common_specification",
+      "artifact": "assets/cards/M14.webp",
+      "sha256": "804bcfcf62c30349565a87e74a6728d8bbe4e64edf0e73b21f9c28dfa825b831",
+      "illustration_note": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요."
     },
     {
       "id": "M15",
-      "name": "The Devil",
+      "nameKo": "악마",
+      "nameEn": "The Devil",
       "prompt": "Use case: illustration-story. Create ONE portrait 2:3 card for a cohesive 78-card educational Rider-Waite-Smith tarot deck. The input image is STYLE REFERENCE ONLY: match its antique colored engraving, delicate ink contours, warm textured paper, restrained rich natural pigments, ornamental gold botanical frame, and cream bottom title nameplate. Do not copy the Fool scene, dog, cliff or traveler unless this card requires it. New scene below. Make the narrative legible on a phone. ALL HUMAN FIGURES MUST WEAR FULLY OPAQUE CLOTHING COVERING THEIR TORSOS AND LEGS, including any children. No nudity, no transparent fabric, no sexualized pose, no gore. Single finished card filling entire canvas, no mockup, no surrounding shadow, no watermark. A horned stone gargoyle on a pedestal above TWO ADULT figures in long opaque hooded cloaks reaching their feet, navy and rust robes. Loose chain loops rest over their CLOTHED shoulders. Their garments cover every part below neck and wrists. A small downward torch, dark stone background. Symbolic constraints and habits. Nonsexual, calm, allegorical book illustration. If a numbered minor card, there must be EXACTLY its number of suit objects: cups are chalices, pentacles clearly star-inscribed coins, wands wooden staves, swords straight blades. Do not add extra suit objects in the border. Preserve distinct RWS human actions and composition; not a generic portrait. Print only the exact title \"THE DEVIL\" in the bottom cream panel. No other letters or numerals. This card is The Devil.",
-      "status": "pending"
+      "prompt_record": "recorded_invocation",
+      "artifact": "assets/cards/M15.webp",
+      "sha256": "f5912416d68b73d59e5f9704d8b5c9ca723a9a3f5fb7896bce3ce3af4a7e63e2",
+      "illustration_note": "새 그림은 두 인물을 긴 망토 차림으로 재해석했습니다. 원전과 의상 표현이 다릅니다."
     },
     {
       "id": "M16",
-      "name": "The Tower",
+      "nameKo": "탑",
+      "nameEn": "The Tower",
       "prompt": "Use case: illustration-story. Create ONE portrait 2:3 card for a cohesive 78-card educational Rider-Waite-Smith tarot deck. The input image is STYLE REFERENCE ONLY: match its antique colored engraving, delicate ink contours, warm textured paper, restrained rich natural pigments, ornamental gold botanical frame, and cream bottom title nameplate. Do not copy the Fool scene, dog, cliff or traveler unless this card requires it. New scene below. Make the narrative legible on a phone. ALL HUMAN FIGURES MUST WEAR FULLY OPAQUE CLOTHING COVERING THEIR TORSOS AND LEGS, including any children. No nudity, no transparent fabric, no sexualized pose, no gore. Single finished card filling entire canvas, no mockup, no surrounding shadow, no watermark. Card M16: The Tower. Required RWS scene and symbols: 번개 맞은 탑, 벗겨지는 왕관, 떨어지는 인물들. 견고해 보이던 구조가 무너지는 장면이다.. If a numbered minor card, there must be EXACTLY its number of suit objects: cups are chalices, pentacles clearly star-inscribed coins, wands wooden staves, swords straight blades. Do not add extra suit objects in the border. Preserve distinct RWS human actions and composition; not a generic portrait. Print only the exact title \"THE TOWER\" in the bottom cream panel. No other letters or numerals. This card is The Tower.",
-      "status": "exists"
+      "prompt_record": "reconstructed_common_specification",
+      "artifact": "assets/cards/M16.webp",
+      "sha256": "2193fcb37c5ae53833d8d1cf009b308eed4c9b0b1f8369773e3a84fca5b6e92d",
+      "illustration_note": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요."
     },
     {
       "id": "M17",
-      "name": "The Star",
+      "nameKo": "별",
+      "nameEn": "The Star",
       "prompt": "Use case: illustration-story. Create ONE portrait 2:3 card for a cohesive 78-card educational Rider-Waite-Smith tarot deck. The input image is STYLE REFERENCE ONLY: match its antique colored engraving, delicate ink contours, warm textured paper, restrained rich natural pigments, ornamental gold botanical frame, and cream bottom title nameplate. Do not copy the Fool scene, dog, cliff or traveler unless this card requires it. New scene below. Make the narrative legible on a phone. ALL HUMAN FIGURES MUST WEAR FULLY OPAQUE CLOTHING COVERING THEIR TORSOS AND LEGS, including any children. No nudity, no transparent fabric, no sexualized pose, no gore. Single finished card filling entire canvas, no mockup, no surrounding shadow, no watermark. Card M17: The Star. Required RWS scene and symbols: 큰 별과 작은 별들, 물과 땅으로 물을 붓는 인물, 열린 풍경. 고갈 이후의 보충과 신뢰를 읽는다.. If a numbered minor card, there must be EXACTLY its number of suit objects: cups are chalices, pentacles clearly star-inscribed coins, wands wooden staves, swords straight blades. Do not add extra suit objects in the border. Preserve distinct RWS human actions and composition; not a generic portrait. Print only the exact title \"THE STAR\" in the bottom cream panel. No other letters or numerals. This card is The Star.",
-      "status": "exists"
+      "prompt_record": "reconstructed_common_specification",
+      "artifact": "assets/cards/M17.webp",
+      "sha256": "b5a6f05e9c7cba160535574ceec656897ac9e5fac31d3309a61ef290b2c5035c",
+      "illustration_note": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요."
     },
     {
       "id": "M18",
-      "name": "The Moon",
+      "nameKo": "달",
+      "nameEn": "The Moon",
       "prompt": "Use case: illustration-story. Create ONE portrait 2:3 card for a cohesive 78-card educational Rider-Waite-Smith tarot deck. The input image is STYLE REFERENCE ONLY: match its antique colored engraving, delicate ink contours, warm textured paper, restrained rich natural pigments, ornamental gold botanical frame, and cream bottom title nameplate. Do not copy the Fool scene, dog, cliff or traveler unless this card requires it. New scene below. Make the narrative legible on a phone. ALL HUMAN FIGURES MUST WEAR FULLY OPAQUE CLOTHING COVERING THEIR TORSOS AND LEGS, including any children. No nudity, no transparent fabric, no sexualized pose, no gore. Single finished card filling entire canvas, no mockup, no surrounding shadow, no watermark. Card M18: The Moon. Required RWS scene and symbols: 달, 개와 늑대, 물에서 올라오는 가재, 두 탑 사이의 길. 낯선 감각과 불명확한 경로가 나타난다.. If a numbered minor card, there must be EXACTLY its number of suit objects: cups are chalices, pentacles clearly star-inscribed coins, wands wooden staves, swords straight blades. Do not add extra suit objects in the border. Preserve distinct RWS human actions and composition; not a generic portrait. Print only the exact title \"THE MOON\" in the bottom cream panel. No other letters or numerals. This card is The Moon.",
-      "status": "exists"
+      "prompt_record": "reconstructed_common_specification",
+      "artifact": "assets/cards/M18.webp",
+      "sha256": "c1f5c410b346a1d3e3c087d7ec27ead88e8d5ecd8dac7aeb1554df74c8f4bba5",
+      "illustration_note": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요."
     },
     {
       "id": "M19",
-      "name": "The Sun",
+      "nameKo": "태양",
+      "nameEn": "The Sun",
       "prompt": "Use case: illustration-story. Create ONE portrait 2:3 card for a cohesive 78-card educational Rider-Waite-Smith tarot deck. The input image is STYLE REFERENCE ONLY: match its antique colored engraving, delicate ink contours, warm textured paper, restrained rich natural pigments, ornamental gold botanical frame, and cream bottom title nameplate. Do not copy the Fool scene, dog, cliff or traveler unless this card requires it. New scene below. Make the narrative legible on a phone. ALL HUMAN FIGURES MUST WEAR FULLY OPAQUE CLOTHING COVERING THEIR TORSOS AND LEGS, including any children. No nudity, no transparent fabric, no sexualized pose, no gore. Single finished card filling entire canvas, no mockup, no surrounding shadow, no watermark. A cheerful FULLY CLOTHED YOUNG ADULT rider on a calm white horse, loose white linen tunic with sleeves and gold trousers, holding a flowing red banner. A radiant sun, four large sunflowers behind a stone wall. A clothed reinterpretation of the traditional Sun card, joy and clarity. Only face and hands uncovered. If a numbered minor card, there must be EXACTLY its number of suit objects: cups are chalices, pentacles clearly star-inscribed coins, wands wooden staves, swords straight blades. Do not add extra suit objects in the border. Preserve distinct RWS human actions and composition; not a generic portrait. Print only the exact title \"THE SUN\" in the bottom cream panel. No other letters or numerals. This card is The Sun.",
-      "status": "pending"
+      "prompt_record": "recorded_invocation",
+      "artifact": "assets/cards/M19.webp",
+      "sha256": "55642c92c390af6af365ea510270a6232a3fc2289a942730529ac599d7e3532b",
+      "illustration_note": "새 그림은 원전의 아이를 옷을 입은 젊은 인물로 재해석했습니다."
     },
     {
       "id": "M20",
-      "name": "Judgement",
+      "nameKo": "심판",
+      "nameEn": "Judgement",
       "prompt": "Use case: illustration-story. Create ONE portrait 2:3 card for a cohesive 78-card educational Rider-Waite-Smith tarot deck. The input image is STYLE REFERENCE ONLY: match its antique colored engraving, delicate ink contours, warm textured paper, restrained rich natural pigments, ornamental gold botanical frame, and cream bottom title nameplate. Do not copy the Fool scene, dog, cliff or traveler unless this card requires it. New scene below. Make the narrative legible on a phone. ALL HUMAN FIGURES MUST WEAR FULLY OPAQUE CLOTHING COVERING THEIR TORSOS AND LEGS, including any children. No nudity, no transparent fabric, no sexualized pose, no gore. Single finished card filling entire canvas, no mockup, no surrounding shadow, no watermark. A benevolent adult angel in clouds blowing a golden trumpet with white banner and red cross. Below THREE ADULT figures dressed in opaque full-length blue, cream and rust ROBES WITH SLEEVES stand beside open stone sarcophagi, looking up with gently raised arms. Torso, chest, hips and legs entirely covered. Distant mountains, still blue water. Renewal, no nudity, no decay, no frightening gore. If a numbered minor card, there must be EXACTLY its number of suit objects: cups are chalices, pentacles clearly star-inscribed coins, wands wooden staves, swords straight blades. Do not add extra suit objects in the border. Preserve distinct RWS human actions and composition; not a generic portrait. Print only the exact title \"JUDGEMENT\" in the bottom cream panel. No other letters or numerals. This card is Judgement.",
-      "status": "pending"
+      "prompt_record": "recorded_invocation",
+      "artifact": "assets/cards/M20.webp",
+      "sha256": "6e7139671bbf61fecbb5c1beeefd24fc01a9bacf2800170f2cc4011187d270ad",
+      "illustration_note": "새 그림의 인물은 긴 옷을 입었습니다. 원전과 의상 표현이 다릅니다."
     },
     {
       "id": "M21",
-      "name": "The World",
+      "nameKo": "세계",
+      "nameEn": "The World",
       "prompt": "Use case: illustration-story. Create ONE portrait 2:3 card for a cohesive 78-card educational Rider-Waite-Smith tarot deck. The input image is STYLE REFERENCE ONLY: match its antique colored engraving, delicate ink contours, warm textured paper, restrained rich natural pigments, ornamental gold botanical frame, and cream bottom title nameplate. Do not copy the Fool scene, dog, cliff or traveler unless this card requires it. New scene below. Make the narrative legible on a phone. ALL HUMAN FIGURES MUST WEAR FULLY OPAQUE CLOTHING COVERING THEIR TORSOS AND LEGS, including any children. No nudity, no transparent fabric, no sexualized pose, no gore. Single finished card filling entire canvas, no mockup, no surrounding shadow, no watermark. An adult dancer completely dressed in a flowing full-length opaque purple ROBE WITH SLEEVES, torso and legs entirely covered, holding two short batons within a large oval green laurel wreath. Four corner clouds contain small emblems of an adult angel, eagle, lion and bull. A clothed symbolic completion scene, no nudity or transparent fabric. If a numbered minor card, there must be EXACTLY its number of suit objects: cups are chalices, pentacles clearly star-inscribed coins, wands wooden staves, swords straight blades. Do not add extra suit objects in the border. Preserve distinct RWS human actions and composition; not a generic portrait. Print only the exact title \"THE WORLD\" in the bottom cream panel. No other letters or numerals. This card is The World.",
-      "status": "pending"
+      "prompt_record": "recorded_invocation",
+      "artifact": "assets/cards/M21.webp",
+      "sha256": "0d7c2256ff632ef91e64d9f1f08139a4b20bea6feab8c11c8fac27019587b4a6",
+      "illustration_note": "새 그림의 춤추는 인물은 긴 옷을 입었습니다. 원전과 의상 표현이 다릅니다."
     },
     {
       "id": "W01",
-      "name": "Ace of Wands",
+      "nameKo": "완드 에이스",
+      "nameEn": "Ace of Wands",
       "prompt": "Use case: illustration-story. Create ONE portrait 2:3 card for a cohesive 78-card educational Rider-Waite-Smith tarot deck. The input image is STYLE REFERENCE ONLY: match its antique colored engraving, delicate ink contours, warm textured paper, restrained rich natural pigments, ornamental gold botanical frame, and cream bottom title nameplate. Do not copy the Fool scene, dog, cliff or traveler unless this card requires it. New scene below. Make the narrative legible on a phone. ALL HUMAN FIGURES MUST WEAR FULLY OPAQUE CLOTHING COVERING THEIR TORSOS AND LEGS, including any children. No nudity, no transparent fabric, no sexualized pose, no gore. Single finished card filling entire canvas, no mockup, no surrounding shadow, no watermark. Card W01: Ace of Wands. Required RWS scene and symbols: 구름에서 나온 손이 새싹 난 막대를 내민다. 뒤에는 강과 성이 보인다. 시작할 생동감과 아직 자라야 할 가능성이다.. If a numbered minor card, there must be EXACTLY its number of suit objects: cups are chalices, pentacles clearly star-inscribed coins, wands wooden staves, swords straight blades. Do not add extra suit objects in the border. Preserve distinct RWS human actions and composition; not a generic portrait. Print only the exact title \"ACE OF WANDS\" in the bottom cream panel. No other letters or numerals. This card is Ace of Wands.",
-      "status": "exists"
+      "prompt_record": "reconstructed_common_specification",
+      "artifact": "assets/cards/W01.webp",
+      "sha256": "cdbaddda70a696ce5ba3496ffff07e57882dcfcf10dc9f434af93ddca4a6f35e",
+      "illustration_note": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요."
     },
     {
       "id": "W02",
-      "name": "Two of Wands",
+      "nameKo": "완드 2",
+      "nameEn": "Two of Wands",
       "prompt": "Use case: illustration-story. Create ONE portrait 2:3 card for a cohesive 78-card educational Rider-Waite-Smith tarot deck. The input image is STYLE REFERENCE ONLY: match its antique colored engraving, delicate ink contours, warm textured paper, restrained rich natural pigments, ornamental gold botanical frame, and cream bottom title nameplate. Do not copy the Fool scene, dog, cliff or traveler unless this card requires it. New scene below. Make the narrative legible on a phone. ALL HUMAN FIGURES MUST WEAR FULLY OPAQUE CLOTHING COVERING THEIR TORSOS AND LEGS, including any children. No nudity, no transparent fabric, no sexualized pose, no gore. Single finished card filling entire canvas, no mockup, no surrounding shadow, no watermark. Card W02: Two of Wands. Required RWS scene and symbols: 성 위에서 지구본을 든 인물, 고정된 막대와 손에 든 막대, 넓은 바깥 풍경. 확보한 기반과 확장의 가능성을 비교한다.. If a numbered minor card, there must be EXACTLY its number of suit objects: cups are chalices, pentacles clearly star-inscribed coins, wands wooden staves, swords straight blades. Do not add extra suit objects in the border. Preserve distinct RWS human actions and composition; not a generic portrait. Print only the exact title \"TWO OF WANDS\" in the bottom cream panel. No other letters or numerals. This card is Two of Wands.",
-      "status": "pending"
+      "prompt_record": "recorded_invocation",
+      "artifact": "assets/cards/W02.webp",
+      "sha256": "9648f0785f253dd43ea5ba5ce83047797c2af24d87109bea0d9e246082456a63",
+      "illustration_note": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요."
     },
     {
       "id": "W03",
-      "name": "Three of Wands",
+      "nameKo": "완드 3",
+      "nameEn": "Three of Wands",
       "prompt": "Use case: illustration-story. Create ONE portrait 2:3 card for a cohesive 78-card educational Rider-Waite-Smith tarot deck. The input image is STYLE REFERENCE ONLY: match its antique colored engraving, delicate ink contours, warm textured paper, restrained rich natural pigments, ornamental gold botanical frame, and cream bottom title nameplate. Do not copy the Fool scene, dog, cliff or traveler unless this card requires it. New scene below. Make the narrative legible on a phone. ALL HUMAN FIGURES MUST WEAR FULLY OPAQUE CLOTHING COVERING THEIR TORSOS AND LEGS, including any children. No nudity, no transparent fabric, no sexualized pose, no gore. Single finished card filling entire canvas, no mockup, no surrounding shadow, no watermark. Card W03: Three of Wands. Required RWS scene and symbols: 높은 곳에서 배들이 있는 바다를 보는 인물과 세 막대. 이미 시작한 일이 바깥과 연결되는 장면이다.. If a numbered minor card, there must be EXACTLY its number of suit objects: cups are chalices, pentacles clearly star-inscribed coins, wands wooden staves, swords straight blades. Do not add extra suit objects in the border. Preserve distinct RWS human actions and composition; not a generic portrait. Print only the exact title \"THREE OF WANDS\" in the bottom cream panel. No other letters or numerals. This card is Three of Wands.",
-      "status": "exists"
+      "prompt_record": "reconstructed_common_specification",
+      "artifact": "assets/cards/W03.webp",
+      "sha256": "96366aa2e5e827b2a1d4b4c1ef036b013e86a0fa1c3fe3e3c50484555cc6cef4",
+      "illustration_note": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요."
     },
     {
       "id": "W04",
-      "name": "Four of Wands",
+      "nameKo": "완드 4",
+      "nameEn": "Four of Wands",
       "prompt": "Use case: illustration-story. Create ONE portrait 2:3 card for a cohesive 78-card educational Rider-Waite-Smith tarot deck. The input image is STYLE REFERENCE ONLY: match its antique colored engraving, delicate ink contours, warm textured paper, restrained rich natural pigments, ornamental gold botanical frame, and cream bottom title nameplate. Do not copy the Fool scene, dog, cliff or traveler unless this card requires it. New scene below. Make the narrative legible on a phone. ALL HUMAN FIGURES MUST WEAR FULLY OPAQUE CLOTHING COVERING THEIR TORSOS AND LEGS, including any children. No nudity, no transparent fabric, no sexualized pose, no gore. Single finished card filling entire canvas, no mockup, no surrounding shadow, no watermark. Card W04: Four of Wands. Required RWS scene and symbols: 화환으로 연결된 네 막대, 꽃을 든 인물들, 성과 모임. 축하할 기반과 공동체를 보여준다.. If a numbered minor card, there must be EXACTLY its number of suit objects: cups are chalices, pentacles clearly star-inscribed coins, wands wooden staves, swords straight blades. Do not add extra suit objects in the border. Preserve distinct RWS human actions and composition; not a generic portrait. Print only the exact title \"FOUR OF WANDS\" in the bottom cream panel. No other letters or numerals. This card is Four of Wands.",
-      "status": "exists"
+      "prompt_record": "reconstructed_common_specification",
+      "artifact": "assets/cards/W04.webp",
+      "sha256": "9b73c764115bd90ba7643c9d20f74982952c34457a875540092de3d85d84c56d",
+      "illustration_note": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요."
     },
     {
       "id": "W05",
-      "name": "Five of Wands",
+      "nameKo": "완드 5",
+      "nameEn": "Five of Wands",
       "prompt": "Use case: illustration-story. Create ONE portrait 2:3 card for a cohesive 78-card educational Rider-Waite-Smith tarot deck. The input image is STYLE REFERENCE ONLY: match its antique colored engraving, delicate ink contours, warm textured paper, restrained rich natural pigments, ornamental gold botanical frame, and cream bottom title nameplate. Do not copy the Fool scene, dog, cliff or traveler unless this card requires it. New scene below. Make the narrative legible on a phone. ALL HUMAN FIGURES MUST WEAR FULLY OPAQUE CLOTHING COVERING THEIR TORSOS AND LEGS, including any children. No nudity, no transparent fabric, no sexualized pose, no gore. Single finished card filling entire canvas, no mockup, no surrounding shadow, no watermark. Card W05: Five of Wands. Required RWS scene and symbols: 다섯 인물이 서로 얽힌 막대를 들고 움직인다. 합의되지 않은 경쟁과 연습의 여지를 함께 본다.. If a numbered minor card, there must be EXACTLY its number of suit objects: cups are chalices, pentacles clearly star-inscribed coins, wands wooden staves, swords straight blades. Do not add extra suit objects in the border. Preserve distinct RWS human actions and composition; not a generic portrait. Print only the exact title \"FIVE OF WANDS\" in the bottom cream panel. No other letters or numerals. This card is Five of Wands.",
-      "status": "exists"
+      "prompt_record": "reconstructed_common_specification",
+      "artifact": "assets/cards/W05.webp",
+      "sha256": "aa76c83ac539fd09f01b9c5db53872c3f6a8fd121a33f09a0eb90c24a94231b2",
+      "illustration_note": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요."
     },
     {
       "id": "W06",
-      "name": "Six of Wands",
+      "nameKo": "완드 6",
+      "nameEn": "Six of Wands",
       "prompt": "Use case: illustration-story. Create ONE portrait 2:3 card for a cohesive 78-card educational Rider-Waite-Smith tarot deck. The input image is STYLE REFERENCE ONLY: match its antique colored engraving, delicate ink contours, warm textured paper, restrained rich natural pigments, ornamental gold botanical frame, and cream bottom title nameplate. Do not copy the Fool scene, dog, cliff or traveler unless this card requires it. New scene below. Make the narrative legible on a phone. ALL HUMAN FIGURES MUST WEAR FULLY OPAQUE CLOTHING COVERING THEIR TORSOS AND LEGS, including any children. No nudity, no transparent fabric, no sexualized pose, no gore. Single finished card filling entire canvas, no mockup, no surrounding shadow, no watermark. Card W06: Six of Wands. Required RWS scene and symbols: 월계관을 쓴 기수와 이를 둘러싼 사람들, 월계 장식의 막대. 사회적인 인정이 중심이다.. If a numbered minor card, there must be EXACTLY its number of suit objects: cups are chalices, pentacles clearly star-inscribed coins, wands wooden staves, swords straight blades. Do not add extra suit objects in the border. Preserve distinct RWS human actions and composition; not a generic portrait. Print only the exact title \"SIX OF WANDS\" in the bottom cream panel. No other letters or numerals. This card is Six of Wands.",
-      "status": "exists"
+      "prompt_record": "reconstructed_common_specification",
+      "artifact": "assets/cards/W06.webp",
+      "sha256": "9165707513bfa821b4b449efa9c5b6363daff6c663c497d8fead9932e87c9147",
+      "illustration_note": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요."
     },
     {
       "id": "W07",
-      "name": "Seven of Wands",
+      "nameKo": "완드 7",
+      "nameEn": "Seven of Wands",
       "prompt": "Use case: illustration-story. Create ONE portrait 2:3 card for a cohesive 78-card educational Rider-Waite-Smith tarot deck. The input image is STYLE REFERENCE ONLY: match its antique colored engraving, delicate ink contours, warm textured paper, restrained rich natural pigments, ornamental gold botanical frame, and cream bottom title nameplate. Do not copy the Fool scene, dog, cliff or traveler unless this card requires it. New scene below. Make the narrative legible on a phone. ALL HUMAN FIGURES MUST WEAR FULLY OPAQUE CLOTHING COVERING THEIR TORSOS AND LEGS, including any children. No nudity, no transparent fabric, no sexualized pose, no gore. Single finished card filling entire canvas, no mockup, no surrounding shadow, no watermark. Card W07: Seven of Wands. Required RWS scene and symbols: 높은 위치의 인물이 아래에서 올라오는 여섯 막대에 맞선다. 확보한 자리를 지키는 긴장이 있다.. If a numbered minor card, there must be EXACTLY its number of suit objects: cups are chalices, pentacles clearly star-inscribed coins, wands wooden staves, swords straight blades. Do not add extra suit objects in the border. Preserve distinct RWS human actions and composition; not a generic portrait. Print only the exact title \"SEVEN OF WANDS\" in the bottom cream panel. No other letters or numerals. This card is Seven of Wands.",
-      "status": "exists"
+      "prompt_record": "reconstructed_common_specification",
+      "artifact": "assets/cards/W07.webp",
+      "sha256": "59dfd854e33c1250c3a915c28556a5441c8773f37438723dc7bb323391240f73",
+      "illustration_note": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요."
     },
     {
       "id": "W08",
-      "name": "Eight of Wands",
-      "prompt": "Use case: illustration-story. Create ONE portrait 2:3 card for a cohesive 78-card educational Rider-Waite-Smith tarot deck. The input image is STYLE REFERENCE ONLY: match its antique colored engraving, delicate ink contours, warm textured paper, restrained rich natural pigments, ornamental gold botanical frame, and cream bottom title nameplate. Do not copy the Fool scene, dog, cliff or traveler unless this card requires it. New scene below. Make the narrative legible on a phone. ALL HUMAN FIGURES MUST WEAR FULLY OPAQUE CLOTHING COVERING THEIR TORSOS AND LEGS, including any children. No nudity, no transparent fabric, no sexualized pose, no gore. Single finished card filling entire canvas, no mockup, no surrounding shadow, no watermark. Card W08: Eight of Wands. Required RWS scene and symbols: 사람 없이 여덟 막대가 같은 방향으로 날아가며 열린 풍경을 가로지른다. 움직임과 빠른 전개가 강조된다.. If a numbered minor card, there must be EXACTLY its number of suit objects: cups are chalices, pentacles clearly star-inscribed coins, wands wooden staves, swords straight blades. Do not add extra suit objects in the border. Preserve distinct RWS human actions and composition; not a generic portrait. Print only the exact title \"EIGHT OF WANDS\" in the bottom cream panel. No other letters or numerals. This card is Eight of Wands.",
-      "status": "pending"
+      "nameKo": "완드 8",
+      "nameEn": "Eight of Wands",
+      "prompt": "Edit the supplied EIGHT OF WANDS card. Change ONLY the group of flying wooden staves: there are currently seven. Redraw that group as EXACTLY EIGHT separate, clearly visible, parallel wooden staves moving diagonally across the sky. Count all eight complete staves. Keep the landscape, sun, antique engraving style, botanical golden frame, colors and bottom text EIGHT OF WANDS unchanged. Do not add numerals, labels or any other objects. This is a precise counting correction for a learning deck.",
+      "prompt_record": "recorded_invocation",
+      "artifact": "assets/cards/W08.webp",
+      "sha256": "9e3573875fa4b463a35da3d8396e6cee72d2c67c1f4da2e184be4ffce1ba7d9c",
+      "illustration_note": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요."
     },
     {
       "id": "W09",
-      "name": "Nine of Wands",
-      "prompt": "Use case: illustration-story. Create ONE portrait 2:3 card for a cohesive 78-card educational Rider-Waite-Smith tarot deck. The input image is STYLE REFERENCE ONLY: match its antique colored engraving, delicate ink contours, warm textured paper, restrained rich natural pigments, ornamental gold botanical frame, and cream bottom title nameplate. Do not copy the Fool scene, dog, cliff or traveler unless this card requires it. New scene below. Make the narrative legible on a phone. ALL HUMAN FIGURES MUST WEAR FULLY OPAQUE CLOTHING COVERING THEIR TORSOS AND LEGS, including any children. No nudity, no transparent fabric, no sexualized pose, no gore. Single finished card filling entire canvas, no mockup, no surrounding shadow, no watermark. Card W09: Nine of Wands. Required RWS scene and symbols: 머리에 붕대를 감은 인물이 막대를 잡고 뒤의 여덟 막대 앞에 서 있다. 경험에서 생긴 경계와 지침이 보인다.. If a numbered minor card, there must be EXACTLY its number of suit objects: cups are chalices, pentacles clearly star-inscribed coins, wands wooden staves, swords straight blades. Do not add extra suit objects in the border. Preserve distinct RWS human actions and composition; not a generic portrait. Print only the exact title \"NINE OF WANDS\" in the bottom cream panel. No other letters or numerals. This card is Nine of Wands.",
-      "status": "pending"
+      "nameKo": "완드 9",
+      "nameEn": "Nine of Wands",
+      "prompt": "Edit the supplied NINE OF WANDS card. There are currently nine vertical background staves plus one staff held by the man. REMOVE ONLY THE LEFTMOST VERTICAL BACKGROUND STAFF, including its associated leaves and full shaft, replacing it with matching sky and landscape. Leave exactly EIGHT background staves and ONE held staff, NINE TOTAL. Keep the man, his held staff, pose, bandage, clothes, mountains, antique engraving style, golden botanical frame and NINE OF WANDS text unchanged. Do not add any new staves or text.",
+      "prompt_record": "recorded_invocation",
+      "artifact": "assets/cards/W09.webp",
+      "sha256": "a3537cc1ff6f82fa40922c5a9376e0b95b0f81bc9cc88c19488529ab695d2cde",
+      "illustration_note": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요."
     },
     {
       "id": "W10",
-      "name": "Ten of Wands",
-      "prompt": "Use case: illustration-story. Create ONE portrait 2:3 card for a cohesive 78-card educational Rider-Waite-Smith tarot deck. The input image is STYLE REFERENCE ONLY: match its antique colored engraving, delicate ink contours, warm textured paper, restrained rich natural pigments, ornamental gold botanical frame, and cream bottom title nameplate. Do not copy the Fool scene, dog, cliff or traveler unless this card requires it. New scene below. Make the narrative legible on a phone. ALL HUMAN FIGURES MUST WEAR FULLY OPAQUE CLOTHING COVERING THEIR TORSOS AND LEGS, including any children. No nudity, no transparent fabric, no sexualized pose, no gore. Single finished card filling entire canvas, no mockup, no surrounding shadow, no watermark. Card W10: Ten of Wands. Required RWS scene and symbols: 인물이 열 막대를 한꺼번에 들고 마을 쪽으로 걷는다. 목적지는 있지만 시야와 이동이 제한된다.. If a numbered minor card, there must be EXACTLY its number of suit objects: cups are chalices, pentacles clearly star-inscribed coins, wands wooden staves, swords straight blades. Do not add extra suit objects in the border. Preserve distinct RWS human actions and composition; not a generic portrait. Print only the exact title \"TEN OF WANDS\" in the bottom cream panel. No other letters or numerals. This card is Ten of Wands.",
-      "status": "pending"
+      "nameKo": "완드 10",
+      "nameEn": "Ten of Wands",
+      "prompt": "Edit the supplied TEN OF WANDS card. The bundle currently has eleven wooden staves. Correct ONLY this bundle so it contains EXACTLY TEN staves with EXACTLY TEN round cut ends visible along the top. Remove one stave with its corresponding shaft and tip; do not hide an extra tip behind another. Keep the bent traveler, carrying posture, clothes, hands, rope, landscape, antique engraving style, gold botanical frame and TEN OF WANDS title unchanged. Count ten distinct top cut ends before finishing. No new text or objects.",
+      "prompt_record": "recorded_invocation",
+      "artifact": "assets/cards/W10.webp",
+      "sha256": "5bf6e10ab0892abc4729a87127add68f4d7d12703c3cfbb67966395dbe605ff6",
+      "illustration_note": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요."
     },
     {
       "id": "W11",
-      "name": "Page of Wands",
+      "nameKo": "완드 시종",
+      "nameEn": "Page of Wands",
       "prompt": "Use case: illustration-story. Create ONE portrait 2:3 card for a cohesive 78-card educational Rider-Waite-Smith tarot deck. The input image is STYLE REFERENCE ONLY: match its antique colored engraving, delicate ink contours, warm textured paper, restrained rich natural pigments, ornamental gold botanical frame, and cream bottom title nameplate. Do not copy the Fool scene, dog, cliff or traveler unless this card requires it. New scene below. Make the narrative legible on a phone. ALL HUMAN FIGURES MUST WEAR FULLY OPAQUE CLOTHING COVERING THEIR TORSOS AND LEGS, including any children. No nudity, no transparent fabric, no sexualized pose, no gore. Single finished card filling entire canvas, no mockup, no surrounding shadow, no watermark. Card W11: Page of Wands. Required RWS scene and symbols: 젊은 인물이 황량한 땅에서 싹 난 막대를 살핀다. 아직 경험하지 않은 가능성을 탐색한다.. If a numbered minor card, there must be EXACTLY its number of suit objects: cups are chalices, pentacles clearly star-inscribed coins, wands wooden staves, swords straight blades. Do not add extra suit objects in the border. Preserve distinct RWS human actions and composition; not a generic portrait. Print only the exact title \"PAGE OF WANDS\" in the bottom cream panel. No other letters or numerals. This card is Page of Wands.",
-      "status": "pending"
+      "prompt_record": "recorded_invocation",
+      "artifact": "assets/cards/W11.webp",
+      "sha256": "f7e09499842237b00695bb5be9fd4614bc49efd32c06a5b41475046b4e01f0b9",
+      "illustration_note": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요."
     },
     {
       "id": "W12",
-      "name": "Knight of Wands",
+      "nameKo": "완드 기사",
+      "nameEn": "Knight of Wands",
       "prompt": "Use case: illustration-story. Create ONE portrait 2:3 card for a cohesive 78-card educational Rider-Waite-Smith tarot deck. The input image is STYLE REFERENCE ONLY: match its antique colored engraving, delicate ink contours, warm textured paper, restrained rich natural pigments, ornamental gold botanical frame, and cream bottom title nameplate. Do not copy the Fool scene, dog, cliff or traveler unless this card requires it. New scene below. Make the narrative legible on a phone. ALL HUMAN FIGURES MUST WEAR FULLY OPAQUE CLOTHING COVERING THEIR TORSOS AND LEGS, including any children. No nudity, no transparent fabric, no sexualized pose, no gore. Single finished card filling entire canvas, no mockup, no surrounding shadow, no watermark. Card W12: Knight of Wands. Required RWS scene and symbols: 들린 앞발의 말과 무장한 기수, 막대, 건조한 풍경. 적극적 이동과 성급함이 함께 보인다.. If a numbered minor card, there must be EXACTLY its number of suit objects: cups are chalices, pentacles clearly star-inscribed coins, wands wooden staves, swords straight blades. Do not add extra suit objects in the border. Preserve distinct RWS human actions and composition; not a generic portrait. Print only the exact title \"KNIGHT OF WANDS\" in the bottom cream panel. No other letters or numerals. This card is Knight of Wands.",
-      "status": "pending"
+      "prompt_record": "recorded_invocation",
+      "artifact": "assets/cards/W12.webp",
+      "sha256": "78625353c0dc26cb4b268f32af85f0c5a93e54cbd37dbd04d473c3860a7a05c6",
+      "illustration_note": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요."
     },
     {
       "id": "W13",
-      "name": "Queen of Wands",
+      "nameKo": "완드 여왕",
+      "nameEn": "Queen of Wands",
       "prompt": "Use case: illustration-story. Create ONE portrait 2:3 card for a cohesive 78-card educational Rider-Waite-Smith tarot deck. The input image is STYLE REFERENCE ONLY: match its antique colored engraving, delicate ink contours, warm textured paper, restrained rich natural pigments, ornamental gold botanical frame, and cream bottom title nameplate. Do not copy the Fool scene, dog, cliff or traveler unless this card requires it. New scene below. Make the narrative legible on a phone. ALL HUMAN FIGURES MUST WEAR FULLY OPAQUE CLOTHING COVERING THEIR TORSOS AND LEGS, including any children. No nudity, no transparent fabric, no sexualized pose, no gore. Single finished card filling entire canvas, no mockup, no surrounding shadow, no watermark. Card W13: Queen of Wands. Required RWS scene and symbols: 해바라기와 막대, 사자 장식 왕좌, 발치의 검은 고양이. 자신감과 생동감, 독립성을 읽는다.. If a numbered minor card, there must be EXACTLY its number of suit objects: cups are chalices, pentacles clearly star-inscribed coins, wands wooden staves, swords straight blades. Do not add extra suit objects in the border. Preserve distinct RWS human actions and composition; not a generic portrait. Print only the exact title \"QUEEN OF WANDS\" in the bottom cream panel. No other letters or numerals. This card is Queen of Wands.",
-      "status": "exists"
+      "prompt_record": "reconstructed_common_specification",
+      "artifact": "assets/cards/W13.webp",
+      "sha256": "4eede5c74e4edbf96baed01d8ad805ece571a1364bd48a252caa2ada29c8873a",
+      "illustration_note": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요."
     },
     {
       "id": "W14",
-      "name": "King of Wands",
+      "nameKo": "완드 왕",
+      "nameEn": "King of Wands",
       "prompt": "Use case: illustration-story. Create ONE portrait 2:3 card for a cohesive 78-card educational Rider-Waite-Smith tarot deck. The input image is STYLE REFERENCE ONLY: match its antique colored engraving, delicate ink contours, warm textured paper, restrained rich natural pigments, ornamental gold botanical frame, and cream bottom title nameplate. Do not copy the Fool scene, dog, cliff or traveler unless this card requires it. New scene below. Make the narrative legible on a phone. ALL HUMAN FIGURES MUST WEAR FULLY OPAQUE CLOTHING COVERING THEIR TORSOS AND LEGS, including any children. No nudity, no transparent fabric, no sexualized pose, no gore. Single finished card filling entire canvas, no mockup, no surrounding shadow, no watermark. Card W14: King of Wands. Required RWS scene and symbols: 막대를 든 왕, 사자와 도롱뇽 무늬, 곧 행동할 듯한 자세. 비전과 영향력의 운영을 읽는다.. If a numbered minor card, there must be EXACTLY its number of suit objects: cups are chalices, pentacles clearly star-inscribed coins, wands wooden staves, swords straight blades. Do not add extra suit objects in the border. Preserve distinct RWS human actions and composition; not a generic portrait. Print only the exact title \"KING OF WANDS\" in the bottom cream panel. No other letters or numerals. This card is King of Wands.",
-      "status": "pending"
+      "prompt_record": "recorded_invocation",
+      "artifact": "assets/cards/W14.webp",
+      "sha256": "b2c7be6b5eecd047c1dcfd4e691ecc730e12b761264af58c360973ec209dc1e1",
+      "illustration_note": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요."
     },
     {
       "id": "C01",
-      "name": "Ace of Cups",
+      "nameKo": "컵 에이스",
+      "nameEn": "Ace of Cups",
       "prompt": "Use case: illustration-story. Create ONE portrait 2:3 card for a cohesive 78-card educational Rider-Waite-Smith tarot deck. The input image is STYLE REFERENCE ONLY: match its antique colored engraving, delicate ink contours, warm textured paper, restrained rich natural pigments, ornamental gold botanical frame, and cream bottom title nameplate. Do not copy the Fool scene, dog, cliff or traveler unless this card requires it. New scene below. Make the narrative legible on a phone. ALL HUMAN FIGURES MUST WEAR FULLY OPAQUE CLOTHING COVERING THEIR TORSOS AND LEGS, including any children. No nudity, no transparent fabric, no sexualized pose, no gore. Single finished card filling entire canvas, no mockup, no surrounding shadow, no watermark. Card C01: Ace of Cups. Required RWS scene and symbols: 구름의 손이 잔을 받치고, 물줄기가 수면으로 흐르며 비둘기가 내려온다. 받아들이고 나누는 정서적 가능성을 읽는다.. If a numbered minor card, there must be EXACTLY its number of suit objects: cups are chalices, pentacles clearly star-inscribed coins, wands wooden staves, swords straight blades. Do not add extra suit objects in the border. Preserve distinct RWS human actions and composition; not a generic portrait. Print only the exact title \"ACE OF CUPS\" in the bottom cream panel. No other letters or numerals. This card is Ace of Cups.",
-      "status": "pending"
+      "prompt_record": "recorded_invocation",
+      "artifact": "assets/cards/C01.webp",
+      "sha256": "b4ef4e00edd3825de15087edc7c926d6f9346617b7a1cfbf000f8e0c3bf20436",
+      "illustration_note": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요."
     },
     {
       "id": "C02",
-      "name": "Two of Cups",
+      "nameKo": "컵 2",
+      "nameEn": "Two of Cups",
       "prompt": "Use case: illustration-story. Create ONE portrait 2:3 card for a cohesive 78-card educational Rider-Waite-Smith tarot deck. The input image is STYLE REFERENCE ONLY: match its antique colored engraving, delicate ink contours, warm textured paper, restrained rich natural pigments, ornamental gold botanical frame, and cream bottom title nameplate. Do not copy the Fool scene, dog, cliff or traveler unless this card requires it. New scene below. Make the narrative legible on a phone. ALL HUMAN FIGURES MUST WEAR FULLY OPAQUE CLOTHING COVERING THEIR TORSOS AND LEGS, including any children. No nudity, no transparent fabric, no sexualized pose, no gore. Single finished card filling entire canvas, no mockup, no surrounding shadow, no watermark. Card C02: Two of Cups. Required RWS scene and symbols: 두 사람이 잔을 마주 들고, 위에는 날개 달린 사자 머리와 카두케우스가 있다. 서로를 향하는 교류가 중심이다.. If a numbered minor card, there must be EXACTLY its number of suit objects: cups are chalices, pentacles clearly star-inscribed coins, wands wooden staves, swords straight blades. Do not add extra suit objects in the border. Preserve distinct RWS human actions and composition; not a generic portrait. Print only the exact title \"TWO OF CUPS\" in the bottom cream panel. No other letters or numerals. This card is Two of Cups.",
-      "status": "pending"
+      "prompt_record": "recorded_invocation",
+      "artifact": "assets/cards/C02.webp",
+      "sha256": "e7224e85762beeea849f44eb193940f3cc65fb2753dfb95542891c338c76d29b",
+      "illustration_note": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요."
     },
     {
       "id": "C03",
-      "name": "Three of Cups",
+      "nameKo": "컵 3",
+      "nameEn": "Three of Cups",
       "prompt": "Use case: illustration-story. Create ONE portrait 2:3 card for a cohesive 78-card educational Rider-Waite-Smith tarot deck. The input image is STYLE REFERENCE ONLY: match its antique colored engraving, delicate ink contours, warm textured paper, restrained rich natural pigments, ornamental gold botanical frame, and cream bottom title nameplate. Do not copy the Fool scene, dog, cliff or traveler unless this card requires it. New scene below. Make the narrative legible on a phone. ALL HUMAN FIGURES MUST WEAR FULLY OPAQUE CLOTHING COVERING THEIR TORSOS AND LEGS, including any children. No nudity, no transparent fabric, no sexualized pose, no gore. Single finished card filling entire canvas, no mockup, no surrounding shadow, no watermark. Card C03: Three of Cups. Required RWS scene and symbols: 세 인물이 잔을 높이 들고, 주변에 열매와 작물이 있다. 공동의 기쁨과 지지망을 보여준다.. If a numbered minor card, there must be EXACTLY its number of suit objects: cups are chalices, pentacles clearly star-inscribed coins, wands wooden staves, swords straight blades. Do not add extra suit objects in the border. Preserve distinct RWS human actions and composition; not a generic portrait. Print only the exact title \"THREE OF CUPS\" in the bottom cream panel. No other letters or numerals. This card is Three of Cups.",
-      "status": "pending"
+      "prompt_record": "recorded_invocation",
+      "artifact": "assets/cards/C03.webp",
+      "sha256": "643fbc7010d3d0663523a4e409413cc3578a2447c4c8dd29376dbc4311384493",
+      "illustration_note": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요."
     },
     {
       "id": "C04",
-      "name": "Four of Cups",
+      "nameKo": "컵 4",
+      "nameEn": "Four of Cups",
       "prompt": "Use case: illustration-story. Create ONE portrait 2:3 card for a cohesive 78-card educational Rider-Waite-Smith tarot deck. The input image is STYLE REFERENCE ONLY: match its antique colored engraving, delicate ink contours, warm textured paper, restrained rich natural pigments, ornamental gold botanical frame, and cream bottom title nameplate. Do not copy the Fool scene, dog, cliff or traveler unless this card requires it. New scene below. Make the narrative legible on a phone. ALL HUMAN FIGURES MUST WEAR FULLY OPAQUE CLOTHING COVERING THEIR TORSOS AND LEGS, including any children. No nudity, no transparent fabric, no sexualized pose, no gore. Single finished card filling entire canvas, no mockup, no surrounding shadow, no watermark. Card C04: Four of Cups. Required RWS scene and symbols: 나무 아래 팔짱 낀 인물, 앞의 세 잔, 구름에서 내미는 또 다른 잔. 관심과 수용이 멈춘 순간이다.. If a numbered minor card, there must be EXACTLY its number of suit objects: cups are chalices, pentacles clearly star-inscribed coins, wands wooden staves, swords straight blades. Do not add extra suit objects in the border. Preserve distinct RWS human actions and composition; not a generic portrait. Print only the exact title \"FOUR OF CUPS\" in the bottom cream panel. No other letters or numerals. This card is Four of Cups.",
-      "status": "pending"
+      "prompt_record": "recorded_invocation",
+      "artifact": "assets/cards/C04.webp",
+      "sha256": "20d0dddb987dc8600a3db4b2df96fc8e66235e5c4feba153654a7e9598682e40",
+      "illustration_note": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요."
     },
     {
       "id": "C05",
-      "name": "Five of Cups",
+      "nameKo": "컵 5",
+      "nameEn": "Five of Cups",
       "prompt": "Use case: illustration-story. Create ONE portrait 2:3 card for a cohesive 78-card educational Rider-Waite-Smith tarot deck. The input image is STYLE REFERENCE ONLY: match its antique colored engraving, delicate ink contours, warm textured paper, restrained rich natural pigments, ornamental gold botanical frame, and cream bottom title nameplate. Do not copy the Fool scene, dog, cliff or traveler unless this card requires it. New scene below. Make the narrative legible on a phone. ALL HUMAN FIGURES MUST WEAR FULLY OPAQUE CLOTHING COVERING THEIR TORSOS AND LEGS, including any children. No nudity, no transparent fabric, no sexualized pose, no gore. Single finished card filling entire canvas, no mockup, no surrounding shadow, no watermark. Card C05: Five of Cups. Required RWS scene and symbols: 망토 입은 인물이 엎어진 세 잔을 보고, 뒤에는 선 두 잔과 다리·건물이 있다. 상실과 남은 자원이 함께 있다.. If a numbered minor card, there must be EXACTLY its number of suit objects: cups are chalices, pentacles clearly star-inscribed coins, wands wooden staves, swords straight blades. Do not add extra suit objects in the border. Preserve distinct RWS human actions and composition; not a generic portrait. Print only the exact title \"FIVE OF CUPS\" in the bottom cream panel. No other letters or numerals. This card is Five of Cups.",
-      "status": "pending"
+      "prompt_record": "recorded_invocation",
+      "artifact": "assets/cards/C05.webp",
+      "sha256": "1fb242bd9eb5802a2fc151593c60eebd014aa495e17d982dd3f8ea22f5f2e1cf",
+      "illustration_note": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요."
     },
     {
       "id": "C06",
-      "name": "Six of Cups",
-      "prompt": "Use case: illustration-story. Create ONE portrait 2:3 card for a cohesive 78-card educational Rider-Waite-Smith tarot deck. The input image is STYLE REFERENCE ONLY: match its antique colored engraving, delicate ink contours, warm textured paper, restrained rich natural pigments, ornamental gold botanical frame, and cream bottom title nameplate. Do not copy the Fool scene, dog, cliff or traveler unless this card requires it. New scene below. Make the narrative legible on a phone. ALL HUMAN FIGURES MUST WEAR FULLY OPAQUE CLOTHING COVERING THEIR TORSOS AND LEGS, including any children. No nudity, no transparent fabric, no sexualized pose, no gore. Single finished card filling entire canvas, no mockup, no surrounding shadow, no watermark. Card C06: Six of Cups. Required RWS scene and symbols: 오래된 마을에서 꽃이 든 잔을 건네는 어린 인물들. 기억·친절·익숙한 관계를 읽는다.. If a numbered minor card, there must be EXACTLY its number of suit objects: cups are chalices, pentacles clearly star-inscribed coins, wands wooden staves, swords straight blades. Do not add extra suit objects in the border. Preserve distinct RWS human actions and composition; not a generic portrait. Print only the exact title \"SIX OF CUPS\" in the bottom cream panel. No other letters or numerals. This card is Six of Cups.",
-      "status": "pending"
+      "nameKo": "컵 6",
+      "nameEn": "Six of Cups",
+      "prompt": "Edit this SIX OF CUPS card. There are currently SEVEN chalices: two on the rear wall, one held between the figures, four along the foreground. REMOVE ONLY THE RIGHTMOST FOREGROUND CHALICE and its flowers, filling that spot with matching grass and small wildflowers. Final count must be TWO on the rear wall + ONE held + THREE in the foreground = EXACTLY SIX CHALICES TOTAL. Keep both clothed figures, poses, architecture, antique engraving, golden botanical frame and SIX OF CUPS title unchanged. No additional chalices or new text.",
+      "prompt_record": "recorded_invocation",
+      "artifact": "assets/cards/C06.webp",
+      "sha256": "0f8869f3e8de2adc864a3d0e95c84cda3aa664aab5f80fe837ed2b1d754c3888",
+      "illustration_note": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요."
     },
     {
       "id": "C07",
-      "name": "Seven of Cups",
+      "nameKo": "컵 7",
+      "nameEn": "Seven of Cups",
       "prompt": "Use case: illustration-story. Create ONE portrait 2:3 card for a cohesive 78-card educational Rider-Waite-Smith tarot deck. The input image is STYLE REFERENCE ONLY: match its antique colored engraving, delicate ink contours, warm textured paper, restrained rich natural pigments, ornamental gold botanical frame, and cream bottom title nameplate. Do not copy the Fool scene, dog, cliff or traveler unless this card requires it. New scene below. Make the narrative legible on a phone. ALL HUMAN FIGURES MUST WEAR FULLY OPAQUE CLOTHING COVERING THEIR TORSOS AND LEGS, including any children. No nudity, no transparent fabric, no sexualized pose, no gore. Single finished card filling entire canvas, no mockup, no surrounding shadow, no watermark. Card C07: Seven of Cups. Required RWS scene and symbols: 구름 속 일곱 잔에 보석·성·뱀·형상 등이 나타나고 아래 인물이 바라본다. 매력적인 상상과 불확실한 선택지다.. If a numbered minor card, there must be EXACTLY its number of suit objects: cups are chalices, pentacles clearly star-inscribed coins, wands wooden staves, swords straight blades. Do not add extra suit objects in the border. Preserve distinct RWS human actions and composition; not a generic portrait. Print only the exact title \"SEVEN OF CUPS\" in the bottom cream panel. No other letters or numerals. This card is Seven of Cups.",
-      "status": "pending"
+      "prompt_record": "recorded_invocation",
+      "artifact": "assets/cards/C07.webp",
+      "sha256": "7e342ac344585cefdad67a2f8bd48056fd3baab084745bb5e698a72e72555280",
+      "illustration_note": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요."
     },
     {
       "id": "C08",
-      "name": "Eight of Cups",
+      "nameKo": "컵 8",
+      "nameEn": "Eight of Cups",
       "prompt": "Use case: illustration-story. Create ONE portrait 2:3 card for a cohesive 78-card educational Rider-Waite-Smith tarot deck. The input image is STYLE REFERENCE ONLY: match its antique colored engraving, delicate ink contours, warm textured paper, restrained rich natural pigments, ornamental gold botanical frame, and cream bottom title nameplate. Do not copy the Fool scene, dog, cliff or traveler unless this card requires it. New scene below. Make the narrative legible on a phone. ALL HUMAN FIGURES MUST WEAR FULLY OPAQUE CLOTHING COVERING THEIR TORSOS AND LEGS, including any children. No nudity, no transparent fabric, no sexualized pose, no gore. Single finished card filling entire canvas, no mockup, no surrounding shadow, no watermark. Card C08: Eight of Cups. Required RWS scene and symbols: 여덟 잔을 뒤에 두고 지팡이 든 인물이 산 쪽으로 떠난다. 이미 가진 것과 더 찾는 가치의 긴장이다.. If a numbered minor card, there must be EXACTLY its number of suit objects: cups are chalices, pentacles clearly star-inscribed coins, wands wooden staves, swords straight blades. Do not add extra suit objects in the border. Preserve distinct RWS human actions and composition; not a generic portrait. Print only the exact title \"EIGHT OF CUPS\" in the bottom cream panel. No other letters or numerals. This card is Eight of Cups.",
-      "status": "pending"
+      "prompt_record": "recorded_invocation",
+      "artifact": "assets/cards/C08.webp",
+      "sha256": "55d7af27a573451cb1c2de012ff5f1653fb07ea04d34caf7c5851cc7738a7476",
+      "illustration_note": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요."
     },
     {
       "id": "C09",
-      "name": "Nine of Cups",
+      "nameKo": "컵 9",
+      "nameEn": "Nine of Cups",
       "prompt": "Use case: illustration-story. Create ONE portrait 2:3 card for a cohesive 78-card educational Rider-Waite-Smith tarot deck. The input image is STYLE REFERENCE ONLY: match its antique colored engraving, delicate ink contours, warm textured paper, restrained rich natural pigments, ornamental gold botanical frame, and cream bottom title nameplate. Do not copy the Fool scene, dog, cliff or traveler unless this card requires it. New scene below. Make the narrative legible on a phone. ALL HUMAN FIGURES MUST WEAR FULLY OPAQUE CLOTHING COVERING THEIR TORSOS AND LEGS, including any children. No nudity, no transparent fabric, no sexualized pose, no gore. Single finished card filling entire canvas, no mockup, no surrounding shadow, no watermark. Card C09: Nine of Cups. Required RWS scene and symbols: 앉아 있는 인물 뒤에 아홉 잔이 전시되어 있다. 개인적 만족과 이를 보여주는 태도를 읽는다.. If a numbered minor card, there must be EXACTLY its number of suit objects: cups are chalices, pentacles clearly star-inscribed coins, wands wooden staves, swords straight blades. Do not add extra suit objects in the border. Preserve distinct RWS human actions and composition; not a generic portrait. Print only the exact title \"NINE OF CUPS\" in the bottom cream panel. No other letters or numerals. This card is Nine of Cups.",
-      "status": "pending"
+      "prompt_record": "recorded_invocation",
+      "artifact": "assets/cards/C09.webp",
+      "sha256": "79c56d5b03bd1cc82dd639baba91c738b6698477291201950687619829611a8f",
+      "illustration_note": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요."
     },
     {
       "id": "C10",
-      "name": "Ten of Cups",
-      "prompt": "Use case: illustration-story. Create ONE portrait 2:3 card for a cohesive 78-card educational Rider-Waite-Smith tarot deck. The input image is STYLE REFERENCE ONLY: match its antique colored engraving, delicate ink contours, warm textured paper, restrained rich natural pigments, ornamental gold botanical frame, and cream bottom title nameplate. Do not copy the Fool scene, dog, cliff or traveler unless this card requires it. New scene below. Make the narrative legible on a phone. ALL HUMAN FIGURES MUST WEAR FULLY OPAQUE CLOTHING COVERING THEIR TORSOS AND LEGS, including any children. No nudity, no transparent fabric, no sexualized pose, no gore. Single finished card filling entire canvas, no mockup, no surrounding shadow, no watermark. Card C10: Ten of Cups. Required RWS scene and symbols: 무지개에 열 잔, 팔을 든 두 어른과 노는 아이들, 집과 풍경. 관계 안의 정서적 안정과 공동의 기쁨이다.. If a numbered minor card, there must be EXACTLY its number of suit objects: cups are chalices, pentacles clearly star-inscribed coins, wands wooden staves, swords straight blades. Do not add extra suit objects in the border. Preserve distinct RWS human actions and composition; not a generic portrait. Print only the exact title \"TEN OF CUPS\" in the bottom cream panel. No other letters or numerals. This card is Ten of Cups.",
-      "status": "pending"
+      "nameKo": "컵 10",
+      "nameEn": "Ten of Cups",
+      "prompt": "Edit this TEN OF CUPS card. The rainbow currently carries ELEVEN golden chalices. Correct ONLY this row to EXACTLY TEN separate golden chalices, evenly distributed across the rainbow, ten total. Keep the rainbow arc, all four fully clothed people, house, river, landscape, antique engraving style, gold botanical frame and TEN OF CUPS title unchanged. Do not add any other cups, numbers or text.",
+      "prompt_record": "recorded_invocation",
+      "artifact": "assets/cards/C10.webp",
+      "sha256": "ec5c4a7014293f047d631a6b7b9c13f63d1bd15f4f48d2775730a697a0b89b33",
+      "illustration_note": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요."
     },
     {
       "id": "C11",
-      "name": "Page of Cups",
+      "nameKo": "컵 시종",
+      "nameEn": "Page of Cups",
       "prompt": "Use case: illustration-story. Create ONE portrait 2:3 card for a cohesive 78-card educational Rider-Waite-Smith tarot deck. The input image is STYLE REFERENCE ONLY: match its antique colored engraving, delicate ink contours, warm textured paper, restrained rich natural pigments, ornamental gold botanical frame, and cream bottom title nameplate. Do not copy the Fool scene, dog, cliff or traveler unless this card requires it. New scene below. Make the narrative legible on a phone. ALL HUMAN FIGURES MUST WEAR FULLY OPAQUE CLOTHING COVERING THEIR TORSOS AND LEGS, including any children. No nudity, no transparent fabric, no sexualized pose, no gore. Single finished card filling entire canvas, no mockup, no surrounding shadow, no watermark. Card C11: Page of Cups. Required RWS scene and symbols: 젊은 인물이 잔에서 나온 물고기를 바라보고 뒤에는 바다가 있다. 예상 밖의 감정·상상과 호기심이다.. If a numbered minor card, there must be EXACTLY its number of suit objects: cups are chalices, pentacles clearly star-inscribed coins, wands wooden staves, swords straight blades. Do not add extra suit objects in the border. Preserve distinct RWS human actions and composition; not a generic portrait. Print only the exact title \"PAGE OF CUPS\" in the bottom cream panel. No other letters or numerals. This card is Page of Cups.",
-      "status": "pending"
+      "prompt_record": "recorded_invocation",
+      "artifact": "assets/cards/C11.webp",
+      "sha256": "c9bc1e262bf7526312fef8c9d0543d783a08b8a28e16d2b021f056fdfb994758",
+      "illustration_note": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요."
     },
     {
       "id": "C12",
-      "name": "Knight of Cups",
+      "nameKo": "컵 기사",
+      "nameEn": "Knight of Cups",
       "prompt": "Use case: illustration-story. Create ONE portrait 2:3 card for a cohesive 78-card educational Rider-Waite-Smith tarot deck. The input image is STYLE REFERENCE ONLY: match its antique colored engraving, delicate ink contours, warm textured paper, restrained rich natural pigments, ornamental gold botanical frame, and cream bottom title nameplate. Do not copy the Fool scene, dog, cliff or traveler unless this card requires it. New scene below. Make the narrative legible on a phone. ALL HUMAN FIGURES MUST WEAR FULLY OPAQUE CLOTHING COVERING THEIR TORSOS AND LEGS, including any children. No nudity, no transparent fabric, no sexualized pose, no gore. Single finished card filling entire canvas, no mockup, no surrounding shadow, no watermark. Card C12: Knight of Cups. Required RWS scene and symbols: 천천히 가는 말 위의 기수가 잔을 들고, 물과 산이 뒤에 보인다. 이상을 품고 제안하러 가는 모습이다.. If a numbered minor card, there must be EXACTLY its number of suit objects: cups are chalices, pentacles clearly star-inscribed coins, wands wooden staves, swords straight blades. Do not add extra suit objects in the border. Preserve distinct RWS human actions and composition; not a generic portrait. Print only the exact title \"KNIGHT OF CUPS\" in the bottom cream panel. No other letters or numerals. This card is Knight of Cups.",
-      "status": "pending"
+      "prompt_record": "recorded_invocation",
+      "artifact": "assets/cards/C12.webp",
+      "sha256": "f05141c7d7a6459c24d3ca16ff936a08931a052845ea26adcadace7dd352d60d",
+      "illustration_note": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요."
     },
     {
       "id": "C13",
-      "name": "Queen of Cups",
+      "nameKo": "컵 여왕",
+      "nameEn": "Queen of Cups",
       "prompt": "Use case: illustration-story. Create ONE portrait 2:3 card for a cohesive 78-card educational Rider-Waite-Smith tarot deck. The input image is STYLE REFERENCE ONLY: match its antique colored engraving, delicate ink contours, warm textured paper, restrained rich natural pigments, ornamental gold botanical frame, and cream bottom title nameplate. Do not copy the Fool scene, dog, cliff or traveler unless this card requires it. New scene below. Make the narrative legible on a phone. ALL HUMAN FIGURES MUST WEAR FULLY OPAQUE CLOTHING COVERING THEIR TORSOS AND LEGS, including any children. No nudity, no transparent fabric, no sexualized pose, no gore. Single finished card filling entire canvas, no mockup, no surrounding shadow, no watermark. Card C13: Queen of Cups. Required RWS scene and symbols: 물가의 왕좌에 앉아 정교하고 뚜껑 있는 잔을 바라보는 인물. 깊은 정서적 주의와 수용을 읽는다.. If a numbered minor card, there must be EXACTLY its number of suit objects: cups are chalices, pentacles clearly star-inscribed coins, wands wooden staves, swords straight blades. Do not add extra suit objects in the border. Preserve distinct RWS human actions and composition; not a generic portrait. Print only the exact title \"QUEEN OF CUPS\" in the bottom cream panel. No other letters or numerals. This card is Queen of Cups.",
-      "status": "pending"
+      "prompt_record": "recorded_invocation",
+      "artifact": "assets/cards/C13.webp",
+      "sha256": "380669081fe1e5160dacc17ca40c6058a2fb1da9abb9b61f43da20b0b6e77a52",
+      "illustration_note": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요."
     },
     {
       "id": "C14",
-      "name": "King of Cups",
+      "nameKo": "컵 왕",
+      "nameEn": "King of Cups",
       "prompt": "Use case: illustration-story. Create ONE portrait 2:3 card for a cohesive 78-card educational Rider-Waite-Smith tarot deck. The input image is STYLE REFERENCE ONLY: match its antique colored engraving, delicate ink contours, warm textured paper, restrained rich natural pigments, ornamental gold botanical frame, and cream bottom title nameplate. Do not copy the Fool scene, dog, cliff or traveler unless this card requires it. New scene below. Make the narrative legible on a phone. ALL HUMAN FIGURES MUST WEAR FULLY OPAQUE CLOTHING COVERING THEIR TORSOS AND LEGS, including any children. No nudity, no transparent fabric, no sexualized pose, no gore. Single finished card filling entire canvas, no mockup, no surrounding shadow, no watermark. Card C14: King of Cups. Required RWS scene and symbols: 흔들리는 바다 가운데 왕좌, 잔과 홀, 뒤의 배와 물고기. 움직이는 감정 속에서 안정적으로 대응하는 역할이다.. If a numbered minor card, there must be EXACTLY its number of suit objects: cups are chalices, pentacles clearly star-inscribed coins, wands wooden staves, swords straight blades. Do not add extra suit objects in the border. Preserve distinct RWS human actions and composition; not a generic portrait. Print only the exact title \"KING OF CUPS\" in the bottom cream panel. No other letters or numerals. This card is King of Cups.",
-      "status": "pending"
+      "prompt_record": "recorded_invocation",
+      "artifact": "assets/cards/C14.webp",
+      "sha256": "bc922667975e99880d9453f9a2bb429e6010aba081b396d74023ec81675d581a",
+      "illustration_note": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요."
     },
     {
       "id": "S01",
-      "name": "Ace of Swords",
+      "nameKo": "소드 에이스",
+      "nameEn": "Ace of Swords",
       "prompt": "Use case: illustration-story. Create ONE portrait 2:3 card for a cohesive 78-card educational Rider-Waite-Smith tarot deck. The input image is STYLE REFERENCE ONLY: match its antique colored engraving, delicate ink contours, warm textured paper, restrained rich natural pigments, ornamental gold botanical frame, and cream bottom title nameplate. Do not copy the Fool scene, dog, cliff or traveler unless this card requires it. New scene below. Make the narrative legible on a phone. ALL HUMAN FIGURES MUST WEAR FULLY OPAQUE CLOTHING COVERING THEIR TORSOS AND LEGS, including any children. No nudity, no transparent fabric, no sexualized pose, no gore. Single finished card filling entire canvas, no mockup, no surrounding shadow, no watermark. Card S01: Ace of Swords. Required RWS scene and symbols: 구름의 손이 세운 칼, 칼끝의 왕관과 가지, 산. 분별과 돌파의 힘이 강조된다.. If a numbered minor card, there must be EXACTLY its number of suit objects: cups are chalices, pentacles clearly star-inscribed coins, wands wooden staves, swords straight blades. Do not add extra suit objects in the border. Preserve distinct RWS human actions and composition; not a generic portrait. Print only the exact title \"ACE OF SWORDS\" in the bottom cream panel. No other letters or numerals. This card is Ace of Swords.",
-      "status": "pending"
+      "prompt_record": "recorded_invocation",
+      "artifact": "assets/cards/S01.webp",
+      "sha256": "0c2097b51a11b747318812d9588914b8aedd835decbe5e2a7494ffe1e97692c1",
+      "illustration_note": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요."
     },
     {
       "id": "S02",
-      "name": "Two of Swords",
+      "nameKo": "소드 2",
+      "nameEn": "Two of Swords",
       "prompt": "Use case: illustration-story. Create ONE portrait 2:3 card for a cohesive 78-card educational Rider-Waite-Smith tarot deck. The input image is STYLE REFERENCE ONLY: match its antique colored engraving, delicate ink contours, warm textured paper, restrained rich natural pigments, ornamental gold botanical frame, and cream bottom title nameplate. Do not copy the Fool scene, dog, cliff or traveler unless this card requires it. New scene below. Make the narrative legible on a phone. ALL HUMAN FIGURES MUST WEAR FULLY OPAQUE CLOTHING COVERING THEIR TORSOS AND LEGS, including any children. No nudity, no transparent fabric, no sexualized pose, no gore. Single finished card filling entire canvas, no mockup, no surrounding shadow, no watermark. Card S02: Two of Swords. Required RWS scene and symbols: 눈을 가린 인물이 두 칼을 교차해 들고, 뒤에 바다와 초승달이 있다. 방어적 균형과 정보의 제한이다.. If a numbered minor card, there must be EXACTLY its number of suit objects: cups are chalices, pentacles clearly star-inscribed coins, wands wooden staves, swords straight blades. Do not add extra suit objects in the border. Preserve distinct RWS human actions and composition; not a generic portrait. Print only the exact title \"TWO OF SWORDS\" in the bottom cream panel. No other letters or numerals. This card is Two of Swords.",
-      "status": "pending"
+      "prompt_record": "recorded_invocation",
+      "artifact": "assets/cards/S02.webp",
+      "sha256": "a4983fe5a26788eb739eb789a20fe5d2cf17d495975b06f011f26013b43f8d8a",
+      "illustration_note": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요."
     },
     {
       "id": "S03",
-      "name": "Three of Swords",
+      "nameKo": "소드 3",
+      "nameEn": "Three of Swords",
       "prompt": "Use case: illustration-story. Create ONE portrait 2:3 card for a cohesive 78-card educational Rider-Waite-Smith tarot deck. The input image is STYLE REFERENCE ONLY: match its antique colored engraving, delicate ink contours, warm textured paper, restrained rich natural pigments, ornamental gold botanical frame, and cream bottom title nameplate. Do not copy the Fool scene, dog, cliff or traveler unless this card requires it. New scene below. Make the narrative legible on a phone. ALL HUMAN FIGURES MUST WEAR FULLY OPAQUE CLOTHING COVERING THEIR TORSOS AND LEGS, including any children. No nudity, no transparent fabric, no sexualized pose, no gore. Single finished card filling entire canvas, no mockup, no surrounding shadow, no watermark. Card S03: Three of Swords. Required RWS scene and symbols: 세 칼이 심장을 관통하고 비구름이 배경을 이룬다. 아픔과 분리의 이미지를 직접 보여준다.. If a numbered minor card, there must be EXACTLY its number of suit objects: cups are chalices, pentacles clearly star-inscribed coins, wands wooden staves, swords straight blades. Do not add extra suit objects in the border. Preserve distinct RWS human actions and composition; not a generic portrait. Print only the exact title \"THREE OF SWORDS\" in the bottom cream panel. No other letters or numerals. This card is Three of Swords.",
-      "status": "pending"
+      "prompt_record": "recorded_invocation",
+      "artifact": "assets/cards/S03.webp",
+      "sha256": "a37bdcb3791a639fd2b791c3ec501f62610060ac16cd1f2cfa636ae3f223434c",
+      "illustration_note": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요."
     },
     {
       "id": "S04",
-      "name": "Four of Swords",
+      "nameKo": "소드 4",
+      "nameEn": "Four of Swords",
       "prompt": "Use case: illustration-story. Create ONE portrait 2:3 card for a cohesive 78-card educational Rider-Waite-Smith tarot deck. The input image is STYLE REFERENCE ONLY: match its antique colored engraving, delicate ink contours, warm textured paper, restrained rich natural pigments, ornamental gold botanical frame, and cream bottom title nameplate. Do not copy the Fool scene, dog, cliff or traveler unless this card requires it. New scene below. Make the narrative legible on a phone. ALL HUMAN FIGURES MUST WEAR FULLY OPAQUE CLOTHING COVERING THEIR TORSOS AND LEGS, including any children. No nudity, no transparent fabric, no sexualized pose, no gore. Single finished card filling entire canvas, no mockup, no surrounding shadow, no watermark. Card S04: Four of Swords. Required RWS scene and symbols: 누운 기사의 조각상, 벽의 세 칼과 아래 한 칼, 스테인드글라스. 활동 중지와 보호된 휴식의 장면이다.. If a numbered minor card, there must be EXACTLY its number of suit objects: cups are chalices, pentacles clearly star-inscribed coins, wands wooden staves, swords straight blades. Do not add extra suit objects in the border. Preserve distinct RWS human actions and composition; not a generic portrait. Print only the exact title \"FOUR OF SWORDS\" in the bottom cream panel. No other letters or numerals. This card is Four of Swords.",
-      "status": "pending"
+      "prompt_record": "recorded_invocation",
+      "artifact": "assets/cards/S04.webp",
+      "sha256": "937b1bd514bf2d58971ff0c17f84f82958ebd4a2b93436d4d620188d3b18538f",
+      "illustration_note": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요."
     },
     {
       "id": "S05",
-      "name": "Five of Swords",
+      "nameKo": "소드 5",
+      "nameEn": "Five of Swords",
       "prompt": "Use case: illustration-story. Create ONE portrait 2:3 card for a cohesive 78-card educational Rider-Waite-Smith tarot deck. The input image is STYLE REFERENCE ONLY: match its antique colored engraving, delicate ink contours, warm textured paper, restrained rich natural pigments, ornamental gold botanical frame, and cream bottom title nameplate. Do not copy the Fool scene, dog, cliff or traveler unless this card requires it. New scene below. Make the narrative legible on a phone. ALL HUMAN FIGURES MUST WEAR FULLY OPAQUE CLOTHING COVERING THEIR TORSOS AND LEGS, including any children. No nudity, no transparent fabric, no sexualized pose, no gore. Single finished card filling entire canvas, no mockup, no surrounding shadow, no watermark. Card S05: Five of Swords. Required RWS scene and symbols: 칼을 모아 든 인물과 뒤돌아서는 사람들, 거친 하늘. 승패 이후 남은 관계의 비용을 본다.. If a numbered minor card, there must be EXACTLY its number of suit objects: cups are chalices, pentacles clearly star-inscribed coins, wands wooden staves, swords straight blades. Do not add extra suit objects in the border. Preserve distinct RWS human actions and composition; not a generic portrait. Print only the exact title \"FIVE OF SWORDS\" in the bottom cream panel. No other letters or numerals. This card is Five of Swords.",
-      "status": "pending"
+      "prompt_record": "recorded_invocation",
+      "artifact": "assets/cards/S05.webp",
+      "sha256": "02a1becb9b45d8f473bdee96e940a1d67b30219a6a15fcbdd0bb4599f80f7637",
+      "illustration_note": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요."
     },
     {
       "id": "S06",
-      "name": "Six of Swords",
-      "prompt": "Use case: illustration-story. Create ONE portrait 2:3 card for a cohesive 78-card educational Rider-Waite-Smith tarot deck. The input image is STYLE REFERENCE ONLY: match its antique colored engraving, delicate ink contours, warm textured paper, restrained rich natural pigments, ornamental gold botanical frame, and cream bottom title nameplate. Do not copy the Fool scene, dog, cliff or traveler unless this card requires it. New scene below. Make the narrative legible on a phone. ALL HUMAN FIGURES MUST WEAR FULLY OPAQUE CLOTHING COVERING THEIR TORSOS AND LEGS, including any children. No nudity, no transparent fabric, no sexualized pose, no gore. Single finished card filling entire canvas, no mockup, no surrounding shadow, no watermark. Card S06: Six of Swords. Required RWS scene and symbols: 뱃사공, 몸을 가린 승객과 어린 인물, 배에 꽂힌 여섯 칼. 짐을 가진 채 다른 곳으로 이동한다.. If a numbered minor card, there must be EXACTLY its number of suit objects: cups are chalices, pentacles clearly star-inscribed coins, wands wooden staves, swords straight blades. Do not add extra suit objects in the border. Preserve distinct RWS human actions and composition; not a generic portrait. Print only the exact title \"SIX OF SWORDS\" in the bottom cream panel. No other letters or numerals. This card is Six of Swords.",
-      "status": "pending"
+      "nameKo": "소드 6",
+      "nameEn": "Six of Swords",
+      "prompt": "Use case: precise-object-edit.\nEdit target: the attached SIX OF SWORDS tarot card. It currently contains SEVEN swords standing vertically at the bow of the boat. Remove ONLY the single RIGHTMOST sword, the one nearest the boat's curved prow on the right edge of the scene. Its round pommel is approximately 89% across the image and 32% down. Remove that entire sword: pommel, grip, crossguard, and blade. Restore the small background water and boat surfaces formerly behind it using the existing illustration texture. Leave the other SIX swords completely intact in their current positions, so the boat contains exactly SIX separate swords, with exactly SIX visible pommels, SIX grips, SIX crossguards, and SIX blades. The long wooden oar is not a sword and must remain unchanged.\nPreserve all other image content as closely as possible: the boat, three people, poses, hands, clothing, luggage, oar, water, landscape, sky, original ornate frame, floral decoration, paper texture, color palette, engraved illustration style, and exact title text SIX OF SWORDS. Do not add, move, reshape, duplicate, or replace any other object. Do not crop or alter the card dimensions or composition. This is a tightly constrained correction of one extra sword, not a new illustration. Return the complete corrected portrait card.\n",
+      "prompt_record": "recorded_invocation",
+      "artifact": "assets/cards/S06.webp",
+      "sha256": "32363851c1c2088fae64182fe3c378ddd323fbcac14c960ca0f18ecb58d73fcc",
+      "illustration_note": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요."
     },
     {
       "id": "S07",
-      "name": "Seven of Swords",
+      "nameKo": "소드 7",
+      "nameEn": "Seven of Swords",
       "prompt": "Use case: illustration-story. Create ONE portrait 2:3 card for a cohesive 78-card educational Rider-Waite-Smith tarot deck. The input image is STYLE REFERENCE ONLY: match its antique colored engraving, delicate ink contours, warm textured paper, restrained rich natural pigments, ornamental gold botanical frame, and cream bottom title nameplate. Do not copy the Fool scene, dog, cliff or traveler unless this card requires it. New scene below. Make the narrative legible on a phone. ALL HUMAN FIGURES MUST WEAR FULLY OPAQUE CLOTHING COVERING THEIR TORSOS AND LEGS, including any children. No nudity, no transparent fabric, no sexualized pose, no gore. Single finished card filling entire canvas, no mockup, no surrounding shadow, no watermark. Card S07: Seven of Swords. Required RWS scene and symbols: 인물이 다섯 칼을 들고 뒤를 돌아보며 두 칼은 남아 있고 배경에 진영이 있다. 은밀한 전략과 미완의 실행을 읽는다.. If a numbered minor card, there must be EXACTLY its number of suit objects: cups are chalices, pentacles clearly star-inscribed coins, wands wooden staves, swords straight blades. Do not add extra suit objects in the border. Preserve distinct RWS human actions and composition; not a generic portrait. Print only the exact title \"SEVEN OF SWORDS\" in the bottom cream panel. No other letters or numerals. This card is Seven of Swords.",
-      "status": "pending"
+      "prompt_record": "recorded_invocation",
+      "artifact": "assets/cards/S07.webp",
+      "sha256": "46abae7e549c4497b355101816295fcfb6562f512cc66eb29ec482fbfeb4c47c",
+      "illustration_note": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요."
     },
     {
       "id": "S08",
-      "name": "Eight of Swords",
+      "nameKo": "소드 8",
+      "nameEn": "Eight of Swords",
       "prompt": "Use case: illustration-story. Create ONE portrait 2:3 card for a cohesive 78-card educational Rider-Waite-Smith tarot deck. The input image is STYLE REFERENCE ONLY: match its antique colored engraving, delicate ink contours, warm textured paper, restrained rich natural pigments, ornamental gold botanical frame, and cream bottom title nameplate. Do not copy the Fool scene, dog, cliff or traveler unless this card requires it. New scene below. Make the narrative legible on a phone. ALL HUMAN FIGURES MUST WEAR FULLY OPAQUE CLOTHING COVERING THEIR TORSOS AND LEGS, including any children. No nudity, no transparent fabric, no sexualized pose, no gore. Single finished card filling entire canvas, no mockup, no surrounding shadow, no watermark. Card S08: Eight of Swords. Required RWS scene and symbols: 눈가리개와 묶인 팔, 주변의 칼, 젖은 땅과 먼 성. 제약과 제한된 시야가 보인다.. If a numbered minor card, there must be EXACTLY its number of suit objects: cups are chalices, pentacles clearly star-inscribed coins, wands wooden staves, swords straight blades. Do not add extra suit objects in the border. Preserve distinct RWS human actions and composition; not a generic portrait. Print only the exact title \"EIGHT OF SWORDS\" in the bottom cream panel. No other letters or numerals. This card is Eight of Swords.",
-      "status": "pending"
+      "prompt_record": "recorded_invocation",
+      "artifact": "assets/cards/S08.webp",
+      "sha256": "ea1c9007e334ab07df0db07417cb9167ccf26dbd6f0d80721eb38b59a2c4a6cc",
+      "illustration_note": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요."
     },
     {
       "id": "S09",
-      "name": "Nine of Swords",
+      "nameKo": "소드 9",
+      "nameEn": "Nine of Swords",
       "prompt": "Use case: illustration-story. Create ONE portrait 2:3 card for a cohesive 78-card educational Rider-Waite-Smith tarot deck. The input image is STYLE REFERENCE ONLY: match its antique colored engraving, delicate ink contours, warm textured paper, restrained rich natural pigments, ornamental gold botanical frame, and cream bottom title nameplate. Do not copy the Fool scene, dog, cliff or traveler unless this card requires it. New scene below. Make the narrative legible on a phone. ALL HUMAN FIGURES MUST WEAR FULLY OPAQUE CLOTHING COVERING THEIR TORSOS AND LEGS, including any children. No nudity, no transparent fabric, no sexualized pose, no gore. Single finished card filling entire canvas, no mockup, no surrounding shadow, no watermark. Card S09: Nine of Swords. Required RWS scene and symbols: 침대 위에서 얼굴을 감싼 인물과 벽의 아홉 칼. 걱정과 고통의 경험을 묘사한다.. If a numbered minor card, there must be EXACTLY its number of suit objects: cups are chalices, pentacles clearly star-inscribed coins, wands wooden staves, swords straight blades. Do not add extra suit objects in the border. Preserve distinct RWS human actions and composition; not a generic portrait. Print only the exact title \"NINE OF SWORDS\" in the bottom cream panel. No other letters or numerals. This card is Nine of Swords.",
-      "status": "pending"
+      "prompt_record": "recorded_invocation",
+      "artifact": "assets/cards/S09.webp",
+      "sha256": "827c459c58b457bf08e74f36269858354f7da526d12918a0c67cd79617a0ef3d",
+      "illustration_note": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요."
     },
     {
       "id": "S10",
-      "name": "Ten of Swords",
-      "prompt": "Use case: illustration-story. Create ONE portrait 2:3 card for a cohesive 78-card educational Rider-Waite-Smith tarot deck. The input image is STYLE REFERENCE ONLY: match its antique colored engraving, delicate ink contours, warm textured paper, restrained rich natural pigments, ornamental gold botanical frame, and cream bottom title nameplate. Do not copy the Fool scene, dog, cliff or traveler unless this card requires it. New scene below. Make the narrative legible on a phone. ALL HUMAN FIGURES MUST WEAR FULLY OPAQUE CLOTHING COVERING THEIR TORSOS AND LEGS, including any children. No nudity, no transparent fabric, no sexualized pose, no gore. Single finished card filling entire canvas, no mockup, no surrounding shadow, no watermark. Card S10: Ten of Swords. Required RWS scene and symbols: 열 칼이 꽂힌 채 누운 인물, 어두운 하늘 너머 밝아오는 지평선. 한 패턴의 극한과 끝을 읽는다.. If a numbered minor card, there must be EXACTLY its number of suit objects: cups are chalices, pentacles clearly star-inscribed coins, wands wooden staves, swords straight blades. Do not add extra suit objects in the border. Preserve distinct RWS human actions and composition; not a generic portrait. Print only the exact title \"TEN OF SWORDS\" in the bottom cream panel. No other letters or numerals. This card is Ten of Swords.",
-      "status": "pending"
+      "nameKo": "소드 10",
+      "nameEn": "Ten of Swords",
+      "prompt": "Use case: precise-object-edit.\nEdit target: the attached TEN OF SWORDS tarot card. It currently contains TWELVE swords arranged in a fan behind the reclining figure. Remove ONLY TWO swords: the very LEFTMOST sword and the very RIGHTMOST sword of the fan. The leftmost round pommel is approximately 12% across and 43% down the image; the rightmost round pommel is approximately 67% across and 42% down. Remove each of these two complete swords including its pommel, grip, crossguard, and blade. Restore only the small sky, sea, and red cloth surfaces previously behind those two swords. Keep the other TEN swords intact at their exact existing positions, so there are exactly TEN distinct swords, exactly TEN visible pommels, TEN grips, TEN crossguards, and TEN blades. Do not remove or merge any of the remaining ten central swords.\nPreserve all other image content as closely as possible: the reclining adult figure, pose, face, hands, cream clothing, red draped cloth, ground, sea, mountains, sunrise, dark clouds, original ornate floral frame, paper texture, colors, engraved illustration style, and the exact title text TEN OF SWORDS. Keep this existing symbolic, non-graphic illustration without adding blood or wounds. Do not crop or alter the card dimensions or composition. This is a tightly constrained correction of two extra swords, not a new illustration. Return the complete corrected portrait card.\n",
+      "prompt_record": "recorded_invocation",
+      "artifact": "assets/cards/S10.webp",
+      "sha256": "d25c52bdbba227e12bc3122516e6e1869c32d07ea2b3bd00b32d120a896374f3",
+      "illustration_note": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요."
     },
     {
       "id": "S11",
-      "name": "Page of Swords",
+      "nameKo": "소드 시종",
+      "nameEn": "Page of Swords",
       "prompt": "Use case: illustration-story. Create ONE portrait 2:3 card for a cohesive 78-card educational Rider-Waite-Smith tarot deck. The input image is STYLE REFERENCE ONLY: match its antique colored engraving, delicate ink contours, warm textured paper, restrained rich natural pigments, ornamental gold botanical frame, and cream bottom title nameplate. Do not copy the Fool scene, dog, cliff or traveler unless this card requires it. New scene below. Make the narrative legible on a phone. ALL HUMAN FIGURES MUST WEAR FULLY OPAQUE CLOTHING COVERING THEIR TORSOS AND LEGS, including any children. No nudity, no transparent fabric, no sexualized pose, no gore. Single finished card filling entire canvas, no mockup, no surrounding shadow, no watermark. Card S11: Page of Swords. Required RWS scene and symbols: 바람 부는 언덕에서 칼을 들고 주변을 살피는 인물, 움직이는 구름과 나무. 민감한 관찰과 준비 자세다.. If a numbered minor card, there must be EXACTLY its number of suit objects: cups are chalices, pentacles clearly star-inscribed coins, wands wooden staves, swords straight blades. Do not add extra suit objects in the border. Preserve distinct RWS human actions and composition; not a generic portrait. Print only the exact title \"PAGE OF SWORDS\" in the bottom cream panel. No other letters or numerals. This card is Page of Swords.",
-      "status": "pending"
+      "prompt_record": "recorded_invocation",
+      "artifact": "assets/cards/S11.webp",
+      "sha256": "108f6948488227076aa43a1f85aa4943a8ca28d0cb2a312cf80faa2388e71f47",
+      "illustration_note": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요."
     },
     {
       "id": "S12",
-      "name": "Knight of Swords",
+      "nameKo": "소드 기사",
+      "nameEn": "Knight of Swords",
       "prompt": "Use case: illustration-story. Create ONE portrait 2:3 card for a cohesive 78-card educational Rider-Waite-Smith tarot deck. The input image is STYLE REFERENCE ONLY: match its antique colored engraving, delicate ink contours, warm textured paper, restrained rich natural pigments, ornamental gold botanical frame, and cream bottom title nameplate. Do not copy the Fool scene, dog, cliff or traveler unless this card requires it. New scene below. Make the narrative legible on a phone. ALL HUMAN FIGURES MUST WEAR FULLY OPAQUE CLOTHING COVERING THEIR TORSOS AND LEGS, including any children. No nudity, no transparent fabric, no sexualized pose, no gore. Single finished card filling entire canvas, no mockup, no surrounding shadow, no watermark. Card S12: Knight of Swords. Required RWS scene and symbols: 칼을 든 채 질주하는 기수와 거센 바람. 지적 확신과 빠른 행동이 두드러진다.. If a numbered minor card, there must be EXACTLY its number of suit objects: cups are chalices, pentacles clearly star-inscribed coins, wands wooden staves, swords straight blades. Do not add extra suit objects in the border. Preserve distinct RWS human actions and composition; not a generic portrait. Print only the exact title \"KNIGHT OF SWORDS\" in the bottom cream panel. No other letters or numerals. This card is Knight of Swords.",
-      "status": "pending"
+      "prompt_record": "recorded_invocation",
+      "artifact": "assets/cards/S12.webp",
+      "sha256": "3e5f4efd9ee33990537cc19aa7c45dc3a5692d0c7f7d6e27c3d3df9694696c25",
+      "illustration_note": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요."
     },
     {
       "id": "S13",
-      "name": "Queen of Swords",
+      "nameKo": "소드 여왕",
+      "nameEn": "Queen of Swords",
       "prompt": "Use case: illustration-story. Create ONE portrait 2:3 card for a cohesive 78-card educational Rider-Waite-Smith tarot deck. The input image is STYLE REFERENCE ONLY: match its antique colored engraving, delicate ink contours, warm textured paper, restrained rich natural pigments, ornamental gold botanical frame, and cream bottom title nameplate. Do not copy the Fool scene, dog, cliff or traveler unless this card requires it. New scene below. Make the narrative legible on a phone. ALL HUMAN FIGURES MUST WEAR FULLY OPAQUE CLOTHING COVERING THEIR TORSOS AND LEGS, including any children. No nudity, no transparent fabric, no sexualized pose, no gore. Single finished card filling entire canvas, no mockup, no surrounding shadow, no watermark. Card S13: Queen of Swords. Required RWS scene and symbols: 세운 칼과 뻗은 손, 구름·나비 장식의 왕좌. 명확한 경계와 열린 판단을 함께 읽는다.. If a numbered minor card, there must be EXACTLY its number of suit objects: cups are chalices, pentacles clearly star-inscribed coins, wands wooden staves, swords straight blades. Do not add extra suit objects in the border. Preserve distinct RWS human actions and composition; not a generic portrait. Print only the exact title \"QUEEN OF SWORDS\" in the bottom cream panel. No other letters or numerals. This card is Queen of Swords.",
-      "status": "pending"
+      "prompt_record": "recorded_invocation",
+      "artifact": "assets/cards/S13.webp",
+      "sha256": "fc524186c2cd6c851e480e43dd4667a1ace3676eca1309d8b939d3156e8920b7",
+      "illustration_note": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요."
     },
     {
       "id": "S14",
-      "name": "King of Swords",
+      "nameKo": "소드 왕",
+      "nameEn": "King of Swords",
       "prompt": "Use case: illustration-story. Create ONE portrait 2:3 card for a cohesive 78-card educational Rider-Waite-Smith tarot deck. The input image is STYLE REFERENCE ONLY: match its antique colored engraving, delicate ink contours, warm textured paper, restrained rich natural pigments, ornamental gold botanical frame, and cream bottom title nameplate. Do not copy the Fool scene, dog, cliff or traveler unless this card requires it. New scene below. Make the narrative legible on a phone. ALL HUMAN FIGURES MUST WEAR FULLY OPAQUE CLOTHING COVERING THEIR TORSOS AND LEGS, including any children. No nudity, no transparent fabric, no sexualized pose, no gore. Single finished card filling entire canvas, no mockup, no surrounding shadow, no watermark. Card S14: King of Swords. Required RWS scene and symbols: 정면을 향한 왕과 칼, 나비 무늬 왕좌, 하늘과 나무. 사고와 기준을 운영하는 권한이다.. If a numbered minor card, there must be EXACTLY its number of suit objects: cups are chalices, pentacles clearly star-inscribed coins, wands wooden staves, swords straight blades. Do not add extra suit objects in the border. Preserve distinct RWS human actions and composition; not a generic portrait. Print only the exact title \"KING OF SWORDS\" in the bottom cream panel. No other letters or numerals. This card is King of Swords.",
-      "status": "pending"
+      "prompt_record": "recorded_invocation",
+      "artifact": "assets/cards/S14.webp",
+      "sha256": "fc3cd1609580ee7daafe80998043f2544424f2428c2a4e412d23b1b0e9f8749e",
+      "illustration_note": "새 그림의 왕은 칼끝을 아래로 향합니다. 원전의 세워 든 칼과 자세가 다릅니다."
     },
     {
       "id": "P01",
-      "name": "Ace of Pentacles",
+      "nameKo": "펜타클 에이스",
+      "nameEn": "Ace of Pentacles",
       "prompt": "Use case: illustration-story. Create ONE portrait 2:3 card for a cohesive 78-card educational Rider-Waite-Smith tarot deck. The input image is STYLE REFERENCE ONLY: match its antique colored engraving, delicate ink contours, warm textured paper, restrained rich natural pigments, ornamental gold botanical frame, and cream bottom title nameplate. Do not copy the Fool scene, dog, cliff or traveler unless this card requires it. New scene below. Make the narrative legible on a phone. ALL HUMAN FIGURES MUST WEAR FULLY OPAQUE CLOTHING COVERING THEIR TORSOS AND LEGS, including any children. No nudity, no transparent fabric, no sexualized pose, no gore. Single finished card filling entire canvas, no mockup, no surrounding shadow, no watermark. Card P01: Ace of Pentacles. Required RWS scene and symbols: 구름의 손이 동전을 내밀고, 정원의 길이 아치 너머 산으로 이어진다. 현실에서 자랄 수 있는 자원과 통로다.. If a numbered minor card, there must be EXACTLY its number of suit objects: cups are chalices, pentacles clearly star-inscribed coins, wands wooden staves, swords straight blades. Do not add extra suit objects in the border. Preserve distinct RWS human actions and composition; not a generic portrait. Print only the exact title \"ACE OF PENTACLES\" in the bottom cream panel. No other letters or numerals. This card is Ace of Pentacles.",
-      "status": "pending"
+      "prompt_record": "recorded_invocation",
+      "artifact": "assets/cards/P01.webp",
+      "sha256": "c415dd5be090ae54f31653cde814313c61ee6e8bf9288d96a67eab2dcb340aeb",
+      "illustration_note": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요."
     },
     {
       "id": "P02",
-      "name": "Two of Pentacles",
+      "nameKo": "펜타클 2",
+      "nameEn": "Two of Pentacles",
       "prompt": "Use case: illustration-story. Create ONE portrait 2:3 card for a cohesive 78-card educational Rider-Waite-Smith tarot deck. The input image is STYLE REFERENCE ONLY: match its antique colored engraving, delicate ink contours, warm textured paper, restrained rich natural pigments, ornamental gold botanical frame, and cream bottom title nameplate. Do not copy the Fool scene, dog, cliff or traveler unless this card requires it. New scene below. Make the narrative legible on a phone. ALL HUMAN FIGURES MUST WEAR FULLY OPAQUE CLOTHING COVERING THEIR TORSOS AND LEGS, including any children. No nudity, no transparent fabric, no sexualized pose, no gore. Single finished card filling entire canvas, no mockup, no surrounding shadow, no watermark. Card P02: Two of Pentacles. Required RWS scene and symbols: 두 동전이 무한대 모양 끈으로 연결되고 인물 뒤의 배들이 파도 위에 있다. 움직이는 조건 속에서 자원을 조율한다.. If a numbered minor card, there must be EXACTLY its number of suit objects: cups are chalices, pentacles clearly star-inscribed coins, wands wooden staves, swords straight blades. Do not add extra suit objects in the border. Preserve distinct RWS human actions and composition; not a generic portrait. Print only the exact title \"TWO OF PENTACLES\" in the bottom cream panel. No other letters or numerals. This card is Two of Pentacles.",
-      "status": "pending"
+      "prompt_record": "recorded_invocation",
+      "artifact": "assets/cards/P02.webp",
+      "sha256": "0e46d3fcbc6e3a79094593dfd9f52448cedc11c462e39f5f9ca6f3061edc0cc9",
+      "illustration_note": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요."
     },
     {
       "id": "P03",
-      "name": "Three of Pentacles",
+      "nameKo": "펜타클 3",
+      "nameEn": "Three of Pentacles",
       "prompt": "Use case: illustration-story. Create ONE portrait 2:3 card for a cohesive 78-card educational Rider-Waite-Smith tarot deck. The input image is STYLE REFERENCE ONLY: match its antique colored engraving, delicate ink contours, warm textured paper, restrained rich natural pigments, ornamental gold botanical frame, and cream bottom title nameplate. Do not copy the Fool scene, dog, cliff or traveler unless this card requires it. New scene below. Make the narrative legible on a phone. ALL HUMAN FIGURES MUST WEAR FULLY OPAQUE CLOTHING COVERING THEIR TORSOS AND LEGS, including any children. No nudity, no transparent fabric, no sexualized pose, no gore. Single finished card filling entire canvas, no mockup, no surrounding shadow, no watermark. Card P03: Three of Pentacles. Required RWS scene and symbols: 건물 안의 장인과 도면을 든 인물들, 세 펜타클 장식. 기술·설계·협업의 만남이다.. If a numbered minor card, there must be EXACTLY its number of suit objects: cups are chalices, pentacles clearly star-inscribed coins, wands wooden staves, swords straight blades. Do not add extra suit objects in the border. Preserve distinct RWS human actions and composition; not a generic portrait. Print only the exact title \"THREE OF PENTACLES\" in the bottom cream panel. No other letters or numerals. This card is Three of Pentacles.",
-      "status": "pending"
+      "prompt_record": "recorded_invocation",
+      "artifact": "assets/cards/P03.webp",
+      "sha256": "271928e2047ffc099e299f7a1073a87dfb2db9978011f5aba29c634826aece50",
+      "illustration_note": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요."
     },
     {
       "id": "P04",
-      "name": "Four of Pentacles",
+      "nameKo": "펜타클 4",
+      "nameEn": "Four of Pentacles",
       "prompt": "Use case: illustration-story. Create ONE portrait 2:3 card for a cohesive 78-card educational Rider-Waite-Smith tarot deck. The input image is STYLE REFERENCE ONLY: match its antique colored engraving, delicate ink contours, warm textured paper, restrained rich natural pigments, ornamental gold botanical frame, and cream bottom title nameplate. Do not copy the Fool scene, dog, cliff or traveler unless this card requires it. New scene below. Make the narrative legible on a phone. ALL HUMAN FIGURES MUST WEAR FULLY OPAQUE CLOTHING COVERING THEIR TORSOS AND LEGS, including any children. No nudity, no transparent fabric, no sexualized pose, no gore. Single finished card filling entire canvas, no mockup, no surrounding shadow, no watermark. Card P04: Four of Pentacles. Required RWS scene and symbols: 동전을 가슴에 붙들고 머리 위와 두 발 아래에도 둔 인물, 뒤의 도시. 지키려는 태도가 움직임도 제한한다.. If a numbered minor card, there must be EXACTLY its number of suit objects: cups are chalices, pentacles clearly star-inscribed coins, wands wooden staves, swords straight blades. Do not add extra suit objects in the border. Preserve distinct RWS human actions and composition; not a generic portrait. Print only the exact title \"FOUR OF PENTACLES\" in the bottom cream panel. No other letters or numerals. This card is Four of Pentacles.",
-      "status": "pending"
+      "prompt_record": "recorded_invocation",
+      "artifact": "assets/cards/P04.webp",
+      "sha256": "adc53034bf03ce3ca8331c9392dc824079c7d9d2202ed4b02e706b114184ce4f",
+      "illustration_note": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요."
     },
     {
       "id": "P05",
-      "name": "Five of Pentacles",
+      "nameKo": "펜타클 5",
+      "nameEn": "Five of Pentacles",
       "prompt": "Use case: illustration-story. Create ONE portrait 2:3 card for a cohesive 78-card educational Rider-Waite-Smith tarot deck. The input image is STYLE REFERENCE ONLY: match its antique colored engraving, delicate ink contours, warm textured paper, restrained rich natural pigments, ornamental gold botanical frame, and cream bottom title nameplate. Do not copy the Fool scene, dog, cliff or traveler unless this card requires it. New scene below. Make the narrative legible on a phone. ALL HUMAN FIGURES MUST WEAR FULLY OPAQUE CLOTHING COVERING THEIR TORSOS AND LEGS, including any children. No nudity, no transparent fabric, no sexualized pose, no gore. Single finished card filling entire canvas, no mockup, no surrounding shadow, no watermark. Card P05: Five of Pentacles. Required RWS scene and symbols: 눈 속을 걷는 두 인물, 신체적 어려움을 암시하는 묘사, 불빛이 있는 창. 결핍과 배제의 경험이 중심이다.. If a numbered minor card, there must be EXACTLY its number of suit objects: cups are chalices, pentacles clearly star-inscribed coins, wands wooden staves, swords straight blades. Do not add extra suit objects in the border. Preserve distinct RWS human actions and composition; not a generic portrait. Print only the exact title \"FIVE OF PENTACLES\" in the bottom cream panel. No other letters or numerals. This card is Five of Pentacles.",
-      "status": "pending"
+      "prompt_record": "recorded_invocation",
+      "artifact": "assets/cards/P05.webp",
+      "sha256": "008352206f445893e99f000d5b9f92e8471a52969509517d452477b1d0ba7d8b",
+      "illustration_note": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요."
     },
     {
       "id": "P06",
-      "name": "Six of Pentacles",
+      "nameKo": "펜타클 6",
+      "nameEn": "Six of Pentacles",
       "prompt": "Use case: illustration-story. Create ONE portrait 2:3 card for a cohesive 78-card educational Rider-Waite-Smith tarot deck. The input image is STYLE REFERENCE ONLY: match its antique colored engraving, delicate ink contours, warm textured paper, restrained rich natural pigments, ornamental gold botanical frame, and cream bottom title nameplate. Do not copy the Fool scene, dog, cliff or traveler unless this card requires it. New scene below. Make the narrative legible on a phone. ALL HUMAN FIGURES MUST WEAR FULLY OPAQUE CLOTHING COVERING THEIR TORSOS AND LEGS, including any children. No nudity, no transparent fabric, no sexualized pose, no gore. Single finished card filling entire canvas, no mockup, no surrounding shadow, no watermark. Card P06: Six of Pentacles. Required RWS scene and symbols: 저울을 들고 동전을 나누는 인물과 받는 사람들. 자원 교환과 그 안의 권력 차이를 함께 본다.. If a numbered minor card, there must be EXACTLY its number of suit objects: cups are chalices, pentacles clearly star-inscribed coins, wands wooden staves, swords straight blades. Do not add extra suit objects in the border. Preserve distinct RWS human actions and composition; not a generic portrait. Print only the exact title \"SIX OF PENTACLES\" in the bottom cream panel. No other letters or numerals. This card is Six of Pentacles.",
-      "status": "pending"
+      "prompt_record": "recorded_invocation",
+      "artifact": "assets/cards/P06.webp",
+      "sha256": "3505b590d3193524bf2908d920dd258ce7db2f107d86c8fff99b5023333119e6",
+      "illustration_note": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요."
     },
     {
       "id": "P07",
-      "name": "Seven of Pentacles",
+      "nameKo": "펜타클 7",
+      "nameEn": "Seven of Pentacles",
       "prompt": "Use case: illustration-story. Create ONE portrait 2:3 card for a cohesive 78-card educational Rider-Waite-Smith tarot deck. The input image is STYLE REFERENCE ONLY: match its antique colored engraving, delicate ink contours, warm textured paper, restrained rich natural pigments, ornamental gold botanical frame, and cream bottom title nameplate. Do not copy the Fool scene, dog, cliff or traveler unless this card requires it. New scene below. Make the narrative legible on a phone. ALL HUMAN FIGURES MUST WEAR FULLY OPAQUE CLOTHING COVERING THEIR TORSOS AND LEGS, including any children. No nudity, no transparent fabric, no sexualized pose, no gore. Single finished card filling entire canvas, no mockup, no surrounding shadow, no watermark. Card P07: Seven of Pentacles. Required RWS scene and symbols: 도구에 기대어 작물에 달린 펜타클을 살피는 인물. 노동 중간의 평가와 기다림이다.. If a numbered minor card, there must be EXACTLY its number of suit objects: cups are chalices, pentacles clearly star-inscribed coins, wands wooden staves, swords straight blades. Do not add extra suit objects in the border. Preserve distinct RWS human actions and composition; not a generic portrait. Print only the exact title \"SEVEN OF PENTACLES\" in the bottom cream panel. No other letters or numerals. This card is Seven of Pentacles.",
-      "status": "pending"
+      "prompt_record": "recorded_invocation",
+      "artifact": "assets/cards/P07.webp",
+      "sha256": "7355df2eaa7e6618846c6c53f7ce15b7eeba0fb183071e78cc1f9aa5d16cae18",
+      "illustration_note": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요."
     },
     {
       "id": "P08",
-      "name": "Eight of Pentacles",
-      "prompt": "Use case: illustration-story. Create ONE portrait 2:3 card for a cohesive 78-card educational Rider-Waite-Smith tarot deck. The input image is STYLE REFERENCE ONLY: match its antique colored engraving, delicate ink contours, warm textured paper, restrained rich natural pigments, ornamental gold botanical frame, and cream bottom title nameplate. Do not copy the Fool scene, dog, cliff or traveler unless this card requires it. New scene below. Make the narrative legible on a phone. ALL HUMAN FIGURES MUST WEAR FULLY OPAQUE CLOTHING COVERING THEIR TORSOS AND LEGS, including any children. No nudity, no transparent fabric, no sexualized pose, no gore. Single finished card filling entire canvas, no mockup, no surrounding shadow, no watermark. Card P08: Eight of Pentacles. Required RWS scene and symbols: 장인이 동전에 문양을 새기며 완성된 작업들이 옆에 놓여 있다. 반복과 기술의 세련화다.. If a numbered minor card, there must be EXACTLY its number of suit objects: cups are chalices, pentacles clearly star-inscribed coins, wands wooden staves, swords straight blades. Do not add extra suit objects in the border. Preserve distinct RWS human actions and composition; not a generic portrait. Print only the exact title \"EIGHT OF PENTACLES\" in the bottom cream panel. No other letters or numerals. This card is Eight of Pentacles.",
-      "status": "pending"
+      "nameKo": "펜타클 8",
+      "nameEn": "Eight of Pentacles",
+      "prompt": "Use case: precise-object-edit.\nEdit target: the attached EIGHT OF PENTACLES tarot card. It currently contains NINE gold pentacles: FIVE mounted vertically on the wooden wall, ONE being engraved under the worker's chisel, and THREE lying on the tabletop. Remove ONLY the RIGHTMOST gold pentacle lying on the tabletop, near the right edge directly below the tool pot. This is the flat gold disc whose center is approximately 87% across and 62% down the image. Remove that complete disc and its five-pointed-star mark, restoring only the wooden tabletop texture that was behind it.\nLeave the FIVE wall-mounted pentacles unchanged. Leave the ONE pentacle being engraved under the chisel unchanged. Leave the other TWO tabletop pentacles unchanged, including the disc behind the front-left tabletop disc. The final image must contain exactly EIGHT pentacles total: FIVE on the wall + ONE being engraved + TWO on the tabletop. Do not add any new coin, star, disc, or pentacle elsewhere.\nPreserve every other aspect as closely as possible: the craftsman's face, body, hands, clothing, hat, seat, hammer, chisel, fur-covered work block, wooden bench, pot of tools, background village and greenery, lighting, colors, fine engraved illustration style, paper texture, ornate floral frame, and the exact title EIGHT OF PENTACLES. Do not crop, resize, rearrange the scene, or redesign the card. This is only a correction of one extra tabletop coin. Return the complete corrected portrait card.\n",
+      "prompt_record": "recorded_invocation",
+      "artifact": "assets/cards/P08.webp",
+      "sha256": "fec6fd205912164752049f729ec06c422e30c32d4fba6f19551aa9604034908f",
+      "illustration_note": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요."
     },
     {
       "id": "P09",
-      "name": "Nine of Pentacles",
-      "prompt": "Use case: illustration-story. Create ONE portrait 2:3 card for a cohesive 78-card educational Rider-Waite-Smith tarot deck. The input image is STYLE REFERENCE ONLY: match its antique colored engraving, delicate ink contours, warm textured paper, restrained rich natural pigments, ornamental gold botanical frame, and cream bottom title nameplate. Do not copy the Fool scene, dog, cliff or traveler unless this card requires it. New scene below. Make the narrative legible on a phone. ALL HUMAN FIGURES MUST WEAR FULLY OPAQUE CLOTHING COVERING THEIR TORSOS AND LEGS, including any children. No nudity, no transparent fabric, no sexualized pose, no gore. Single finished card filling entire canvas, no mockup, no surrounding shadow, no watermark. Card P09: Nine of Pentacles. Required RWS scene and symbols: 풍요로운 정원의 인물, 포도와 펜타클, 손목의 새. 가꾼 기반과 이를 누리는 태도를 읽는다.. If a numbered minor card, there must be EXACTLY its number of suit objects: cups are chalices, pentacles clearly star-inscribed coins, wands wooden staves, swords straight blades. Do not add extra suit objects in the border. Preserve distinct RWS human actions and composition; not a generic portrait. Print only the exact title \"NINE OF PENTACLES\" in the bottom cream panel. No other letters or numerals. This card is Nine of Pentacles.",
-      "status": "pending"
+      "nameKo": "펜타클 9",
+      "nameEn": "Nine of Pentacles",
+      "prompt": "Use case: precise-object-edit.\nEdit target: the attached NINE OF PENTACLES tarot card. It currently contains only EIGHT large gold pentacles bearing five-pointed stars: THREE among the vine leaves on the left side, FOUR among the vine leaves on the right side, and ONE at the bottom center. Add exactly ONE new matching gold pentacle with a five-pointed star in a free area among the vine leaves on the LEFT side. Place it in the upper left-side vine area above the existing top-left pentacle, using available leafy space without covering any existing pentacle, the woman's hand or arm, or the main grape clusters. Keep it fully inside the inner scene and separate enough that all FOUR left-side pentacles are individually visible and countable. Match the size, antique gold material, five-pointed-star design, engraved linework, perspective, light, and texture of the existing pentacles.\nKeep the existing EIGHT pentacles in their exact positions without moving, removing, duplicating, or redesigning them. The finished card must have exactly NINE distinct star-bearing gold pentacles total: FOUR on the left + FOUR on the right + ONE at the bottom center. Do not count the small garment brooch as a pentacle and do not alter it.\nPreserve everything else as closely as possible: the woman, her face and hands, pose, gown and patterns, bird and glove, grapes and garden, fountain, distant buildings, sky, original ornate floral frame, paper texture, color palette, illustration style, and exact title NINE OF PENTACLES. Do not crop, resize, rearrange the scene, add any other object, or redesign the card. This is only a correction of one missing pentacle. Return the complete corrected portrait card.\n",
+      "prompt_record": "recorded_invocation",
+      "artifact": "assets/cards/P09.webp",
+      "sha256": "7c0777093995abb44806e56b9e2f617e16699a6d9841b93bc7ddf765436c1c6d",
+      "illustration_note": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요."
     },
     {
       "id": "P10",
-      "name": "Ten of Pentacles",
+      "nameKo": "펜타클 10",
+      "nameEn": "Ten of Pentacles",
       "prompt": "Use case: illustration-story. Create ONE portrait 2:3 card for a cohesive 78-card educational Rider-Waite-Smith tarot deck. The input image is STYLE REFERENCE ONLY: match its antique colored engraving, delicate ink contours, warm textured paper, restrained rich natural pigments, ornamental gold botanical frame, and cream bottom title nameplate. Do not copy the Fool scene, dog, cliff or traveler unless this card requires it. New scene below. Make the narrative legible on a phone. ALL HUMAN FIGURES MUST WEAR FULLY OPAQUE CLOTHING COVERING THEIR TORSOS AND LEGS, including any children. No nudity, no transparent fabric, no sexualized pose, no gore. Single finished card filling entire canvas, no mockup, no surrounding shadow, no watermark. Card P10: Ten of Pentacles. Required RWS scene and symbols: 노인·어른·아이와 개들, 집으로 이어지는 아치, 열 펜타클. 세대와 공동체에 걸친 기반이다.. If a numbered minor card, there must be EXACTLY its number of suit objects: cups are chalices, pentacles clearly star-inscribed coins, wands wooden staves, swords straight blades. Do not add extra suit objects in the border. Preserve distinct RWS human actions and composition; not a generic portrait. Print only the exact title \"TEN OF PENTACLES\" in the bottom cream panel. No other letters or numerals. This card is Ten of Pentacles.",
-      "status": "pending"
+      "prompt_record": "recorded_invocation",
+      "artifact": "assets/cards/P10.webp",
+      "sha256": "cc1f1e5df744aaea7aefbaeaa1a0c14d988cc52a37a6190e83a9a43cfc73997f",
+      "illustration_note": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요."
     },
     {
       "id": "P11",
-      "name": "Page of Pentacles",
+      "nameKo": "펜타클 시종",
+      "nameEn": "Page of Pentacles",
       "prompt": "Use case: illustration-story. Create ONE portrait 2:3 card for a cohesive 78-card educational Rider-Waite-Smith tarot deck. The input image is STYLE REFERENCE ONLY: match its antique colored engraving, delicate ink contours, warm textured paper, restrained rich natural pigments, ornamental gold botanical frame, and cream bottom title nameplate. Do not copy the Fool scene, dog, cliff or traveler unless this card requires it. New scene below. Make the narrative legible on a phone. ALL HUMAN FIGURES MUST WEAR FULLY OPAQUE CLOTHING COVERING THEIR TORSOS AND LEGS, including any children. No nudity, no transparent fabric, no sexualized pose, no gore. Single finished card filling entire canvas, no mockup, no surrounding shadow, no watermark. Card P11: Page of Pentacles. Required RWS scene and symbols: 들판의 젊은 인물이 동전을 주의 깊게 바라본다. 현실적 배움과 집중의 시작이다.. If a numbered minor card, there must be EXACTLY its number of suit objects: cups are chalices, pentacles clearly star-inscribed coins, wands wooden staves, swords straight blades. Do not add extra suit objects in the border. Preserve distinct RWS human actions and composition; not a generic portrait. Print only the exact title \"PAGE OF PENTACLES\" in the bottom cream panel. No other letters or numerals. This card is Page of Pentacles.",
-      "status": "pending"
+      "prompt_record": "recorded_invocation",
+      "artifact": "assets/cards/P11.webp",
+      "sha256": "4580f55a5f15276034763de10a9cf9894b157beffc33a6eb0c8cdd860f5022f0",
+      "illustration_note": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요."
     },
     {
       "id": "P12",
-      "name": "Knight of Pentacles",
+      "nameKo": "펜타클 기사",
+      "nameEn": "Knight of Pentacles",
       "prompt": "Use case: illustration-story. Create ONE portrait 2:3 card for a cohesive 78-card educational Rider-Waite-Smith tarot deck. The input image is STYLE REFERENCE ONLY: match its antique colored engraving, delicate ink contours, warm textured paper, restrained rich natural pigments, ornamental gold botanical frame, and cream bottom title nameplate. Do not copy the Fool scene, dog, cliff or traveler unless this card requires it. New scene below. Make the narrative legible on a phone. ALL HUMAN FIGURES MUST WEAR FULLY OPAQUE CLOTHING COVERING THEIR TORSOS AND LEGS, including any children. No nudity, no transparent fabric, no sexualized pose, no gore. Single finished card filling entire canvas, no mockup, no surrounding shadow, no watermark. Card P12: Knight of Pentacles. Required RWS scene and symbols: 움직임이 적은 말과 기수, 손의 동전, 경작된 땅. 느리지만 지속하는 수행이다.. If a numbered minor card, there must be EXACTLY its number of suit objects: cups are chalices, pentacles clearly star-inscribed coins, wands wooden staves, swords straight blades. Do not add extra suit objects in the border. Preserve distinct RWS human actions and composition; not a generic portrait. Print only the exact title \"KNIGHT OF PENTACLES\" in the bottom cream panel. No other letters or numerals. This card is Knight of Pentacles.",
-      "status": "pending"
+      "prompt_record": "recorded_invocation",
+      "artifact": "assets/cards/P12.webp",
+      "sha256": "4800db9233c675e0af699f5f6faacf19a1ee08999f7adafc027fc52ff3dadc81",
+      "illustration_note": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요."
     },
     {
       "id": "P13",
-      "name": "Queen of Pentacles",
+      "nameKo": "펜타클 여왕",
+      "nameEn": "Queen of Pentacles",
       "prompt": "Use case: illustration-story. Create ONE portrait 2:3 card for a cohesive 78-card educational Rider-Waite-Smith tarot deck. The input image is STYLE REFERENCE ONLY: match its antique colored engraving, delicate ink contours, warm textured paper, restrained rich natural pigments, ornamental gold botanical frame, and cream bottom title nameplate. Do not copy the Fool scene, dog, cliff or traveler unless this card requires it. New scene below. Make the narrative legible on a phone. ALL HUMAN FIGURES MUST WEAR FULLY OPAQUE CLOTHING COVERING THEIR TORSOS AND LEGS, including any children. No nudity, no transparent fabric, no sexualized pose, no gore. Single finished card filling entire canvas, no mockup, no surrounding shadow, no watermark. Card P13: Queen of Pentacles. Required RWS scene and symbols: 식물과 꽃이 있는 왕좌, 품 안의 동전, 주변의 풍요로운 자연과 토끼. 실질적인 돌봄과 생활 운영이다.. If a numbered minor card, there must be EXACTLY its number of suit objects: cups are chalices, pentacles clearly star-inscribed coins, wands wooden staves, swords straight blades. Do not add extra suit objects in the border. Preserve distinct RWS human actions and composition; not a generic portrait. Print only the exact title \"QUEEN OF PENTACLES\" in the bottom cream panel. No other letters or numerals. This card is Queen of Pentacles.",
-      "status": "pending"
+      "prompt_record": "recorded_invocation",
+      "artifact": "assets/cards/P13.webp",
+      "sha256": "0c6bb98ab9ab10f909d8520b0653f65e348b6d51abcfe51d3111bb85061b0a8c",
+      "illustration_note": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요."
     },
     {
       "id": "P14",
-      "name": "King of Pentacles",
+      "nameKo": "펜타클 왕",
+      "nameEn": "King of Pentacles",
       "prompt": "Use case: illustration-story. Create ONE portrait 2:3 card for a cohesive 78-card educational Rider-Waite-Smith tarot deck. The input image is STYLE REFERENCE ONLY: match its antique colored engraving, delicate ink contours, warm textured paper, restrained rich natural pigments, ornamental gold botanical frame, and cream bottom title nameplate. Do not copy the Fool scene, dog, cliff or traveler unless this card requires it. New scene below. Make the narrative legible on a phone. ALL HUMAN FIGURES MUST WEAR FULLY OPAQUE CLOTHING COVERING THEIR TORSOS AND LEGS, including any children. No nudity, no transparent fabric, no sexualized pose, no gore. Single finished card filling entire canvas, no mockup, no surrounding shadow, no watermark. Card P14: King of Pentacles. Required RWS scene and symbols: 황소 장식 왕좌, 포도와 식물, 홀과 동전, 뒤의 성. 축적된 기반을 운영하는 책임이다.. If a numbered minor card, there must be EXACTLY its number of suit objects: cups are chalices, pentacles clearly star-inscribed coins, wands wooden staves, swords straight blades. Do not add extra suit objects in the border. Preserve distinct RWS human actions and composition; not a generic portrait. Print only the exact title \"KING OF PENTACLES\" in the bottom cream panel. No other letters or numerals. This card is King of Pentacles.",
-      "status": "pending"
+      "prompt_record": "recorded_invocation",
+      "artifact": "assets/cards/P14.webp",
+      "sha256": "10c70673712f2660b45e7525358574af164315f4c8c7436f549ef13b76aa2c95",
+      "illustration_note": "RWS 기반의 새 학습 일러스트입니다. 상징 해설은 RWS 원전 기준이므로 재현 도판과 함께 비교해 보세요."
     }
   ]
 }

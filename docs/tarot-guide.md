@@ -1532,7 +1532,7 @@ AI 생성 덱은 RWS를 바탕으로 한 **현대적 재해석**으로 표시하
 |`waite_edition`|[A. E. Waite, The Pictorial Key to the Tarot: 표제·목차](https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot)|원전 디지털 전사. 1922년판과 초판 1910 표기 확인|
 |`waite_part_2`|[Waite, Part II: The Doctrine behind the Veil](https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_2)|메이저 그림과 저자의 상징 설명|
 |`waite_part_3`|[Waite, Part III: The Outer Method of the Oracles](https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot/Part_3)|마이너 56장, 메이저 점술 의미, 추가 의미, 켈틱 절차|
-|`waite_scan`|[초기 원전의 Sacred-Texts 전사 PDF, Benebell Wen 보관본](https://benebellwen.com/wp-content/uploads/2013/02/a-e-waite-pictorial-key-to-the-tarot-1911-source-credit-sacredtexts.pdf)|문장과 흑백 도판 대조. 원전 비교 이미지의 직접 출처|
+|`waite_scan`|[초기 원전의 Sacred-Texts 전사 PDF, Benebell Wen 보관본](https://benebellwen.com/wp-content/uploads/2013/02/a-e-waite-pictorial-key-to-the-tarot-1911-source-credit-sacredtexts.pdf)|문장과 전사본에 실린 RWS 재현 도판 대조. 원전 비교 이미지의 직접 출처|
 |`waite_celtic`|[Waite, An Ancient Celtic Method of Divination](https://sacred-texts.com/book/the-pictorial-key-to-the-tarot/section-7-an-ancient-celtic-method-of-divination)|대표 카드·10장·자리 정의의 독립 조회 링크|
 |`met_history`|[Tim Husband, Before Fortune-Telling: The History and Structure of Tarot Cards, Met, 2016](https://www.metmuseum.org/perspectives/tarot-2)|박물관의 역사·구조 설명. 초기 놀이 카드 맥락|
 |`va_history`|[V&A, A history of tarot cards](https://www.vam.ac.uk/articles/tarot-cards)|박물관의 역사와 소장 카드·RWS 맥락|
@@ -1562,4 +1562,4 @@ AI 생성 덱은 RWS를 바탕으로 한 **현대적 재해석**으로 표시하
 
 ### 17.3 자료와 이미지의 구분
 
-PDF와 시제품의 새 컬러 일러스트는 생성형 AI로 만든 RWS 기반 학습 덱이며, Pamela Colman Smith의 원본 도판 그 자체가 아니다. 원전 비교용 흑백 도판은 위 `waite_scan`의 카드 도판에서 가져왔으며 카드별 ID와 연결했다. 새 그림의 시각적 차이는 원전 의미의 변경과 자동으로 같아지지 않는다. 학습자는 원전 그림·이 책의 의미·자신의 적용을 나눠 기록한다.
+PDF와 시제품의 새 컬러 일러스트는 생성형 AI로 만든 RWS 기반 학습 덱이며, Pamela Colman Smith의 원본 도판 그 자체가 아니다. 원전 비교용 RWS 재현 도판은 위 `waite_scan`의 카드 도판에서 가져왔으며 카드별 ID와 연결했다. 새 그림의 시각적 차이는 원전 의미의 변경과 자동으로 같아지지 않는다. 학습자는 원전 그림·이 책의 의미·자신의 적용을 나눠 기록한다.

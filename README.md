@@ -11,7 +11,7 @@ Vercel 설정: Framework Preset = Other, Build Command 비움, Output Directory 
 ## 콘텐츠 계약
 
 - `data/cards.json`: 78개의 고유 ID를 가진 배열. 항목은 `id`, `nameKo`, `nameEn`, `arcana`(`major`/`minor`), `suit`(`wands`/`cups`/`swords`/`pentacles` 또는 null), `rank`, `symbols`, `upright`, `reversed`, `question`, `image`.
-- `image`: `assets/cards/M00.png` 같은 같은 출처의 상대 경로.
+- `image`: `assets/cards/M00.webp` 같은 같은 출처의 상대 경로.
 - 선택 필드: `originalImage`, `illustrationNote`.
 - `downloads/tarot-guide.pdf`, `downloads/tarot-guide.md`: 실제 교재 파일.
 - 메이저 ID: M00~M21. 마이너 ID: W/C/S/P01~14, 11=시종, 12=기사, 13=여왕, 14=왕.
@@ -34,12 +34,24 @@ Vercel 설정: Framework Preset = Other, Build Command 비움, Output Directory 
 
 ## 검증
 
-출시 전 실제 78장 데이터·이미지·PDF가 준비되어야 합니다. 카드 개수와 ID 중복은 로드 시 검사하며, 누락되면 뽑기를 막습니다. 참고 원본 그림과 AI 재해석 그림의 차이는 콘텐츠에서 검수해야 합니다. 이 시제품은 AI의 실제 API 호출·로그인·서버 동기화·예측 정확도 보장을 포함하지 않습니다.
+78장 데이터·AI 이미지·학습 PDF를 포함합니다. 카드 개수와 ID 중복은 로드 시 검사하며, 누락되면 뽑기를 막습니다. 참고 원본 그림과 AI 재해석 그림의 차이는 콘텐츠에서 검수해야 합니다. 이 시제품은 AI의 실제 API 호출·로그인·서버 동기화·예측 정확도 보장을 포함하지 않습니다.
 
 ## 연구·교재 출처
 
-학습 문서는 `docs/tarot-guide.md`에 있습니다. 원전·박물관·학술·실무 교육 자료를 구분하고, 현대 RWS 학습 해석과 웨이트 원전의 차이를 표시했습니다. 카드 그림은 RWS를 바탕으로 AI로 새로 만든 재해석이며 원전 그림과 동일하지 않습니다. 비교용 흑백 도판의 출처는 교재의 출처 장을 참고하세요.
+학습 문서는 `docs/tarot-guide.md`에 있습니다. 원전·박물관·학술·실무 교육 자료를 구분하고, 현대 RWS 학습 해석과 웨이트 원전의 차이를 표시했습니다. 카드 그림은 RWS를 바탕으로 AI로 새로 만든 재해석이며 원전 그림과 동일하지 않습니다. 비교용 RWS 재현 도판의 출처는 교재의 출처 장을 참고하세요.
 
 ## 데이터와 아트워크
 
 카드 ID를 기준으로 의미와 그림을 분리합니다. 모바일용 WebP와 원전 비교 PNG를 제공합니다. 원본 생성 PNG는 제작 작업 공간에 별도 보존합니다. 생성 프롬프트와 그림별 차이 메모는 `docs/`에 함께 기록합니다.
+
+## 현재 제작 상태
+
+78장 전체가 AI로 새로 제작된 일러스트입니다. 숫자 카드의 슈트 수량과 카드 정체성을 시각 검수하고 오류를 수정했습니다. 카드별 생성 지침·일러스트 차이·파일 해시는 `docs/generation-prompts.json`에, 완성 상태는 `docs/artwork-status.json`에 기록합니다.
+
+## PDF 다시 만들기
+
+Windows의 맑은 고딕 글꼴을 사용합니다. Python에 `tools/requirements-pdf.txt`의 의존성을 설치한 뒤 프로젝트 루트에서 `python tools/build-study-guide.py --final`을 실행하면 `downloads/tarot-guide.pdf`가 만들어집니다. 웹앱 사용과 배포에는 Python이 필요하지 않습니다.
+
+## 카드 파일 내려받기
+
+`downloads/tarot-cards.zip`에 78장 WebP, 카드 의미 JSON, 제작 프롬프트와 차이 메모를 묶었습니다.
