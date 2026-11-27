@@ -1,0 +1,13 @@
+{
+  "method": "Built-in image generation",
+  "assets": [
+    {
+      "file": "assets/card-back-antique.webp",
+      "prompt": "Use case: illustration-story. Asset: production-ready BACK face for an antique tarot card, portrait 2:3, full bleed. Create a beautiful richly detailed nineteenth-century hand-colored copperplate / wood engraving, warm ivory antique paper, fine ink hatching, muted indigo and oxblood pigments, ornate aged gold botanical frame with little cream roses, vines and acanthus, matching an antique illustrated Rider-Waite-Smith deck. The artwork MUST have strict 180-degree rotational symmetry so the back never reveals upright versus reversed orientation: identical mirrored floral/celestial details at both ends, a small intricate eight-petal rosette in the center, repeating fine botanical engraving around it. Restrained, heirloom printed-paper beauty, no digital glow, no modern geometric wireframe. Square-on flat scan of only the complete card design, straight perfectly aligned edges, no perspective, no table, no physical mockup or cast shadow, no surrounding margin, no hands. Richly crafted ink detail rather than a simplistic icon. Absolutely NO letters, words, numerals, branding, watermark or title panel. Opaque image."
+    },
+    {
+      "file": "assets/antique-table.webp",
+      "prompt": "Use case: photorealistic-natural. Asset: full-screen background texture for a mobile antique tarot reading table, vertical 9:16 composition. Overhead straight-on view of a beautifully aged dark warm umber leather reading mat, nineteenth-century bookbinding craftsmanship, subtle oxblood and olive-brown patina, tactile fine leather grain, very faint worn gold botanical tooling restricted to the outer corners and extreme edges. The central 75 percent is a quiet softly illuminated unmarked leather surface for placing colorful tarot cards; the lower center is dark and clear so cream card names are legible. Warm diffuse lamplight from upper left, gentle naturally darker edges, rich material depth without high contrast clutter. Antique intimate and refined rather than fantasy videogame. Flat top-down background covering entire image; no horizon or perspective. NO cards, NO books, NO candles, NO crystals, NO hands, NO objects, NO text, NO letters, NO numbers, NO logos, NO interface, NO giant occult symbols, NO concentric circles. It must remain a subdued background beneath an existing card deck, not a featured illustration. Opaque image."
+    }
+  ]
+}

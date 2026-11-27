@@ -1,6 +1,6 @@
 'use strict';
-const CACHE = 'cardroom-two-rooms-v2';
-const CORE = ['./', './index.html', './styles.css', './app.js', './experience.js', './experience.css', './icon.svg', './manifest.webmanifest', './data/cards.json'];
+const CACHE = 'cardroom-touch-table-v3-antique';
+const CORE = ['./', './index.html', './styles.css', './app.js', './experience.js', './experience.css', './reading-room.css', './deck-motion.js', './assets/card-back-antique.webp', './assets/antique-table.webp', './icon.svg', './manifest.webmanifest', './data/cards.json'];
 self.addEventListener('install', event => { event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(CORE)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', event => { event.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(key => key.startsWith('cardroom-') && key !== CACHE).map(key => caches.delete(key)))).then(() => self.clients.claim())); });
 self.addEventListener('fetch', event => {

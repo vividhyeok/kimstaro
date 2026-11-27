@@ -8,7 +8,7 @@ const STEPS = [
   ['연결', '그 주제를 현재 질문과 연결해 보세요. 아는 사실과 아직 확인할 추측을 구분해요.'],
   ['행동', '상대가 확인할 질문 하나와 작게 시도할 행동 하나로 마무리해 보세요.']
 ];
-const stage = { spread:'three', phase:'idle', deck:[], picked:[], sound:false, motion:'cinematic', busy:false, timer:null, gesture:null, audio:null, token:0 };
+const stage = {spread:'three',phase:'idle',deck:[],picked:[],sound:false,busy:false,timer:null,gesture:null,audio:null,token:0,renderer:null,shuffleHeld:false,inspection:false,readerIndex:0};
 const studio = { mode:'guided', spread:'one', draws:[], index:0, step:0, reference:'quick', hidden:false, answer:'', code:'', busy:false, requestId:0, completed:false, started:0, timer:null, stats:{seen:{},sessions:0} };
 const reducedMotion = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 const pause = ms => new Promise(resolve => setTimeout(resolve, reducedMotion() ? 0 : ms));
@@ -34,86 +34,168 @@ function stageSound(note=0) {
 }
 function stageAnnouncement(text) {
   const node=$('#stage-announcement');
-  node.innerHTML=`<span>${Array.from(text).map((ch,i)=>`<i style="--letter:${i}">${ch===' '?'&nbsp;':esc(ch)}</i>`).join('')}</span>`;
-  node.classList.remove('play'); void node.offsetWidth; node.classList.add('play');
-  clearTimeout(stage.timer);stage.timer=setTimeout(()=>node.classList.remove('play'),1900);
+  node.textContent=text;node.classList.remove('play');void node.offsetWidth;node.classList.add('play');
+  clearTimeout(stage.timer);stage.timer=setTimeout(()=>node.classList.remove('play'),1050);
   $('#stage-prompt').textContent=text;
 }
-function stageRender() {
-  const total=SPREADS[stage.spread].positions.length;
-  $('#stage-arena').dataset.phase=stage.phase;
-  $('#stage-arena').dataset.motion=stage.motion;
-  $('#stage-selection').innerHTML=Array.from({length:total},(_,i)=>`<span class="ritual-dot ${i<stage.picked.length?'filled':''}" aria-hidden="true"></span>`).join('');
-  $('#stage-selection').setAttribute('aria-label',`${total}장 중 ${stage.picked.length}장`);
-  const newMarkup=`<div class="ritual-deck ${stage.phase==='shuffling'?'shuffling':''} ${stage.picked.length===total?'empty-deck':''}" aria-hidden="true">${Array.from({length:7},(_,i)=>`<span class="deck-layer" style="--layer:${i}">${cardBack()}</span>`).join('')}</div><div class="ritual-spread ${stage.spread==='celtic'?'ten':''}">${stage.picked.map((d,i)=>{const c=cardMap.get(d.cardId);return `<button class="ritual-card ${d.revealed?'revealed':''}" style="--deal:${i}" data-ritual-card="${i}" aria-label="${i+1}번 ${esc(SPREADS[stage.spread].positions[i][1])}, ${d.revealed?esc(c.nameKo)+' '+(d.orientation==='reversed'?'역방향':'정방향'):'카드 펼치기'}"><span class="ritual-card-flipper"><span class="ritual-card-back">${cardBack()}</span><span class="ritual-card-face"><img src="${esc(c.image)}" alt="" class="${d.orientation==='reversed'?'reversed':''}"></span></span><span class="ritual-card-name">${d.revealed?esc(c.nameKo):''}<small>${d.revealed?(d.orientation==='reversed'?'↓':'↑')+' '+esc(SPREADS[stage.spread].positions[i][1]):''}</small></span></button>`;}).join('')}</div>`;
-  const existingSpread=$('#stage-content .ritual-spread');
-  if(stage.phase==='dealing' && existingSpread && existingSpread.children.length===stage.picked.length-1){
-    const template=document.createElement('template');template.innerHTML=newMarkup;
-    existingSpread.append(template.content.querySelector('.ritual-spread').lastElementChild);
-  }else $('#stage-content').innerHTML=newMarkup;
-  $('#stage-to-training').hidden=stage.picked.length!==total;
-  $('#stage-reset').hidden=stage.picked.length!==total;
-  $('#stage-start').disabled=stage.busy || cards.length!==78;
-  $('#stage-controls').classList.toggle('is-locked',stage.busy);
+function roomFace(draw,index,large=false) {
+  const card=cardMap.get(draw.cardId);
+  return `<img src="${esc(card.image)}" alt="${esc(card.nameKo)} ${draw.orientation==='reversed'?'역방향':'정방향'}" class="${draw.orientation==='reversed'?'reversed':''}" draggable="false"><div class="face-caption"><h2>${esc(card.nameKo)}</h2><p>${index+1} · ${esc(SPREADS[stage.spread].positions[index][1])}${draw.orientation==='reversed'?' · 역방향':''}</p></div>`;
 }
-async function stageShuffle() {
-  if(stage.busy || cards.length!==78) return;
+function stageRender() {
+  if(!stage.renderer)stage.renderer=new PhysicalDeck($('#stage-deck'));
+  const total=SPREADS[stage.spread].positions.length;
+  const arena=$('#stage-arena');
+  arena.dataset.phase=stage.phase;arena.dataset.count=stage.picked.length;
+  $('#stage-start').disabled=stage.busy||cards.length!==78;
+  $('#picked-tray').innerHTML=stage.picked.map((d,i)=>`<span><img src="${esc(cardMap.get(d.cardId).image)}" alt="${esc(cardMap.get(d.cardId).nameKo)}" class="${d.orientation==='reversed'?'reversed':''}"></span>`).join('');
+  $('#table-spread').hidden=stage.phase!=='complete';
+  $('#draw-focus').hidden=!stage.picked.length||stage.phase==='complete'||stage.phase==='shuffling'||stage.phase==='ready';
+  if(stage.phase==='complete') {
+    $('#table-spread').className=`table-spread ${total===1?'one-card':total===10?'ten-cards':'three-cards'}`;
+    $('#table-spread').innerHTML=stage.picked.map((d,i)=>`<button type="button" class="table-card" data-table-card="${i}" aria-label="${esc(cardMap.get(d.cardId).nameKo)} 크게 보기">${roomFace(d,i)}</button>`).join('');
+  }
+  $('#stage-to-training').disabled=stage.picked.length!==total;
+  $$('[data-stage-spread]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.stageSpread===stage.spread)));
+}
+function roomPool() {const picked=new Set(stage.picked.map(d=>d.cardId));return cards.filter(c=>!picked.has(c.id));}
+async function stageShuffle(direction=1,held=false) {
+  if(stage.busy||cards.length!==78||stage.phase==='complete')return;
   const token=++stage.token;
-  stage.busy=true;stage.phase='shuffling';stage.picked=[];stage.deck=shuffleDeck(cards);
-  stageRender();stageAnnouncement('SHUFFLE');stageSound(-5);
-  await pause(stage.motion==='crisp'?360:stage.motion==='calm'?650:1100);
+  stage.busy=true;stage.shuffleHeld=held;stage.phase='shuffling';stage.inspection=false;
+  stage.deck=shuffleDeck(roomPool());stageRender();
+  stage.renderer.beginHandling(direction,reducedMotion());
+  const packetSizes=[6,1,4,8,1];let pass=0;
+  do {
+    if(reducedMotion())await new Promise(r=>setTimeout(r,150));
+    else await stage.renderer.cut(packetSizes[pass%packetSizes.length],direction,pass===0?580:420);
+    if(token!==stage.token)return;
+    // The gesture changes presentation only. Each order uses fresh Web Crypto
+    // bytes and excludes every card already drawn; duration is never a seed.
+    stage.deck=shuffleDeck(roomPool());pass++;
+  }while(stage.shuffleHeld);
+  await stage.renderer.settle(reducedMotion());
   if(token!==stage.token)return;
   stage.phase='ready';stage.busy=false;stageRender();
 }
+function roomStopShuffle() {stage.shuffleHeld=false;stage.renderer?.finishCurrent();}
 async function stageDraw() {
-  if(stage.busy || cards.length!==78)return;
+  if(stage.busy||cards.length!==78)return;
   const total=SPREADS[stage.spread].positions.length;
-  if(stage.picked.length>=total)return;
-  if(!stage.deck.length) stage.deck=shuffleDeck(cards);
-  const token=stage.token;
+  if(stage.picked.length>=total){roomOpenReader(0);return;}
   stage.busy=true;
-  const c=stage.deck[stage.picked.length];
-  const draw={cardId:c.id,orientation:$('#stage-reversals').checked&&randomInt(2)?'reversed':'upright',revealed:false};
-  stage.picked.push(draw);stage.phase='dealing';stageRender();
-  const names=['첫 번째 카드','두 번째 카드','세 번째 카드'];
-  stageAnnouncement(names[stage.picked.length-1]||`${stage.picked.length}번째 카드`);
+  if(!stage.deck.length)stage.deck=shuffleDeck(roomPool());
+  const card=stage.deck[0],token=stage.token;
+  const image=new Image();image.src=card.image;
+  try{await image.decode();}catch{stage.busy=false;showToast('카드 그림을 불러오지 못했어요. 연결을 확인해 주세요.');return;}
+  if(token!==stage.token)return;
+  const draw={cardId:card.id,orientation:$('#stage-reversals').checked&&randomInt(2)?'reversed':'upright',revealed:true};
+  stage.phase='drawing';$('#stage-arena').dataset.phase='drawing';
+  $('#draw-focus').hidden=true;
+  const rect=await stage.renderer.take(card.image,draw.orientation==='reversed',reducedMotion());
+  if(token!==stage.token)return;
+  stage.deck.shift();stage.picked.push(draw);stage.phase='drawn';stageRender();
+  const focus=$('#draw-focus');focus.innerHTML=roomFace(draw,stage.picked.length-1,true);focus.hidden=false;
+  const img=focus.querySelector('img');
+  if(!reducedMotion()){
+    const end=img.getBoundingClientRect();
+    await img.animate([{transform:`translate(${rect.x+rect.width/2-end.x-end.width/2}px,${rect.y+rect.height/2-end.y-end.height/2}px) scale(${Math.max(.15,rect.width/end.width)})`,opacity:.85},{transform:'translate(0,0) scale(1)',opacity:1}],{duration:350,easing:'cubic-bezier(.2,.7,.3,1)'}).finished;
+  }
   stageSound(stage.picked.length*2);
-  await pause(stage.motion==='crisp'?160:420);
-  if(token!==stage.token)return;
-  draw.revealed=true;
-  const button=$(`[data-ritual-card="${stage.picked.length-1}"]`);
-  button?.classList.add('revealed');
-  if(button){button.querySelector('.ritual-card-name').innerHTML=`${esc(c.nameKo)}<small>${draw.orientation==='reversed'?'↓':'↑'} ${esc(SPREADS[stage.spread].positions[stage.picked.length-1][1])}</small>`;button.setAttribute('aria-label',`${stage.picked.length}번 ${c.nameKo} ${draw.orientation==='reversed'?'역방향':'정방향'}`);}
-  await pause(stage.motion==='crisp'?220:530);
-  if(token!==stage.token)return;
-  stage.busy=false;stage.phase=stage.picked.length===total?'complete':'ready';
-  $('#stage-arena').dataset.phase=stage.phase;
-  $('#stage-controls').classList.remove('is-locked');$('#stage-start').disabled=false;
-  $('#stage-to-training').hidden=stage.phase!=='complete';$('#stage-reset').hidden=stage.phase!=='complete';
-  $('#stage-content .ritual-deck')?.classList.toggle('empty-deck',stage.phase==='complete');
-  if(stage.phase==='complete') $('#stage-gesture-hint').classList.add('quiet-hint');
+  if(stage.picked.length===total){
+    await pause(650);if(token!==stage.token)return;
+    stage.phase='complete';stageRender();
+  }
+  stage.busy=false;$('#stage-start').disabled=false;
+  $('#stage-prompt').textContent=`${total}장 중 ${stage.picked.length}장, ${card.nameKo}`;
 }
-function stagePointerDown(event) {
-  if(event.pointerType==='mouse'&&event.button!==0)return;
+function roomNewReading() {
   if(stage.busy)return;
-  stage.gesture={id:event.pointerId,x:event.clientX,y:event.clientY};
+  stage.token++;stage.previous=stage.picked.map(d=>({...d}));stage.picked=[];stage.deck=[];stage.phase='idle';stage.inspection=false;
+  $('#room-reader').hidden=true;$('#stage-arena').hidden=false;stage.renderer?.release();stageRender();
+}
+function roomOpenReader(index=0) {
+  if(stage.busy||!stage.picked.length)return;
+  stage.inspection=true;stage.readerIndex=Math.max(0,Math.min(index,stage.picked.length-1));
+  const reader=$('#room-reader');
+  reader.innerHTML=stage.picked.map((d,i)=>`<article class="reader-page" aria-label="${i+1}번 ${esc(cardMap.get(d.cardId).nameKo)}">${roomFace(d,i,true)}</article>`).join('');
+  reader.hidden=false;$('#stage-arena').hidden=true;
+  reader.scrollLeft=reader.clientWidth*stage.readerIndex;
+  reader.focus({preventScroll:true});
+  if(!reducedMotion())reader.animate([{opacity:0,transform:'translateY(55px)'},{opacity:1,transform:'translateY(0)'}],{duration:330,easing:'ease-out'});
+}
+function roomCloseReader() {
+  stage.inspection=false;$('#room-reader').hidden=true;$('#stage-arena').hidden=false;$('#stage-arena').focus({preventScroll:true});
+}
+function roomReaderNext(delta) {
+  const reader=$('#room-reader');
+  stage.readerIndex=Math.max(0,Math.min(stage.picked.length-1,stage.readerIndex+delta));
+  reader.scrollTo({left:reader.clientWidth*stage.readerIndex,behavior:reducedMotion()?'instant':'smooth'});
+}
+function roomSettings() {if(!stage.busy)$('#room-settings').showModal();}
+function stagePointerDown(event) {
+  if((event.pointerType==='mouse'&&event.button!==0)||!event.isPrimary||stage.busy)return;
+  stage.gesture={id:event.pointerId,x:event.clientX,y:event.clientY,shuffling:false};
   $('#stage-arena').setPointerCapture(event.pointerId);
+  stage.holdTimer=setTimeout(()=>{if(stage.gesture&&!stage.gesture.moved){stage.gesture=null;roomSettings();}},700);
 }
 function stagePointerMove(event) {
   const g=stage.gesture;if(!g||g.id!==event.pointerId)return;
   const dx=event.clientX-g.x,dy=event.clientY-g.y;
-  const deck=$('.ritual-deck');
-  if(deck)deck.style.setProperty('--drag-x',`${Math.max(-60,Math.min(60,dx*.22))}px`);
-  if(deck)deck.style.setProperty('--drag-y',`${Math.max(-55,Math.min(25,dy*.22))}px`);
+  if(Math.hypot(dx,dy)>8){g.moved=true;clearTimeout(stage.holdTimer);}
+  if(stage.phase==='complete')return;
+  if(!g.shuffling && Math.abs(dx)>26 && Math.abs(dx)>Math.abs(dy)*1.3){g.shuffling=true;stageShuffle(Math.sign(dx),true);}
+  else if(!g.shuffling&&!stage.busy)stage.renderer.preview(dx);
 }
 function stagePointerUp(event) {
-  const g=stage.gesture;if(!g||g.id!==event.pointerId)return;
-  stage.gesture=null;
+  clearTimeout(stage.holdTimer);
+  const g=stage.gesture;if(!g||g.id!==event.pointerId)return;stage.gesture=null;
+  if(g.shuffling){roomStopShuffle();return;}
+  stage.renderer.release();
   const dx=event.clientX-g.x,dy=event.clientY-g.y;
-  $('.ritual-deck')?.style.removeProperty('--drag-x');$('.ritual-deck')?.style.removeProperty('--drag-y');
-  if(Math.abs(dx)>65 && Math.abs(dx)>Math.abs(dy)*1.2)stageShuffle();
-  else if(dy < -60 && Math.abs(dy)>Math.abs(dx)*1.1)stageDraw();
+  if(Math.hypot(dx,dy)>10)stage.suppressClickUntil=Date.now()+350;
+  if(stage.phase==='complete'){
+    if(dy < -55)roomOpenReader(0);
+    else if(dy > 100)roomNewReading();
+    else if(Math.abs(dx)>55)roomOpenReader(dx<0?Math.min(1,stage.picked.length-1):0);
+  }else if(dy < -55 && Math.abs(dy)>Math.abs(dx))stageDraw();
+  else if(dy > 70 && Math.abs(dy)>Math.abs(dx))roomSettings();
 }
+function initRoomGestures() {
+  const arena=$('#stage-arena'),reader=$('#room-reader');
+  arena.addEventListener('pointerdown',stagePointerDown);arena.addEventListener('pointermove',stagePointerMove);arena.addEventListener('pointerup',stagePointerUp);
+  arena.addEventListener('pointercancel',()=>{clearTimeout(stage.holdTimer);stage.gesture=null;roomStopShuffle();if(!stage.busy)stage.renderer?.release();});
+  arena.addEventListener('contextmenu',e=>e.preventDefault());
+  arena.addEventListener('keydown',e=>{
+    if(['ArrowLeft','ArrowRight','ArrowUp','ArrowDown',' ','Escape'].includes(e.key))e.preventDefault();
+    if(e.key==='ArrowLeft'||e.key==='ArrowRight'){if(stage.phase==='complete')roomOpenReader(0);else if(!stage.busy)stageShuffle(e.key==='ArrowLeft'?-1:1,true);}
+    else if(e.key==='ArrowUp'||e.key===' ')stageDraw();
+    else if(e.key==='ArrowDown'){if(stage.phase==='complete')roomNewReading();else roomSettings();}
+  });
+  arena.addEventListener('keyup',e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRight')roomStopShuffle();});
+  let wheelAt=0;
+  arena.addEventListener('wheel',e=>{e.preventDefault();if(stage.busy||Date.now()-wheelAt<900)return;wheelAt=Date.now();if(stage.phase==='complete'){if(Math.abs(e.deltaX)>35)roomOpenReader(0);else if(Math.abs(e.deltaY)>35)roomOpenReader(0);}else if(Math.abs(e.deltaX)>35)stageShuffle(Math.sign(e.deltaX),false);else if(e.deltaY<-35||e.deltaY>35)stageDraw();},{passive:false});
+  arena.addEventListener('click',e=>{if(Date.now()<(stage.suppressClickUntil||0))return;const b=e.target.closest('[data-table-card]');if(b)roomOpenReader(Number(b.dataset.tableCard));});
+  let pan=null;
+  reader.addEventListener('pointerdown',e=>{if(!e.isPrimary)return;pan={id:e.pointerId,x:e.clientX,y:e.clientY,left:reader.scrollLeft};reader.setPointerCapture(e.pointerId);reader.style.scrollSnapType='none';});
+  reader.addEventListener('pointermove',e=>{if(!pan||pan.id!==e.pointerId)return;const dx=e.clientX-pan.x,dy=e.clientY-pan.y;if(Math.abs(dx)>Math.abs(dy))reader.scrollLeft=pan.left-dx;});
+  const endPan=e=>{if(!pan||pan.id!==e.pointerId)return;const dx=e.clientX-pan.x,dy=e.clientY-pan.y;reader.style.scrollSnapType='';pan=null;if(dy>65&&dy>Math.abs(dx)*1.2){roomCloseReader();return;}if(Math.abs(dx)>38)roomReaderNext(dx<0?1:-1);else roomReaderNext(0);};
+  reader.addEventListener('pointerup',endPan);reader.addEventListener('pointercancel',()=>{pan=null;reader.style.scrollSnapType='';roomReaderNext(0);});
+  reader.addEventListener('keydown',e=>{if(['ArrowLeft','ArrowRight','ArrowDown','Escape'].includes(e.key))e.preventDefault();if(e.key==='ArrowLeft')roomReaderNext(-1);if(e.key==='ArrowRight')roomReaderNext(1);if(e.key==='ArrowDown'||e.key==='Escape')roomCloseReader();});
+  let readerWheelAt=0;
+  reader.addEventListener('wheel',e=>{e.preventDefault();if(Date.now()-readerWheelAt<500)return;readerWheelAt=Date.now();if(Math.abs(e.deltaX)>25)roomReaderNext(Math.sign(e.deltaX));else if(e.deltaY>45)roomCloseReader();},{passive:false});
+  window.addEventListener('resize',()=>{if(stage.inspection)reader.scrollLeft=reader.clientWidth*stage.readerIndex;});
+  $('#stage-start').onclick=()=>stageShuffle(1,false);$('#room-options').onclick=roomSettings;
+  $('#room-settings').addEventListener('click',e=>{if(e.target===$('#room-settings')){const r=e.target.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)e.target.close();}});
+  $('#room-settings-close').onclick=()=>$('#room-settings').close();
+  $('#room-new').onclick=()=>{roomNewReading();$('#room-settings').close();};
+  $('#room-study').onclick=()=>{if(stage.picked.length===SPREADS[stage.spread].positions.length)stageToTraining();else location.hash='training';$('#room-settings').close();};
+  $('#stage-to-training').onclick=()=>{stageToTraining();$('#room-settings').close();};
+  $$('[data-stage-spread]').forEach(b=>b.onclick=()=>{if(stage.busy)return;stage.spread=b.dataset.stageSpread;roomNewReading();stageRender();});
+  $('#stage-sound').onchange=e=>{stage.sound=e.target.checked;stageSound();};
+  document.addEventListener('visibilitychange',()=>{if(document.hidden){clearTimeout(stage.holdTimer);stage.gesture=null;roomStopShuffle();}});
+}
+
 function stageToTraining() {
   studio.requestId++;studio.busy=false;
   studio.mode=stage.spread==='three'?'connect':'guided';studio.spread=stage.spread;
@@ -223,17 +305,7 @@ function bootExperience() {
   loadStudioStats();persistStudioStats();$('#study-card-list').innerHTML=cards.map(c=>`<option value="${esc(c.id+' '+c.nameKo)}"></option>`).join('');stageRender();$('#stage-start').disabled=false;$('#training-new').disabled=false;trainingNew();
 }
 function initExperience() {
-  $('#stage-start').onclick=stageShuffle;$('#stage-reset').onclick=stageShuffle;$('#stage-reveal').onclick=stageDraw;
-  $('#stage-to-training').onclick=stageToTraining;
-  const arena=$('#stage-arena');arena.addEventListener('pointerdown',stagePointerDown);arena.addEventListener('pointermove',stagePointerMove);arena.addEventListener('pointerup',stagePointerUp);arena.addEventListener('pointercancel',()=>{stage.gesture=null;$('.ritual-deck')?.style.removeProperty('--drag-x');$('.ritual-deck')?.style.removeProperty('--drag-y');});
-  arena.addEventListener('keydown',e=>{if(['ArrowLeft','ArrowRight','ArrowUp',' '].includes(e.key)){e.preventDefault();if(e.key==='ArrowLeft'||e.key==='ArrowRight')stageShuffle();else stageDraw();}});
-  let lastWheel=0;
-  arena.addEventListener('wheel',e=>{e.preventDefault();if(Date.now()-lastWheel<1500||stage.busy)return;if(Math.abs(e.deltaX)>40&&Math.abs(e.deltaX)>Math.abs(e.deltaY)){lastWheel=Date.now();stageShuffle();}else if(Math.abs(e.deltaY)>45){lastWheel=Date.now();stageDraw();}},{passive:false});
-  $('#stage-content').addEventListener('click',e=>{const b=e.target.closest('[data-ritual-card]');if(b&&stage.picked[Number(b.dataset.ritualCard)]?.revealed){b.classList.toggle('spotlight');}});
-  $$('[data-stage-spread]').forEach(b=>b.onclick=()=>{if(stage.busy)return;stage.spread=b.dataset.stageSpread;stage.token++;stage.deck=[];stage.picked=[];stage.phase='idle';$$('[data-stage-spread]').forEach(item=>item.setAttribute('aria-pressed',String(item===b)));stageRender();});
-  $('#stage-motion').onchange=e=>{stage.motion=e.target.value;$('#stage-arena').dataset.motion=stage.motion;};
-  $('#stage-sound').onclick=()=>{stage.sound=!stage.sound;$('#stage-sound').textContent=stage.sound?'♪':'♩';$('#stage-sound').setAttribute('aria-pressed',String(stage.sound));$('#stage-sound').setAttribute('aria-label',stage.sound?'효과음 끄기':'효과음 켜기');stageSound();};
-  $('#stage-fullscreen').onclick=async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else await document.documentElement.requestFullscreen();}catch{showToast('이 브라우저에서는 전체 화면을 지원하지 않아요.');}};
+  initRoomGestures();
   $$('[data-training-mode]').forEach(b=>b.onclick=()=>{studio.mode=b.dataset.trainingMode;trainingNew();});$('#training-new').onclick=trainingNew;
   $('#training-strip').onclick=e=>{const b=e.target.closest('[data-study-index]');if(b){studio.index=Number(b.dataset.studyIndex);studioRender();}};
   $('#training-previous').onclick=()=>{studio.index=(studio.index-1+studio.draws.length)%studio.draws.length;studioRender();};$('#training-next-card').onclick=()=>{if(studio.draws.length===1){trainingNew();return;}studio.index=(studio.index+1)%studio.draws.length;studioRender();};
@@ -247,7 +319,7 @@ function initExperience() {
   $('#coach-connect').onclick=coachConnectDialog;$('#coach-connect-form').onsubmit=coachConnect;$('#coach-cancel').onclick=()=>$('#coach-dialog').close();
   $('#coach-ask-form').onsubmit=e=>{e.preventDefault();const q=$('#coach-ask').value.trim();if(q)askCoach('ask',q);};
   window.addEventListener('cardroom:ready',bootExperience,{once:true});
-  window.addEventListener('cardroom:route',e=>{if(e.detail!=='training'){clearInterval(studio.timer);studio.timer=null;}if(e.detail==='stage')stageRender();});
+  window.addEventListener('cardroom:route',e=>{if(e.detail!=='training'){clearInterval(studio.timer);studio.timer=null;}if(e.detail==='stage')stageRender();else roomStopShuffle();});
   if(cards.length===78)bootExperience();
 }
 initExperience();

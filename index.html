@@ -3,12 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <meta name="theme-color" content="#182b31">
+  <meta name="theme-color" content="#352215">
   <meta name="description" content="78장의 그림을 배우고, 카드를 뽑아 당신의 말로 읽는 작은 타로 서재. 한 장, 세 장, 켈틱 크로스와 나만의 리딩 기록.">
   <link rel="icon" href="icon.svg" type="image/svg+xml">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="experience.css">
+  <link rel="stylesheet" href="reading-room.css">
+  <link rel="preload" as="image" href="assets/card-back-antique.webp">
+  <link rel="preload" as="image" href="assets/antique-table.webp">
   <title>카드룸 · 당신의 말로 읽는 타로</title>
 </head>
 <body>
@@ -20,13 +23,20 @@
   </header>
   <main id="main" tabindex="-1">
     <div id="load-status" class="load-status" role="status">78장의 카드를 준비하고 있어요.</div>
-<section id="view-stage" class="view stage-view" hidden aria-labelledby="stage-title">
-  <div class="stage-topline"><span class="eyebrow">CARD ROOM / LIVE</span><div class="stage-tools"><button id="stage-sound" type="button" aria-pressed="false" aria-label="효과음 켜기">♩</button><button id="stage-fullscreen" type="button" aria-label="전체 화면" title="전체 화면">⛶</button></div></div>
-  <div class="stage-intro"><p class="stage-kicker">A MOMENT FOR YOUR QUESTION</p><h1 id="stage-title">당신의 한 장은.</h1><p id="stage-prompt" class="sr-only" role="status" aria-live="polite">질문을 떠올려 보세요.</p></div>
-  <div class="stage-controls" id="stage-controls"><div class="stage-spreads" role="group" aria-label="시연 카드 수"><button type="button" data-stage-spread="one" aria-pressed="false" aria-label="한 장">1</button><button type="button" data-stage-spread="three" aria-pressed="true" aria-label="세 장">3</button><button type="button" data-stage-spread="celtic" aria-pressed="false" aria-label="켈틱 크로스 열 장">10</button></div><label class="stage-reversal"><input id="stage-reversals" type="checkbox"> 역방향</label><label class="stage-motion-label"><span class="sr-only">연출 스타일</span><select id="stage-motion"><option value="cinematic">시네마틱</option><option value="crisp">스냅</option><option value="calm">차분하게</option></select></label></div>
-  <div id="stage-arena" class="stage-arena" data-phase="idle" tabindex="0" role="group" aria-label="카드 테이블. 가로 스와이프로 섞고 위로 스와이프해 뽑습니다. 키보드 왼쪽·오른쪽 화살표로 섞고 위쪽 화살표로 뽑을 수 있습니다."><div class="stage-aura" aria-hidden="true"></div><div class="stage-orbit" aria-hidden="true"></div><div id="stage-content"></div><div id="stage-announcement" class="stage-announcement" aria-hidden="true"></div></div><p id="stage-gesture-hint" class="stage-gesture-hint" aria-hidden="true">↔ &nbsp; 섞기 &nbsp;&nbsp; ↑ &nbsp; 한 장</p>
-  <div class="stage-bottom"><p id="stage-selection" class="stage-selection" aria-live="polite"></p><div class="stage-actions"><button id="stage-start" class="stage-primary" type="button" disabled>카드 섞기 <span>✦</span></button><button id="stage-reveal" class="stage-primary" type="button" hidden>모두 펼치기 <span>✧</span></button><button id="stage-reset" class="stage-secondary" type="button" hidden aria-label="다시 섞기" title="다시 섞기">↻</button></div><button id="stage-to-training" class="stage-to-training" type="button" hidden aria-label="이 배열로 연습하기" title="이 배열로 연습하기">↗</button></div>
+<section id="view-stage" class="view table-room" hidden aria-label="타로 리딩">
+  <h1 class="sr-only">타로 리딩</h1><p id="stage-prompt" class="sr-only" role="status" aria-live="polite">가로로 쓸어 섞고 위로 쓸어 카드를 뽑습니다.</p>
+  <div id="stage-arena" class="card-table" tabindex="0" role="group" aria-label="카드 테이블. 옆으로 쓸고 누르고 있으면 계속 섞이며, 손을 놓으면 멈춥니다. 위로 쓸어 한 장을 뽑습니다. 다 뽑은 뒤 위로 쓸면 확대합니다. 아래로 쓸거나 길게 누르면 설정을 엽니다. 키보드 좌우로 섞고 위로 뽑을 수 있습니다.">
+    <div id="picked-tray" class="picked-tray" aria-label="이미 뽑은 카드"></div>
+    <div class="deck-anchor"><div id="stage-deck" class="physical-deck" aria-hidden="true"></div></div>
+    <div id="draw-focus" class="draw-focus" hidden></div>
+    <div id="table-spread" class="table-spread" hidden></div>
+    <div id="stage-announcement" class="room-caption" aria-hidden="true"></div>
+  </div>
+  <div id="room-reader" class="room-reader" hidden tabindex="0" role="group" aria-label="큰 카드 보기. 좌우로 쓸어 다른 카드, 아래로 쓸어 전체 배열. 키보드 좌우로 이동, 아래 또는 Escape로 돌아갑니다."></div>
+  <button id="room-options" class="sr-only room-a11y" type="button">리딩 설정 열기</button><button id="stage-start" class="sr-only room-a11y" type="button" disabled>카드 섞기</button>
+  <dialog id="room-settings" class="room-settings" aria-labelledby="room-settings-title"><h2 id="room-settings-title">리딩</h2><div id="stage-controls"><div class="room-spread-options" role="group" aria-label="카드 수"><button type="button" data-stage-spread="one" aria-pressed="false">1장</button><button type="button" data-stage-spread="three" aria-pressed="true">3장</button><button type="button" data-stage-spread="celtic" aria-pressed="false">10장</button></div><label><span>역방향</span><input id="stage-reversals" type="checkbox" role="switch"></label><label><span>소리</span><input id="stage-sound" type="checkbox" role="switch"></label></div><div class="room-settings-links"><button id="room-study" type="button">트레이닝</button><button id="stage-to-training" type="button" disabled>이 배열로 연습</button><button id="room-new" type="button">새 리딩</button></div><button id="room-settings-close" class="room-done" type="button">완료</button></dialog>
 </section>
+
 <section id="view-training" class="view training-view" hidden aria-labelledby="training-title">
   <header class="training-header"><div><p class="eyebrow">THE READER'S STUDIO</p><h1 id="training-title">내 말로 읽는 힘.</h1><p>그림을 보고, 의미를 잇고, 한 문장으로 말해 보세요.</p></div><div class="training-stats"><div><strong id="trained-count">0</strong><span>만나 본 카드 / 78</span></div><div><strong id="practice-count">0</strong><span>완료한 연습</span></div><button id="coach-connect" type="button" class="coach-connection">AI 코치 연결 ↗</button></div></header>
   <div class="training-toolbar"><div class="training-modes" role="group" aria-label="훈련 종류"><button type="button" data-training-mode="guided" aria-pressed="true"><b>01</b> 한 장 익히기</button><button type="button" data-training-mode="connect" aria-pressed="false"><b>02</b> 세 장 연결</button><button type="button" data-training-mode="sprint" aria-pressed="false"><b>03</b> 60초 실전</button></div><div class="training-options"><label><span class="sr-only">연습할 슈트</span><select id="training-suit"><option value="all">전체 78장</option><option value="review">복습할 카드</option><option value="major">메이저</option><option value="wands">완드</option><option value="cups">컵</option><option value="swords">소드</option><option value="pentacles">펜타클</option></select></label><label><input id="training-reversals" type="checkbox"> 역방향</label><button id="training-new" type="button" class="button primary" disabled>새 연습 ↻</button></div></div>
@@ -68,6 +78,7 @@
   <dialog id="card-dialog" aria-labelledby="dialog-title"><button id="close-dialog" class="close-dialog" type="button" aria-label="카드 해설 닫기">×</button><div id="dialog-content"></div></dialog>
   <div id="toast" class="toast" role="status" hidden></div>
   <script src="app.js" defer></script>
+  <script src="deck-motion.js" defer></script>
   <script src="experience.js" defer></script>
 </body>
 </html>
