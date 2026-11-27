@@ -383,7 +383,7 @@ function renderClueBuilder(card, draw) {
   if(!symBox || !themeBox || !frameBox || !card) return;
   const symbols = extractSymbolClues(card);
   const themes = extractThemeClues(card, draw.orientation);
-  $('#theme-chip-hint').textContent = `${draw.orientation==='reversed'?'↓ 역방향':'↑ 정방향'} · ${draw.positionName} 자리에 어울리는 키워드를 눌러 보세요`;
+  $('#theme-chip-hint').textContent = `${draw.orientation==='reversed'?'↓ 역방향':'↑ 정방향'} · ${draw.positionName}`;
   symBox.innerHTML = symbols.map(s => `<button type="button" class="clue-chip ${studio.pickedSymbols.includes(s)?'active':''}" data-pick-symbol="${esc(s)}">👁 ${esc(s)}</button>`).join('');
   themeBox.innerHTML = themes.map(t => `<button type="button" class="clue-chip theme ${studio.pickedThemes.includes(t)?'active':''}" data-pick-theme="${esc(t)}">✦ ${esc(t)}</button>`).join('');
 
@@ -450,7 +450,7 @@ function renderSelfCheck() {
   const checks = evaluateLiveRubric($('#training-answer').value, c, d);
   const labels = ['① 관찰(그림 근거)', '② 주제(키워드)', '③ 자리(역할)', '④ 질문 연결', '⑤ 확인·작은 행동'];
   const count = checks.filter(v => v === 'present').length;
-  bar.innerHTML = `<div class="self-check-head"><strong>내 문장 5단계 자가진단 (${count}/5 충족)</strong><small>단서 칩을 누르거나 문장을 적으면 실시간으로 불이 켜집니다</small></div><div class="self-check-pills">${checks.map((v,i)=>`<span class="check-pill ${v}">${labels[i]} <b>${v==='present'?'✓':v==='partial'?'◐':'○'}</b></span>`).join('')}</div>`;
+  bar.innerHTML = `<div class="self-check-head"><strong>5단계 자가진단 (${count}/5 충족)</strong></div><div class="self-check-pills">${checks.map((v,i)=>`<span class="check-pill ${v}">${labels[i]} <b>${v==='present'?'✓':v==='partial'?'◐':'○'}</b></span>`).join('')}</div>`;
 }
 
 function generateQuiz() {
@@ -549,7 +549,7 @@ function trainingGuide() {
       <span class="mini-label">내담자에게 건넬 열린 질문</span>
       <p>${esc(c.question)}</p>
     </div>
-    <p class="coach-footnote">위 3자리 모범 문장은 AI 연결 없이도 78장 모두 즉시 생성됩니다. 내 문장과 비교해 보세요.</p>
+    
   `;
 }
 function trainingReference() {
@@ -558,7 +558,7 @@ function trainingReference() {
   $('#reference-body').hidden=studio.hidden;$('#reference-hidden-note').hidden=!studio.hidden;
   $('#reference-toggle').textContent=studio.hidden?'해설 열기 ＋':'해설 가리기 −';$('#reference-toggle').setAttribute('aria-expanded',String(!studio.hidden));
   const compareBtn = $('#training-compare');
-  if(compareBtn) compareBtn.textContent = studio.hidden ? '해설 열어 대조하기 👁' : '해설 가리기 −';
+  if(compareBtn) compareBtn.textContent = studio.hidden ? '정답 해설 대조 👁' : '해설 가리기 −';
   $$('[data-reference]').forEach(b=>{const active=b.dataset.reference===studio.reference;b.setAttribute('aria-selected',String(active));b.tabIndex=active?0:-1;});
   $('#reference-content').setAttribute('aria-labelledby',`ref-tab-${studio.reference}`);
   const examples = buildThreePositionExamples(c, d.orientation);
