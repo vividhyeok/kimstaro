@@ -65,10 +65,10 @@ async function stageShuffle(direction=1,held=false) {
   stage.busy=true;stage.shuffleHeld=held;stage.phase='shuffling';stage.inspection=false;
   stage.deck=shuffleDeck(roomPool());stageRender();
   stage.renderer.beginHandling(direction,reducedMotion());
-  const packetSizes=[6,1,4,8,1];let pass=0;
+  const packetSizes=[4,1,3,5,1];let pass=0;
   do {
     if(reducedMotion())await new Promise(r=>setTimeout(r,150));
-    else await stage.renderer.cut(packetSizes[pass%packetSizes.length],direction,pass===0?580:420);
+    else await stage.renderer.cut(packetSizes[pass%packetSizes.length],direction,pass===0?500:360);
     if(token!==stage.token)return;
     // The gesture changes presentation only. Each order uses fresh Web Crypto
     // bytes and excludes every card already drawn; duration is never a seed.
@@ -135,17 +135,32 @@ function roomReaderNext(delta) {
 function roomSettings() {if(!stage.busy)$('#room-settings').showModal();}
 function stagePointerDown(event) {
   if((event.pointerType==='mouse'&&event.button!==0)||!event.isPrimary||stage.busy)return;
-  stage.gesture={id:event.pointerId,x:event.clientX,y:event.clientY,shuffling:false};
+  const now=performance.now();
+  stage.gesture={id:event.pointerId,x:event.clientX,y:event.clientY,lastX:event.clientX,lastY:event.clientY,t0:now,lastT:now,vx:0,vy:0,axis:null,moved:false,shuffling:false};
   $('#stage-arena').setPointerCapture(event.pointerId);
-  stage.holdTimer=setTimeout(()=>{if(stage.gesture&&!stage.gesture.moved){stage.gesture=null;roomSettings();}},700);
+  stage.holdTimer=setTimeout(()=>{if(stage.gesture&&!stage.gesture.moved){stage.gesture=null;roomSettings();}},650);
 }
 function stagePointerMove(event) {
   const g=stage.gesture;if(!g||g.id!==event.pointerId)return;
+  const now=performance.now();
   const dx=event.clientX-g.x,dy=event.clientY-g.y;
-  if(Math.hypot(dx,dy)>8){g.moved=true;clearTimeout(stage.holdTimer);}
+  const dt=Math.max(8,now-g.lastT);
+  g.vx=(event.clientX-g.lastX)/dt;
+  g.vy=(event.clientY-g.lastY)/dt;
+  g.lastX=event.clientX;g.lastY=event.clientY;g.lastT=now;
+  if(!g.moved && Math.hypot(dx,dy)>8){g.moved=true;clearTimeout(stage.holdTimer);}
+  if(!g.axis && Math.hypot(dx,dy)>10){
+    if(Math.abs(dx)>Math.abs(dy)*1.18)g.axis='x';
+    else if(Math.abs(dy)>Math.abs(dx)*1.18)g.axis='y';
+  }
   if(stage.phase==='complete')return;
-  if(!g.shuffling && Math.abs(dx)>26 && Math.abs(dx)>Math.abs(dy)*1.3){g.shuffling=true;stageShuffle(Math.sign(dx),true);}
-  else if(!g.shuffling&&!stage.busy)stage.renderer.preview(dx);
+  if(g.axis==='x'){
+    if(!g.shuffling && Math.abs(dx)>22){g.shuffling=true;stageShuffle(Math.sign(dx)||1,true);}
+    else if(!g.shuffling&&!stage.busy)stage.renderer.preview(dx,0);
+  }else if(g.axis==='y'&&!g.shuffling&&!stage.busy){
+    if(dy<0)stage.renderer.preview(0,dy);
+    else stage.renderer.release();
+  }
 }
 function stagePointerUp(event) {
   clearTimeout(stage.holdTimer);
@@ -153,13 +168,20 @@ function stagePointerUp(event) {
   if(g.shuffling){roomStopShuffle();return;}
   stage.renderer.release();
   const dx=event.clientX-g.x,dy=event.clientY-g.y;
+  const elapsed=Math.max(16,performance.now()-g.t0);
+  const vx=Math.abs(g.vx)>Math.abs(dx/elapsed)?g.vx:dx/elapsed;
+  const vy=Math.abs(g.vy)>Math.abs(dy/elapsed)?g.vy:dy/elapsed;
   if(Math.hypot(dx,dy)>10)stage.suppressClickUntil=Date.now()+350;
+  const isUp=g.axis!=='x' && Math.abs(dy)>=Math.abs(dx) && (dy<-34 || (dy<-16 && vy<-0.3));
+  const isDown=g.axis!=='x' && Math.abs(dy)>=Math.abs(dx) && (dy>44 || (dy>20 && vy>0.35));
+  const isHoriz=g.axis!=='y' && Math.abs(dx)>Math.abs(dy) && (Math.abs(dx)>34 || (Math.abs(dx)>16 && Math.abs(vx)>0.3));
   if(stage.phase==='complete'){
-    if(dy < -55)roomOpenReader(0);
-    else if(dy > 100)roomNewReading();
-    else if(Math.abs(dx)>55)roomOpenReader(dx<0?Math.min(1,stage.picked.length-1):0);
-  }else if(dy < -55 && Math.abs(dy)>Math.abs(dx))stageDraw();
-  else if(dy > 70 && Math.abs(dy)>Math.abs(dx))roomSettings();
+    if(isUp)roomOpenReader(0);
+    else if(isDown && (dy>68 || vy>0.48))roomNewReading();
+    else if(isHoriz)roomOpenReader(dx<0?Math.min(1,stage.picked.length-1):0);
+  }else if(isUp)stageDraw();
+  else if(isDown)roomSettings();
+  else if(isHoriz)stageShuffle(Math.sign(dx)||1,false);
 }
 function initRoomGestures() {
   const arena=$('#stage-arena'),reader=$('#room-reader');
@@ -177,9 +199,31 @@ function initRoomGestures() {
   arena.addEventListener('wheel',e=>{e.preventDefault();if(stage.busy||Date.now()-wheelAt<900)return;wheelAt=Date.now();if(stage.phase==='complete'){if(Math.abs(e.deltaX)>35)roomOpenReader(0);else if(Math.abs(e.deltaY)>35)roomOpenReader(0);}else if(Math.abs(e.deltaX)>35)stageShuffle(Math.sign(e.deltaX),false);else if(e.deltaY<-35||e.deltaY>35)stageDraw();},{passive:false});
   arena.addEventListener('click',e=>{if(Date.now()<(stage.suppressClickUntil||0))return;const b=e.target.closest('[data-table-card]');if(b)roomOpenReader(Number(b.dataset.tableCard));});
   let pan=null;
-  reader.addEventListener('pointerdown',e=>{if(!e.isPrimary)return;pan={id:e.pointerId,x:e.clientX,y:e.clientY,left:reader.scrollLeft};reader.setPointerCapture(e.pointerId);reader.style.scrollSnapType='none';});
-  reader.addEventListener('pointermove',e=>{if(!pan||pan.id!==e.pointerId)return;const dx=e.clientX-pan.x,dy=e.clientY-pan.y;if(Math.abs(dx)>Math.abs(dy))reader.scrollLeft=pan.left-dx;});
-  const endPan=e=>{if(!pan||pan.id!==e.pointerId)return;const dx=e.clientX-pan.x,dy=e.clientY-pan.y;reader.style.scrollSnapType='';pan=null;if(dy>65&&dy>Math.abs(dx)*1.2){roomCloseReader();return;}if(Math.abs(dx)>38)roomReaderNext(dx<0?1:-1);else roomReaderNext(0);};
+  reader.addEventListener('pointerdown',e=>{if(!e.isPrimary)return;const now=performance.now();pan={id:e.pointerId,x:e.clientX,y:e.clientY,lastX:e.clientX,lastY:e.clientY,t0:now,lastT:now,vx:0,vy:0,axis:null,left:reader.scrollLeft};reader.setPointerCapture(e.pointerId);reader.style.scrollSnapType='none';});
+  reader.addEventListener('pointermove',e=>{
+    if(!pan||pan.id!==e.pointerId)return;
+    const now=performance.now(),dt=Math.max(8,now-pan.lastT);
+    const dx=e.clientX-pan.x,dy=e.clientY-pan.y;
+    pan.vx=(e.clientX-pan.lastX)/dt;pan.vy=(e.clientY-pan.lastY)/dt;
+    pan.lastX=e.clientX;pan.lastY=e.clientY;pan.lastT=now;
+    if(!pan.axis && Math.hypot(dx,dy)>8){
+      if(Math.abs(dx)>Math.abs(dy)*1.15)pan.axis='x';
+      else if(Math.abs(dy)>Math.abs(dx)*1.15)pan.axis='y';
+    }
+    if(pan.axis==='x')reader.scrollLeft=pan.left-dx;
+  });
+  const endPan=e=>{
+    if(!pan||pan.id!==e.pointerId)return;
+    const dx=e.clientX-pan.x,dy=e.clientY-pan.y;
+    const elapsed=Math.max(16,performance.now()-pan.t0);
+    const vx=Math.abs(pan.vx)>Math.abs(dx/elapsed)?pan.vx:dx/elapsed;
+    const vy=Math.abs(pan.vy)>Math.abs(dy/elapsed)?pan.vy:dy/elapsed;
+    const axis=pan.axis;
+    reader.style.scrollSnapType='';pan=null;
+    if(axis!=='x' && dy>42 && dy>Math.abs(dx) && (dy>55 || vy>0.35)){roomCloseReader();return;}
+    if(axis!=='y' && (Math.abs(dx)>32 || (Math.abs(dx)>14 && Math.abs(vx)>0.28)))roomReaderNext(dx<0?1:-1);
+    else roomReaderNext(0);
+  };
   reader.addEventListener('pointerup',endPan);reader.addEventListener('pointercancel',()=>{pan=null;reader.style.scrollSnapType='';roomReaderNext(0);});
   reader.addEventListener('keydown',e=>{if(['ArrowLeft','ArrowRight','ArrowDown','Escape'].includes(e.key))e.preventDefault();if(e.key==='ArrowLeft')roomReaderNext(-1);if(e.key==='ArrowRight')roomReaderNext(1);if(e.key==='ArrowDown'||e.key==='Escape')roomCloseReader();});
   let readerWheelAt=0;
