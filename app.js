@@ -58,10 +58,12 @@ function showToast(message) {
   toastTimer = setTimeout(() => { toast.hidden = true; }, 3500);
 }
 function route() {
-  const requested = location.hash.slice(1).split('?')[0] || 'draw';
-  const target = ['draw', 'library', 'learn', 'journal'].includes(requested) ? requested : 'draw';
+  const requested = location.hash.slice(1).split('?')[0] || 'stage';
+  const target = ['stage', 'training', 'draw', 'library', 'learn', 'journal'].includes(requested) ? requested : 'stage';
   $$('.view').forEach(view => { const active = view.id === `view-${target}`; view.hidden = !active; view.classList.toggle('active', active); });
   $$('[data-route]').forEach(link => { if (link.dataset.route === target) link.setAttribute('aria-current', 'page'); else link.removeAttribute('aria-current'); });
+  document.body.classList.toggle('stage-mode', target === 'stage');
+  window.dispatchEvent(new CustomEvent('cardroom:route', {detail: target}));
   if (target === 'journal') renderJournal();
   if (target === 'library') renderLibrary();
   window.scrollTo({ top: 0, behavior: 'instant' });
@@ -297,6 +299,7 @@ async function init() {
     const illustratedCount = cards.filter(card => card.artworkOrigin === 'ai_generated' || card.image.startsWith('assets/cards/')).length;
     $('#load-status').textContent = illustratedCount < 78 ? `새 일러스트 ${illustratedCount}장 · 나머지 ${78 - illustratedCount}장은 RWS 원전 그림으로 볼 수 있어요.` : '';
     $('#draw-button').disabled = false;
+    window.dispatchEvent(new Event('cardroom:ready'));
     installHeroImages();
     renderLibrary();
     renderJournal();

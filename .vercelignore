@@ -1,0 +1,6 @@
+.env*
+.git/
+.build/
+tests/
+tools/
+experience.html
