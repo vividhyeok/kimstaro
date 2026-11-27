@@ -38,13 +38,205 @@
 </section>
 
 <section id="view-training" class="view training-view" hidden aria-labelledby="training-title">
-  <header class="training-header"><div><p class="eyebrow">THE READER'S STUDIO</p><h1 id="training-title">내 말로 읽는 힘.</h1><p>그림을 보고, 의미를 잇고, 한 문장으로 말해 보세요.</p></div><div class="training-stats"><div><strong id="trained-count">0</strong><span>만나 본 카드 / 78</span></div><div><strong id="practice-count">0</strong><span>완료한 연습</span></div><button id="coach-connect" type="button" class="coach-connection">AI 코치 연결 ↗</button></div></header>
-  <div class="training-toolbar"><div class="training-modes" role="group" aria-label="훈련 종류"><button type="button" data-training-mode="guided" aria-pressed="true"><b>01</b> 한 장 익히기</button><button type="button" data-training-mode="connect" aria-pressed="false"><b>02</b> 세 장 연결</button><button type="button" data-training-mode="sprint" aria-pressed="false"><b>03</b> 60초 실전</button></div><div class="training-options"><label><span class="sr-only">연습할 슈트</span><select id="training-suit"><option value="all">전체 78장</option><option value="review">복습할 카드</option><option value="major">메이저</option><option value="wands">완드</option><option value="cups">컵</option><option value="swords">소드</option><option value="pentacles">펜타클</option></select></label><label><input id="training-reversals" type="checkbox"> 역방향</label><button id="training-new" type="button" class="button primary" disabled>새 연습 ↻</button></div></div>
-  <div class="training-lookup"><label for="training-pick">카드 바로 찾기</label><input id="training-pick" list="study-card-list" autocomplete="off" placeholder="이름 또는 카드 ID"><datalist id="study-card-list"></datalist></div><div class="training-question-bar"><label for="training-question">오늘의 질문</label><input id="training-question" maxlength="600" value="이번 주 공부에서 내가 주목할 점은 무엇일까?" autocomplete="off"><span id="training-timer" hidden role="timer" aria-label="남은 연습 시간">60초</span></div>
-  <div class="training-workspace"><div class="study-desk"><div class="study-desk-head"><span id="training-position">지금의 초점</span><span id="training-number">01 / 78</span></div><div id="training-card" class="training-card"></div><div id="training-strip" class="training-strip" role="group" aria-label="연습 중인 카드"></div><div class="study-nav"><button id="training-previous" type="button" aria-label="이전 카드">←</button><span id="training-caption">그림에서 단서 두 가지를 찾아보세요.</span><button id="training-next-card" type="button" aria-label="다음 카드">→</button></div><div class="study-confidence"><span>이 카드는</span><button type="button" data-confidence="again">다시 볼래요</button><button type="button" data-confidence="known">이제 알겠어요 ✓</button></div></div>
-  <div class="study-main"><section class="reference-pane" aria-labelledby="reference-title"><div class="pane-heading"><div><span class="mini-label">YOUR POCKET REFERENCE</span><h2 id="reference-title">카드 옆 작은 사전</h2></div><button id="reference-toggle" type="button" aria-expanded="true">해설 가리기 −</button></div><div id="reference-body"><div class="reference-tabs" role="tablist" aria-label="카드 해설"><button type="button" role="tab" id="ref-tab-quick" data-reference="quick" aria-selected="true" aria-controls="reference-content">빠른 단서</button><button type="button" role="tab" id="ref-tab-meaning" data-reference="meaning" aria-selected="false" aria-controls="reference-content" tabindex="-1">정·역방향</button><button type="button" role="tab" id="ref-tab-symbols" data-reference="symbols" aria-selected="false" aria-controls="reference-content" tabindex="-1">그림과 상징</button></div><div id="reference-content" role="tabpanel" aria-labelledby="ref-tab-quick"></div></div><p id="reference-hidden-note" class="reference-hidden-note" hidden>먼저 떠올려 보세요. 필요할 때 이 자리에서 해설을 열 수 있어요.</p></section>
-  <section class="reading-workbook" aria-labelledby="workbook-title"><div class="pane-heading"><div><span class="mini-label">FIVE STEPS, YOUR OWN WORDS</span><h2 id="workbook-title">보고 → 잇고 → 말하기</h2></div><span id="training-mode-badge" class="mode-badge">한 장 익히기</span></div><div class="step-rail" role="group" aria-label="읽기 단계"><button type="button" data-step="0" aria-pressed="true"><b>1</b>관찰</button><button type="button" data-step="1" aria-pressed="false"><b>2</b>주제</button><button type="button" data-step="2" aria-pressed="false"><b>3</b>자리</button><button type="button" data-step="3" aria-pressed="false"><b>4</b>연결</button><button type="button" data-step="4" aria-pressed="false"><b>5</b>행동</button></div><p id="step-instruction" class="step-instruction"></p><label class="sr-only" for="training-answer">내 리딩 작성</label><textarea id="training-answer" rows="4" maxlength="3000" placeholder="보이는 것부터 적어 보세요. 인물이 무엇을 하고 있나요?"></textarea><div class="workbook-actions"><button id="training-hint" class="button secondary" type="button">✧ 코치 힌트</button><button id="training-feedback" class="button primary" type="button">내 리딩 피드백 ↗</button><button id="training-complete" class="button quiet" type="button">연습 마치기 ✓</button></div><p id="training-save-status" class="training-save-status" role="status"></p></section></div>
-  <aside class="coach-pane" aria-labelledby="coach-title"><div class="coach-heading"><span class="coach-emblem" aria-hidden="true">✳</span><div><span class="mini-label">BESIDE YOU, NOT INSTEAD OF YOU</span><h2 id="coach-title">리딩 코치</h2></div><span id="coach-state" class="coach-state">학습 가이드</span></div><div id="coach-output" class="coach-output" aria-live="polite"></div><form id="coach-ask-form" class="coach-ask-form"><label for="coach-ask">이 부분이 궁금해요</label><div><input id="coach-ask" maxlength="600" placeholder="왜 이 카드가 조언이 될까?" autocomplete="off"><button type="submit" aria-label="코치에게 질문 보내기">↑</button></div><small>질문과 작성한 리딩이 AI 코치에게 전달됩니다.</small></form></aside></div>
+  <header class="training-header">
+    <div>
+      <p class="eyebrow">ACTIVE TAROT TRAINING STUDIO</p>
+      <h1 id="training-title">외우지 말고, 그림에서 꺼내 말하는 훈련.</h1>
+      <p>해설을 먼저 읽는 대신 <b>내 눈으로 단서를 고르고 → 자리(상황·장애물·조언)에 맞춰 말문을 조립한 뒤 → 정답 해설과 대조</b>합니다.</p>
+    </div>
+    <div class="training-stats">
+      <div><strong id="trained-count">0</strong><span>학습한 카드 / 78</span></div>
+      <div><strong id="review-due-count">0</strong><span>복습 대기</span></div>
+      <div><strong id="practice-count">0</strong><span>완료한 실전</span></div>
+      <button id="coach-connect" type="button" class="coach-connection">AI 코치 연결 ↗</button>
+    </div>
+  </header>
+
+  <div class="training-toolbar">
+    <div class="training-modes" role="group" aria-label="훈련 종류">
+      <button type="button" data-training-mode="guided" aria-pressed="true"><b>01</b> 한 장 해부 &amp; 조립</button>
+      <button type="button" data-training-mode="connect" aria-pressed="false"><b>02</b> 세 장 서사 연결</button>
+      <button type="button" data-training-mode="sprint" aria-pressed="false"><b>03</b> 60초 블라인드 실전</button>
+      <button type="button" data-training-mode="quiz" aria-pressed="false"><b>04</b> 자리·상징 퀴즈</button>
+    </div>
+    <div class="training-options">
+      <label><span class="sr-only">연습할 슈트</span>
+        <select id="training-suit">
+          <option value="all">전체 78장</option>
+          <option value="unseen">아직 안 본 카드</option>
+          <option value="review">복습할 카드</option>
+          <option value="major">메이저 (22장)</option>
+          <option value="wands">완드 · 불 (14장)</option>
+          <option value="cups">컵 · 물 (14장)</option>
+          <option value="swords">소드 · 공기 (14장)</option>
+          <option value="pentacles">펜타클 · 흙 (14장)</option>
+        </select>
+      </label>
+      <label><input id="training-reversals" type="checkbox"> 역방향 포함</label>
+      <button id="training-new" type="button" class="button primary" disabled>새 카드 뽑기 ↻</button>
+    </div>
+  </div>
+
+  <div class="training-subbar">
+    <div class="training-question-bar">
+      <label for="training-question">실전 질문</label>
+      <input id="training-question" maxlength="600" value="이번 주 공부에서 내가 주목할 점은 무엇일까?" autocomplete="off">
+      <div class="scenario-chips" aria-label="예시 질문 빠른 선택">
+        <button type="button" data-scenario="이번 주 공부나 작업에서 내가 주목할 점은 무엇일까?">학업·작업</button>
+        <button type="button" data-scenario="이 사람과의 대화에서 내가 먼저 살피고 조율할 태도는?">관계·소통</button>
+        <button type="button" data-scenario="새 프로젝트를 시작하기 전 점검할 리스크와 첫 행동은?">진로·결정</button>
+        <button type="button" data-scenario="최근 지친 일상에서 회복과 균형을 위해 줄여야 할 것은?">컨디션·휴식</button>
+      </div>
+      <span id="training-timer" hidden role="timer" aria-label="남은 연습 시간">60초</span>
+    </div>
+    <div class="training-lookup">
+      <label for="training-pick">카드 바로 찾기</label>
+      <input id="training-pick" list="study-card-list" autocomplete="off" placeholder="이름 또는 ID (예: P08, 바보)">
+      <datalist id="study-card-list"></datalist>
+    </div>
+  </div>
+
+  <div id="suit-progress-bar" class="suit-progress-bar" aria-label="슈트별 학습 진도"></div>
+
+  <div class="training-workspace">
+    <div class="study-desk">
+      <div class="study-desk-head">
+        <span id="training-position">지금의 초점</span>
+        <span id="training-number">01 / 01</span>
+      </div>
+      <div id="training-card" class="training-card"></div>
+      <div id="anatomy-tags" class="anatomy-tags" aria-label="카드 구조 해부"></div>
+      <div id="training-strip" class="training-strip" role="group" aria-label="연습 중인 카드"></div>
+      <div class="study-nav">
+        <button id="training-previous" type="button" aria-label="이전 카드">←</button>
+        <span id="training-caption">그림에서 단서 두 가지를 먼저 찾아보세요.</span>
+        <button id="training-next-card" type="button" aria-label="다음 카드">→</button>
+      </div>
+      <div class="study-confidence">
+        <span>기억 상태 체크</span>
+        <div class="confidence-buttons">
+          <button type="button" data-confidence="again">헷갈려요 (1분 뒤 복습)</button>
+          <button type="button" data-confidence="known">내 말로 설명 가능 ✓</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="study-main">
+      <section id="quiz-arena" class="quiz-arena" hidden aria-labelledby="quiz-title">
+        <div class="pane-heading">
+          <div>
+            <span class="mini-label">ACTIVE RECALL DRILL</span>
+            <h2 id="quiz-title">실전 감각 퀴즈</h2>
+          </div>
+          <div class="quiz-score-box">
+            <span id="quiz-streak">연속 정답 0</span>
+            <button id="quiz-next" type="button" class="button secondary">다음 문제 →</button>
+          </div>
+        </div>
+        <div id="quiz-body" class="quiz-body"></div>
+      </section>
+
+      <section id="reading-workbook" class="reading-workbook" aria-labelledby="workbook-title">
+        <div class="pane-heading">
+          <div>
+            <span class="mini-label">STEP 1 · LOOK, PICK &amp; ASSEMBLE</span>
+            <h2 id="workbook-title">그림 단서 고르기 &amp; 문장 조립기</h2>
+          </div>
+          <span id="training-mode-badge" class="mode-badge">한 장 해부</span>
+        </div>
+
+        <div id="clue-builder" class="clue-builder">
+          <div class="clue-group">
+            <div class="clue-group-head">
+              <strong>① 눈에 보이는 상징 단서 클릭</strong>
+              <small>카드를 보고 눈에 띄는 요소를 눌러 내 문장에 넣으세요</small>
+            </div>
+            <div id="symbol-chips" class="chip-list" role="group" aria-label="상징 단서 선택"></div>
+          </div>
+
+          <div class="clue-group">
+            <div class="clue-group-head">
+              <strong>② 이 자리에서 읽을 핵심 주제 클릭</strong>
+              <small id="theme-chip-hint">현재 방향과 자리에 어울리는 키워드를 고르세요</small>
+            </div>
+            <div id="theme-chips" class="chip-list" role="group" aria-label="주제 단서 선택"></div>
+          </div>
+
+          <div class="clue-group">
+            <div class="clue-group-head">
+              <strong>③ 자리별 말문 프레임 (클릭 시 입력창에 삽입)</strong>
+              <small>자리에 따라 같은 카드도 말하는 각도가 달라집니다</small>
+            </div>
+            <div id="frame-chips" class="frame-list" role="group" aria-label="문장 틀 선택"></div>
+          </div>
+        </div>
+
+        <div class="step-rail" role="group" aria-label="읽기 5단계 점검">
+          <button type="button" data-step="0" aria-pressed="true"><b>1</b>관찰</button>
+          <button type="button" data-step="1" aria-pressed="false"><b>2</b>주제</button>
+          <button type="button" data-step="2" aria-pressed="false"><b>3</b>자리</button>
+          <button type="button" data-step="3" aria-pressed="false"><b>4</b>연결</button>
+          <button type="button" data-step="4" aria-pressed="false"><b>5</b>행동</button>
+        </div>
+        <p id="step-instruction" class="step-instruction"></p>
+
+        <label class="sr-only" for="training-answer">내 리딩 작성</label>
+        <textarea id="training-answer" rows="4" maxlength="3000" placeholder="위 단서 칩을 누르거나, 보이는 장면부터 직접 한두 문장으로 적어 보세요."></textarea>
+
+        <div id="self-check-bar" class="self-check-bar" aria-label="내 문장 5단계 실시간 자가진단"></div>
+
+        <div class="workbook-actions">
+          <button id="training-compare" class="button secondary" type="button">해설 열어 대조하기 👁</button>
+          <button id="training-hint" class="button secondary" type="button">✧ AI 코치 힌트</button>
+          <button id="training-feedback" class="button primary" type="button">AI 리딩 첨삭 ↗</button>
+          <button id="training-complete" class="button quiet" type="button">연습 완료 &amp; 기록 ✓</button>
+        </div>
+        <p id="training-save-status" class="training-save-status" role="status"></p>
+      </section>
+
+      <section class="reference-pane" aria-labelledby="reference-title">
+        <div class="pane-heading">
+          <div>
+            <span class="mini-label">STEP 2 · COMPARE WITH CANONICAL RWS</span>
+            <h2 id="reference-title">정답 해설 &amp; 자리별 모범 리딩 대조</h2>
+          </div>
+          <button id="reference-toggle" type="button" aria-expanded="false">해설 열기 ＋</button>
+        </div>
+        <div id="reference-body" hidden>
+          <div class="reference-tabs" role="tablist" aria-label="카드 해설">
+            <button type="button" role="tab" id="ref-tab-quick" data-reference="quick" aria-selected="true" aria-controls="reference-content">핵심 &amp; 자리별 독법</button>
+            <button type="button" role="tab" id="ref-tab-meaning" data-reference="meaning" aria-selected="false" aria-controls="reference-content" tabindex="-1">정·역방향 대조</button>
+            <button type="button" role="tab" id="ref-tab-symbols" data-reference="symbols" aria-selected="false" aria-controls="reference-content" tabindex="-1">상징 해부 &amp; RWS 원전</button>
+          </div>
+          <div id="reference-content" role="tabpanel" aria-labelledby="ref-tab-quick"></div>
+        </div>
+        <div id="reference-hidden-note" class="reference-hidden-note">
+          <strong>잠깐! 해설을 바로 읽으면 머리에 남지 않아요.</strong>
+          <p>위에서 상징 칩과 주제를 골라 내 말로 한 문장만 먼저 조립해 보세요. 작성한 뒤 <b>‘해설 열어 대조하기’</b>를 누르면 3가지 자리별(상황·장애물·조언) 모범 문장과 바로 비교할 수 있습니다.</p>
+        </div>
+      </section>
+    </div>
+
+    <aside class="coach-pane" aria-labelledby="coach-title">
+      <div class="coach-heading">
+        <span class="coach-emblem" aria-hidden="true">✳</span>
+        <div>
+          <span class="mini-label">BESIDE YOU, NOT INSTEAD OF YOU</span>
+          <h2 id="coach-title">실전 말하기 가이드 &amp; 코치</h2>
+        </div>
+        <span id="coach-state" class="coach-state">즉시 가이드</span>
+      </div>
+      <div id="coach-output" class="coach-output" aria-live="polite"></div>
+      <form id="coach-ask-form" class="coach-ask-form">
+        <label for="coach-ask">AI 코치에게 막히는 점 질문하기</label>
+        <div>
+          <input id="coach-ask" maxlength="600" placeholder="예: 이 카드를 장애물 자리에서는 어떻게 말해?" autocomplete="off">
+          <button type="submit" aria-label="코치에게 질문 보내기">↑</button>
+        </div>
+        <small>AI 없이도 위 ‘즉시 가이드’와 ‘해설 대조’만으로 모든 카드의 3자리 독법을 훈련할 수 있습니다.</small>
+      </form>
+    </aside>
+  </div>
 </section>
 <dialog id="coach-dialog" class="coach-dialog" aria-labelledby="coach-dialog-title"><form id="coach-connect-form"><span class="mini-label">YOUR PRIVATE COACH</span><h2 id="coach-dialog-title">코치를 곁에 두세요.</h2><p>설정한 코치 접속 암호를 입력하세요.</p><label for="coach-code">접속 암호</label><input id="coach-code" type="password" autocomplete="current-password" required maxlength="160"><p id="coach-connect-status" role="status"></p><div class="coach-dialog-actions"><button id="coach-cancel" type="button" class="button secondary">닫기</button><button type="submit" class="button primary">연결하기 ↗</button></div><small>접속 암호는 이 탭을 닫으면 지워집니다.</small></form></dialog>
 
@@ -70,7 +262,63 @@
       <section class="three-principles"><div><span>01</span><h3>먼저, 그림을 봅니다.</h3><p>눈에 들어온 인물과 사물을<br>해석하기 전에 관찰해 보세요.</p></div><div><span>02</span><h3>질문에 맞게 연결합니다.</h3><p>같은 카드도 놓인 자리에 따라<br>다른 이야기가 될 수 있어요.</p></div><div><span>03</span><h3>선택은 당신의 몫입니다.</h3><p>카드는 하나의 관점.<br>작은 다음 행동은 직접 정해요.</p></div></section>
     </section>
     <section id="view-library" class="view" hidden aria-labelledby="library-heading"><div class="page-intro"><p class="eyebrow">THE 78 / AN ILLUSTRATED COMPANION</p><h1 id="library-heading">한 장씩, 더 가까이.</h1><p>그림의 단서와 정·역방향 의미를 찾아보세요.<br>해설은 Rider–Waite–Smith 전통을 중심으로 구성했어요.</p></div><div class="library-controls"><label class="search-field"><span aria-hidden="true">⌕</span><input id="card-search" type="search" placeholder="카드 이름, 상징, 의미 검색" aria-label="카드 검색"></label><div class="filters" role="group" aria-label="카드 분류"><button type="button" data-filter="all" class="selected" aria-pressed="true">전체 <span>78</span></button><button type="button" data-filter="major" aria-pressed="false">메이저</button><button type="button" data-filter="wands" aria-pressed="false">완드</button><button type="button" data-filter="cups" aria-pressed="false">컵</button><button type="button" data-filter="swords" aria-pressed="false">소드</button><button type="button" data-filter="pentacles" aria-pressed="false">펜타클</button></div></div><p id="library-count" class="result-count" role="status"></p><div id="card-library" class="card-library"></div><p id="library-empty" class="empty-state" hidden>검색 결과가 없어요. 다른 이름이나 키워드를 찾아보세요.</p></section>
-    <section id="view-learn" class="view" hidden aria-labelledby="learn-heading"><div class="page-intro"><p class="eyebrow">LEARN TO READ / AT YOUR OWN PACE</p><h1 id="learn-heading">AI 없이도,<br><em>내 말로 읽는 타로.</em></h1><p>앱은 카드를 뽑고, 당신은 그림과 질문을 연결해요.<br>처음에는 해설을 옆에 두고 읽어도 괜찮아요.</p></div><div class="learn-layout"><article class="lesson"><span class="lesson-number">01</span><h2>타로를 본다는 건?</h2><p>질문을 정하고, 카드를 뽑아 정해 둔 자리에 놓은 뒤, 그림의 상징을 질문과 연결해 해석을 말하는 일이에요. 무작위 추출은 다른 관점을 만나는 계기가 됩니다. 난수가 삶의 정보를 알고 있는 것은 아니에요.</p><p>전통적으로 점술에 사용되었고, 오늘날에는 성찰·대화·창작에도 쓰입니다. 카드가 미래나 상대의 마음을 사실로 증명한다고 전제하지 않아요.</p></article><article class="lesson"><span class="lesson-number">02</span><h2>한 장을 읽는 다섯 걸음</h2><ol class="reading-steps"><li><strong>그림 관찰</strong><span>실제로 무엇이 보이나요? 인물·물건·행동 두 가지.</span></li><li><strong>주제 선택</strong><span>카드 사전에서 질문과 맞는 의미 한두 개.</span></li><li><strong>자리 확인</strong><span>상황, 장애물, 조언 중 무엇을 말하는 자리인가요?</span></li><li><strong>질문과 연결</strong><span>아는 사실과 추측을 구별하며 내 상황에 적용해요.</span></li><li><strong>다음 행동</strong><span>확인할 질문과 작은 행동 하나로 마무리해요.</span></li></ol></article><article class="lesson lesson-highlight"><span class="lesson-number">03</span><h2>이렇게 말해 보세요.</h2><blockquote>“이 카드의 <em>___</em> 모습에서 <em>___</em>라는 주제를 읽었습니다. 이 자리는 <em>___</em>이므로, 질문에서는 <em>___</em>를 살펴볼 수 있어요. 실제로 <em>___</em>는 확인이 필요합니다. 먼저 <em>___</em>를 해보면 어떨까요?”</blockquote><p>펜타클 8이 조언이라면: “작업을 반복하는 모습에서 기술 연습을 읽었습니다. 공부 질문에서는 한 문제를 풀고 피드백을 남기는 방법으로 연결할 수 있어요.”</p></article><article class="lesson"><span class="lesson-number">04</span><h2>세 장은 이야기로 잇기</h2><div class="example-spread"><span>펜타클 2<small>상황 · 여러 일의 조율</small></span><b aria-hidden="true">→</b><span>완드 10<small>장애물 · 책임 과중</small></span><b aria-hidden="true">→</b><span>절제<small>조언 · 지속할 비율</small></span></div><p>“여러 일을 병행하고 있다는 관점에서 살펴볼 수 있어요. 한꺼번에 맡은 책임이 조율을 어렵게 하는지 확인해 보세요. 할 일을 줄이거나 나누고 지속할 수 있는 속도를 찾는 접근이 연결됩니다.”</p><p class="fine-print">학습을 위해 고른 예시 배열입니다. 실제 일정과 부담은 대화나 기록으로 확인해요.</p></article><article class="lesson"><span class="lesson-number">05</span><h2>역방향과 어려운 카드</h2><p>역방향은 무조건 나쁜 뜻이 아니에요. 막힘·지연, 과잉·결핍, 내면화, 회복 중 질문과 자리에 맞는 관점을 골라요. 처음에는 정방향만 사용해도 됩니다.</p><p>죽음은 한 단계의 종료·전환, 탑은 취약한 전제의 변화, 달은 불확실성을 살피는 상징으로 읽을 수 있어요. 실제 사망·재난·외도·질병을 판정하는 증거로 쓰지 않아요.</p></article><article class="lesson"><span class="lesson-number">06</span><h2>켈틱 크로스를 펼칠 때</h2><p>이 앱은 대표 카드를 생략한 10장 변형을 사용해요. 1 현재, 2 장애물, 3 지향, 4 기반, 5 지나온 영향, 6 다가오는 영향, 7 나의 태도, 8 환경, 9 희망·두려움, 10 조건부 흐름입니다.</p><p>2번 카드의 가로 배치는 장애물 자리의 표시일 뿐 역방향이 아니에요. 카드에 표시된 정·역방향을 따르세요. 10번은 확정된 미래가 아니라 현재 조건이 이어질 때 성찰할 흐름으로 읽어요.</p><p class="fine-print">이 교재와 같은 배치 정의를 사용해요. 다른 책의 3·4·5번 자리 의미와 섞지 않아요.</p></article></div><section class="book-callout"><div><p class="eyebrow">TAKE THE LIBRARY WITH YOU</p><h2>그림과 함께,<br>차근차근 공부하기.</h2><p>78장 해설, 실제 리딩 사례, 학습 계획과 연습 문제를<br>다운로드해서 곁에 두세요.</p></div><div class="book-actions"><a class="button primary" href="downloads/tarot-guide.pdf" target="_blank" rel="noopener">학습 교재 PDF 열기 ↗</a><a class="button secondary" href="downloads/tarot-guide.md" download>전체 Markdown 내려받기 ↓</a><a class="button secondary" href="downloads/tarot-cards.zip" download>78장 카드 파일 내려받기 ↓</a></div></section><section class="sources"><h2>읽기의 바탕이 된 자료</h2><a href="https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot" target="_blank" rel="noopener">A. E. Waite · The Pictorial Key to the Tarot ↗</a><a href="https://www.vam.ac.uk/articles/tarot-cards" target="_blank" rel="noopener">Victoria and Albert Museum · A history of tarot cards ↗</a><a href="https://www.metmuseum.org/perspectives/tarot-2" target="_blank" rel="noopener">The Met · The History and Structure of Tarot Cards ↗</a><p>해설은 현대 RWS 학습용 종합입니다. AI 일러스트는 RWS의 핵심 장면을 재해석한 학습용 디자인이며 원본 도판과 세부가 다를 수 있어요.</p></section></section>
+    <section id="view-learn" class="view" hidden aria-labelledby="learn-heading">
+      <div class="page-intro">
+        <p class="eyebrow">LEARN TO READ / STEP-BY-STEP CURRICULUM</p>
+        <h1 id="learn-heading">78장을 외우지 않고,<br><em>내 말로 읽는 정석 원리.</em></h1>
+        <p>타로는 단어 암기 시험이 아닙니다. <b>슈트(4원소) + 숫자(1~10단계) + 코트(4역할)</b>의 뼈대를 이해하면<br>처음 보는 카드도 그림에서 근거를 찾아 즉석에서 문장으로 말할 수 있습니다.</p>
+      </div>
+
+      <section class="cheat-sheet-section" aria-labelledby="matrix-heading">
+        <div class="section-head-inline">
+          <div>
+            <p class="eyebrow">01 / THE 78-CARD SKELETON</p>
+            <h2 id="matrix-heading">한눈에 꿰뚫는 78장 치트시트</h2>
+          </div>
+          <a class="button primary" href="#training">트레이닝 스튜디오에서 바로 실습 ↗</a>
+        </div>
+
+        <div class="matrix-grid">
+          <article class="matrix-card">
+            <h3>4대 슈트 (무엇에 관한 이야기인가?)</h3>
+            <div class="matrix-table">
+              <div><strong>완드 (불)</strong><span>의지 · 시작 · 추진 · 열정</span><small>과열되면: 성급함, 경쟁, 과부하</small></div>
+              <div><strong>컵 (물)</strong><span>감정 · 관계 · 공감 · 수용</span><small>과열되면: 회피, 환상, 감정 의존</small></div>
+              <div><strong>소드 (공기)</strong><span>생각 · 판단 · 소통 · 경계</span><small>과열되면: 걱정, 단절, 냉소, 경직</small></div>
+              <div><strong>펜타클 (흙)</strong><span>현실 · 시간 · 돈 · 기술 · 몸</span><small>과열되면: 집착, 정체, 과로</small></div>
+            </div>
+          </article>
+
+          <article class="matrix-card">
+            <h3>숫자 1~10 (어느 단계까지 왔는가?)</h3>
+            <div class="number-matrix">
+              <div><b>Ace</b><span>씨앗 · 잠재력 · 첫 기회</span></div>
+              <div><b>2</b><span>선택 · 균형 · 맞은편과의 조율</span></div>
+              <div><b>3</b><span>초기 전개 · 표현 · 첫 결과/협업</span></div>
+              <div><b>4</b><span>기반 · 구조 · 안정 혹은 방어적 정체</span></div>
+              <div><b>5</b><span>마찰 · 변화 · 시험 · 기존 균형의 흔들림</span></div>
+              <div><b>6</b><span>조정 · 회복 · 교환 · 다음 국면으로 이동</span></div>
+              <div><b>7</b><span>재평가 · 전략 · 버티기 · 선택의 기로</span></div>
+              <div><b>8</b><span>집중 수행 · 속도 · 몰입 혹은 제약</span></div>
+              <div><b>9</b><span>개인적 성숙 · 집약 · 끝자락의 긴장/만족</span></div>
+              <div><b>10</b><span>한 주기의 완성 · 과부하 · 다음 단계로 전환</span></div>
+            </div>
+          </article>
+
+          <article class="matrix-card">
+            <h3>코트 카드 4계급 (어떤 태도로 다루는가?)</h3>
+            <div class="matrix-table">
+              <div><strong>시종 (Page)</strong><span>배우는 사람 · 탐색 · 작은 소식 · 첫 시도</span><small>질문: “무엇을 새로 배우고 탐색할 때인가?”</small></div>
+              <div><strong>기사 (Knight)</strong><span>움직이는 사람 · 추진 · 극단적 실행</span><small>질문: “속도와 방향이 지금 적절한가?”</small></div>
+              <div><strong>여왕 (Queen)</strong><span>품고 가꾸는 사람 · 내적 숙련 · 환경 조성</span><small>질문: “이 에너지를 어떻게 안정적으로 유지할까?”</small></div>
+              <div><strong>왕 (King)</strong><span>운영하는 사람 · 책임 · 결정 · 외적 영향력</span><small>질문: “어떤 기준과 책임으로 결론을 내릴까?”</small></div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <div class="learn-layout">
+        <article class="lesson"><span class="lesson-number">01</span><h2>타로를 본다는 건 무엇인가요?</h2><p>질문을 정하고, 카드를 뽑아 정해 둔 자리에 놓은 뒤, 그림의 상징을 질문과 연결해 해석을 말하는 일이에요. 무작위 추출은 평소 내가 놓치던 다른 관점을 만나는 계기가 됩니다. 난수가 삶의 정보를 알고 있는 것은 아니에요.</p><p>전통적으로 점술에 사용되었고, 오늘날에는 성찰·대화·창작에도 쓰입니다. 카드가 미래나 상대의 마음을 사실로 증명한다고 전제하지 않아요.</p></article><article class="lesson"><span class="lesson-number">02</span><h2>한 장을 읽는 다섯 걸음</h2><ol class="reading-steps"><li><strong>그림 관찰</strong><span>실제로 무엇이 보이나요? 인물·물건·행동 두 가지.</span></li><li><strong>주제 선택</strong><span>카드 사전에서 질문과 맞는 의미 한두 개.</span></li><li><strong>자리 확인</strong><span>상황, 장애물, 조언 중 무엇을 말하는 자리인가요?</span></li><li><strong>질문과 연결</strong><span>아는 사실과 추측을 구별하며 내 상황에 적용해요.</span></li><li><strong>다음 행동</strong><span>확인할 질문과 작은 행동 하나로 마무리해요.</span></li></ol></article><article class="lesson lesson-highlight"><span class="lesson-number">03</span><h2>이렇게 말해 보세요.</h2><blockquote>“이 카드의 <em>___</em> 모습에서 <em>___</em>라는 주제를 읽었습니다. 이 자리는 <em>___</em>이므로, 질문에서는 <em>___</em>를 살펴볼 수 있어요. 실제로 <em>___</em>는 확인이 필요합니다. 먼저 <em>___</em>를 해보면 어떨까요?”</blockquote><p>펜타클 8이 조언이라면: “작업을 반복하는 모습에서 기술 연습을 읽었습니다. 공부 질문에서는 한 문제를 풀고 피드백을 남기는 방법으로 연결할 수 있어요.”</p></article><article class="lesson"><span class="lesson-number">04</span><h2>세 장은 이야기로 잇기</h2><div class="example-spread"><span>펜타클 2<small>상황 · 여러 일의 조율</small></span><b aria-hidden="true">→</b><span>완드 10<small>장애물 · 책임 과중</small></span><b aria-hidden="true">→</b><span>절제<small>조언 · 지속할 비율</small></span></div><p>“여러 일을 병행하고 있다는 관점에서 살펴볼 수 있어요. 한꺼번에 맡은 책임이 조율을 어렵게 하는지 확인해 보세요. 할 일을 줄이거나 나누고 지속할 수 있는 속도를 찾는 접근이 연결됩니다.”</p><p class="fine-print">학습을 위해 고른 예시 배열입니다. 실제 일정과 부담은 대화나 기록으로 확인해요.</p></article><article class="lesson"><span class="lesson-number">05</span><h2>역방향과 어려운 카드</h2><p>역방향은 무조건 나쁜 뜻이 아니에요. 막힘·지연, 과잉·결핍, 내면화, 회복 중 질문과 자리에 맞는 관점을 골라요. 처음에는 정방향만 사용해도 됩니다.</p><p>죽음은 한 단계의 종료·전환, 탑은 취약한 전제의 변화, 달은 불확실성을 살피는 상징으로 읽을 수 있어요. 실제 사망·재난·외도·질병을 판정하는 증거로 쓰지 않아요.</p></article><article class="lesson"><span class="lesson-number">06</span><h2>켈틱 크로스를 펼칠 때</h2><p>이 앱은 대표 카드를 생략한 10장 변형을 사용해요. 1 현재, 2 장애물, 3 지향, 4 기반, 5 지나온 영향, 6 다가오는 영향, 7 나의 태도, 8 환경, 9 희망·두려움, 10 조건부 흐름입니다.</p><p>2번 카드의 가로 배치는 장애물 자리의 표시일 뿐 역방향이 아니에요. 카드에 표시된 정·역방향을 따르세요. 10번은 확정된 미래가 아니라 현재 조건이 이어질 때 성찰할 흐름으로 읽어요.</p><p class="fine-print">이 교재와 같은 배치 정의를 사용해요. 다른 책의 3·4·5번 자리 의미와 섞지 않아요.</p></article></div><section class="book-callout"><div><p class="eyebrow">TAKE THE LIBRARY WITH YOU</p><h2>그림과 함께,<br>차근차근 공부하기.</h2><p>78장 해설, 실제 리딩 사례, 학습 계획과 연습 문제를<br>다운로드해서 곁에 두세요.</p></div><div class="book-actions"><a class="button primary" href="downloads/tarot-guide.pdf" target="_blank" rel="noopener">학습 교재 PDF 열기 ↗</a><a class="button secondary" href="downloads/tarot-guide.md" download>전체 Markdown 내려받기 ↓</a><a class="button secondary" href="downloads/tarot-cards.zip" download>78장 카드 파일 내려받기 ↓</a></div></section><section class="sources"><h2>읽기의 바탕이 된 자료</h2><a href="https://en.wikisource.org/wiki/The_Pictorial_Key_to_the_Tarot" target="_blank" rel="noopener">A. E. Waite · The Pictorial Key to the Tarot ↗</a><a href="https://www.vam.ac.uk/articles/tarot-cards" target="_blank" rel="noopener">Victoria and Albert Museum · A history of tarot cards ↗</a><a href="https://www.metmuseum.org/perspectives/tarot-2" target="_blank" rel="noopener">The Met · The History and Structure of Tarot Cards ↗</a><p>해설은 현대 RWS 학습용 종합입니다. AI 일러스트는 RWS의 핵심 장면을 재해석한 학습용 디자인이며 원본 도판과 세부가 다를 수 있어요.</p></section></section>
     <section id="view-journal" class="view" hidden aria-labelledby="journal-heading"><div class="page-intro"><p class="eyebrow">YOUR JOURNAL / SMALL OBSERVATIONS</p><h1 id="journal-heading">내가 읽은 이야기.</h1><p>맞았던 것뿐 아니라, 맞지 않은 부분도 남겨 보세요.<br>기록은 이 브라우저에만 저장됩니다.</p></div><div class="journal-toolbar"><p id="journal-count" role="status"></p><div><button id="export-journal" class="button secondary" type="button">기록 내보내기 ↓</button><button id="delete-journal" class="button quiet danger" type="button">전체 삭제</button></div></div><div id="journal-list" class="journal-list"></div><div id="journal-empty" class="empty-state"><span aria-hidden="true">✧</span><h2>아직 빈 페이지예요.</h2><p>카드를 뽑고 내 말로 해석을 남겨 보세요.</p><a class="button primary" href="#draw">첫 리딩 시작하기</a></div><p class="storage-note">브라우저 데이터를 지우면 기록도 삭제돼요. 다른 기기로 가져가려면 내보내기를 이용하세요. 민감한 개인정보는 적지 않는 편이 좋아요.</p></section>
   </main>
   <footer class="site-footer"><div class="footer-brand">카드룸 <span>CARD ROOM</span></div><p>상징을 읽는 시간, 선택은 당신에게.<br>미래·타인의 마음·의료·법률·투자 결과를 확정하지 않아요.</p><span class="footer-mark" aria-hidden="true">✳</span></footer>

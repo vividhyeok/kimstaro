@@ -42,7 +42,7 @@ body.stage-mode{margin:0;padding:0!important;background:#120a05;overflow:hidden;
 .room-caption{position:absolute;top:calc(50% + min(21dvh,37vw,155px)*1.5 + 25px);left:15px;right:15px;text-align:center;pointer-events:none;color:#b9ae99;font:14px/1.5 var(--sans);letter-spacing:1px;opacity:0}
 .room-caption.play{animation:room-caption 1s both}
 @keyframes room-caption{0%{opacity:0;translate:0 5px}20%,70%{opacity:.75;translate:0 0}100%{opacity:0;translate:0 -4px}}
-.room-reader{position:absolute;inset:0;display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;touch-action:pan-x;overscroll-behavior:none;user-select:none;-webkit-user-select:none;outline:0}
+.room-reader{position:absolute;inset:0;display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:none;scrollbar-width:none;touch-action:none;overscroll-behavior:none;user-select:none;-webkit-user-select:none;outline:0}
 .room-reader::-webkit-scrollbar{display:none}
 .reader-page{flex:0 0 100%;width:100%;height:100%;display:flex;align-items:center;justify-content:center;flex-direction:column;scroll-snap-align:start;scroll-snap-stop:always;padding:calc(14px + env(safe-area-inset-top)) 10px calc(18px + env(safe-area-inset-bottom));box-sizing:border-box}
 .reader-page>img{display:block;width:min(calc(100vw - 20px),calc((100dvh - 126px)*.6666667),470px);aspect-ratio:2/3;object-fit:cover;border-radius:7px;flex-shrink:0;box-shadow:0 12px 28px #0004}
